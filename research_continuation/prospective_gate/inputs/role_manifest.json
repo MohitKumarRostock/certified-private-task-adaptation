@@ -1,0 +1,21 @@
+{
+  "generator": "numpy.Generator(PCG64)",
+  "identities": "fixed public row slots; replacing protected feature/target values does not change roles",
+  "role_counts": {
+    "assessment": 200000,
+    "public_development": 20000,
+    "training": 200000,
+    "unused": 161012
+  },
+  "role_index_sha256": {
+    "assessment": "b0d112f3358b29be8df8918b0d4ef1518780ef50b442c36e1f76c364c48a8a9c",
+    "public_development": "60e0c17e2a61791f88882d27accad24655e8e418f40364504ba2243a8fc00bc2",
+    "training": "f6a0277874ea71b38cf7d1d3bc0a67f5ea4f91f6d5c2e54f7ee655dd1b8c7e95",
+    "unused": "e1cb69ea361f04383a7784ba1b7856f71fec47e644a7bd7199325658cb909567"
+  },
+  "seed": 2401,
+  "source_historical_split_used": false,
+  "source_n": 581012,
+  "source_row_index": "zero based",
+  "stratification": "none"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 50,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 50,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 200,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 200,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 1000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 1000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 5000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 5000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 20000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 20000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "weak_constant",
+    "assessment_n": 50000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  },
+  {
+    "anchor": "good_rr",
+    "assessment_n": 50000,
+    "on_joint_event_risk_vs_original_plus_gamma_violations": 0,
+    "on_joint_event_risk_vs_unconditional_plus_gamma_violations": 0,
+    "on_joint_event_selected_anchor_headroom_bound_violations": 0,
+    "on_joint_event_stop_with_true_gain_at_least_gamma": 0,
+    "pathwise_run_set_violations": 0
+  }
+]

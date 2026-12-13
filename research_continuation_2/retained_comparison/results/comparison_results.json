@@ -1,0 +1,4730 @@
+{
+  "all_six_assessment_models_equal_public_decoded_laws": true,
+  "assessment_release_sha256": "5d8c18ed6bc9583103d4602189ad41eb987dc0485f61afaab54fa3a980925d73",
+  "coverage": [
+    {
+      "count_width": 36,
+      "coverage": "At least 99% over the original private noise conditional on the selected sample and frozen public construction.",
+      "joint_failure": "1/100",
+      "name": "assessment_sample"
+    },
+    {
+      "count_width": 410,
+      "coverage": "At least 95% over the original uniform without-replacement partition and private noise conditional on the fixed pool and public construction, not conditional on the realized partition.",
+      "joint_failure": "1/20",
+      "name": "full_finite_pool"
+    }
+  ],
+  "grid_bridge": {
+    "decimal": "0.0025",
+    "denominator": 400,
+    "numerator": 1
+  },
+  "no_external_transfer_or_population_iid_claim": true,
+  "primary": {
+    "leaf_cap": 4,
+    "target": "full_finite_pool",
+    "tree_index": 0
+  },
+  "privacy": "All new outputs are deterministic postprocessing of the same retained release. The original central release has alpha=4log(5/4)<1; query outputs retain local epsilon=log4. The original ex ante complete pipeline budget is unchanged.",
+  "protocol_lock_sha256": "90246c764a00bc2b38241c9e035f39a7f3b29f68622628915a53fc1ae70fdcfe",
+  "requested_gain": {
+    "decimal": "0.01",
+    "denominator": 100,
+    "numerator": 1
+  },
+  "resource_interpretation": "New raw processing and new privacy expenditure are zero. An assessment-only deployment policy would use the existing 100000-record release and omit reserved training; selecting from that release incurs additional postprocessing computation. No claim of globally optimal data, runtime or privacy use.",
+  "resources": {
+    "additional_confidence_failure_allocation": 0,
+    "additional_privacy_parameter": 0,
+    "additional_private_release_calls": 0,
+    "additional_raw_records_accessed": 0,
+    "arithmetic_scope": "Named exact solver evaluations and scalar/backpointer states only; not total runtime, bit complexity, data acquisition, public fitting or original routing.",
+    "assessment_diameter_diagnostic": {
+      "codebooks": 8184,
+      "finest_action_contrasts": 480480,
+      "peak_states_per_sign": 28,
+      "per_codebook_rows_retained": 0,
+      "solver_calls": 6,
+      "split_pairs": 136400
+    },
+    "assessment_selection": {
+      "codebooks": 2728,
+      "diagnostic_book_rows_stored": 0,
+      "node_action_evaluations": 150150,
+      "peak_scalar_backpointer_states": 28,
+      "solver_calls": 2,
+      "split_pair_evaluations": 49104
+    },
+    "class_interval_postprocessing": {
+      "codebooks": 10912,
+      "diagnostic_book_rows_stored": 0,
+      "node_action_evaluations": 600600,
+      "peak_scalar_backpointer_states": 28,
+      "solver_calls": 8,
+      "split_pair_evaluations": 196416
+    },
+    "original_assessment_records": 100000,
+    "original_finite_pool_records": 161012,
+    "paired_bounds_postprocessing": {
+      "codebooks": 16368,
+      "finest_action_contrasts": 960960,
+      "peak_states_per_sign": 28,
+      "per_codebook_rows_retained": 0,
+      "solver_calls": 12,
+      "split_pairs": 272800
+    },
+    "paired_cache_scope": "Reuses exact coefficient-identical anchors within the same tree, cap and count width.",
+    "reserved_training_records_processed": 0,
+    "reserved_training_records_remain_unprocessed": 61012,
+    "unconditional_reserved_training_predictor": "unevaluated"
+  },
+  "rows": [
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00144",
+              "denominator": 6250,
+              "numerator": 9
+            },
+            "center": {
+              "decimal": "0.24996",
+              "denominator": 25000,
+              "numerator": 6249
+            },
+            "lower": {
+              "decimal": "0.24852",
+              "denominator": 25000,
+              "numerator": 6213
+            },
+            "upper": {
+              "decimal": "0.2514",
+              "denominator": 5000,
+              "numerator": 1257
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00538",
+            "denominator": 50000,
+            "numerator": 269
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00288",
+            "denominator": 3125,
+            "numerator": 9
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00144",
+              "denominator": 6250,
+              "numerator": 9
+            },
+            "center": {
+              "decimal": "0.24996",
+              "denominator": 25000,
+              "numerator": 6249
+            },
+            "lower": {
+              "decimal": "0.24852",
+              "denominator": 25000,
+              "numerator": 6213
+            },
+            "upper": {
+              "decimal": "0.2514",
+              "denominator": 5000,
+              "numerator": 1257
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00538",
+            "denominator": 50000,
+            "numerator": 269
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00288",
+            "denominator": 3125,
+            "numerator": 9
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.00288",
+        "denominator": 3125,
+        "numerator": 9
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.24852",
+          "denominator": 25000,
+          "numerator": 6213
+        },
+        "upper": {
+          "decimal": "0.2514",
+          "denominator": 5000,
+          "numerator": 1257
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.001584",
+              "denominator": 62500,
+              "numerator": 99
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.22561958",
+              "denominator": 50000000,
+              "numerator": 11280979
+            },
+            "upper": {
+              "decimal": "0.22878758",
+              "denominator": 50000000,
+              "numerator": 11439379
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.005668",
+            "denominator": 250000,
+            "numerator": 1417
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.003168",
+            "denominator": 31250,
+            "numerator": 99
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.001584",
+              "denominator": 62500,
+              "numerator": 99
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.22561958",
+              "denominator": 50000000,
+              "numerator": 11280979
+            },
+            "upper": {
+              "decimal": "0.22878758",
+              "denominator": 50000000,
+              "numerator": 11439379
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.005668",
+            "denominator": 250000,
+            "numerator": 1417
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.003168",
+            "denominator": 31250,
+            "numerator": 99
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.003168",
+        "denominator": 31250,
+        "numerator": 99
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8.8",
+          "denominator": 5,
+          "numerator": 44
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.22561958",
+          "denominator": 50000000,
+          "numerator": 11280979
+        },
+        "upper": {
+          "decimal": "0.22878758",
+          "denominator": 50000000,
+          "numerator": 11439379
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.001584",
+              "denominator": 62500,
+              "numerator": 99
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.22561958",
+              "denominator": 50000000,
+              "numerator": 11280979
+            },
+            "upper": {
+              "decimal": "0.22878758",
+              "denominator": 50000000,
+              "numerator": 11439379
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.005668",
+            "denominator": 250000,
+            "numerator": 1417
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.003168",
+            "denominator": 31250,
+            "numerator": 99
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.001584",
+              "denominator": 62500,
+              "numerator": 99
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.22561958",
+              "denominator": 50000000,
+              "numerator": 11280979
+            },
+            "upper": {
+              "decimal": "0.22878758",
+              "denominator": 50000000,
+              "numerator": 11439379
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.005668",
+            "denominator": 250000,
+            "numerator": 1417
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.003168",
+            "denominator": 31250,
+            "numerator": 99
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.003168",
+        "denominator": 31250,
+        "numerator": 99
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8.8",
+          "denominator": 5,
+          "numerator": 44
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.22561958",
+          "denominator": 50000000,
+          "numerator": 11280979
+        },
+        "upper": {
+          "decimal": "0.22878758",
+          "denominator": 50000000,
+          "numerator": 11439379
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00144",
+              "denominator": 6250,
+              "numerator": 9
+            },
+            "center": {
+              "decimal": "0.2499125",
+              "denominator": 80000,
+              "numerator": 19993
+            },
+            "lower": {
+              "decimal": "0.2484725",
+              "denominator": 400000,
+              "numerator": 99389
+            },
+            "upper": {
+              "decimal": "0.2513525",
+              "denominator": 400000,
+              "numerator": 100541
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00538",
+            "denominator": 50000,
+            "numerator": 269
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00288",
+            "denominator": 3125,
+            "numerator": 9
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00144",
+              "denominator": 6250,
+              "numerator": 9
+            },
+            "center": {
+              "decimal": "0.2499125",
+              "denominator": 80000,
+              "numerator": 19993
+            },
+            "lower": {
+              "decimal": "0.2484725",
+              "denominator": 400000,
+              "numerator": 99389
+            },
+            "upper": {
+              "decimal": "0.2513525",
+              "denominator": 400000,
+              "numerator": 100541
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00538",
+            "denominator": 50000,
+            "numerator": 269
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00288",
+            "denominator": 3125,
+            "numerator": 9
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.00288",
+        "denominator": 3125,
+        "numerator": 9
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.2484725",
+          "denominator": 400000,
+          "numerator": 99389
+        },
+        "upper": {
+          "decimal": "0.2513525",
+          "denominator": 400000,
+          "numerator": 100541
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0014976",
+              "denominator": 78125,
+              "numerator": 117
+            },
+            "center": {
+              "decimal": "0.2412148",
+              "denominator": 2500000,
+              "numerator": 603037
+            },
+            "lower": {
+              "decimal": "0.2397172",
+              "denominator": 2500000,
+              "numerator": 599293
+            },
+            "upper": {
+              "decimal": "0.2427124",
+              "denominator": 2500000,
+              "numerator": 606781
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0054952",
+            "denominator": 1250000,
+            "numerator": 6869
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0029952",
+            "denominator": 78125,
+            "numerator": 234
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0014976",
+              "denominator": 78125,
+              "numerator": 117
+            },
+            "center": {
+              "decimal": "0.2412148",
+              "denominator": 2500000,
+              "numerator": 603037
+            },
+            "lower": {
+              "decimal": "0.2397172",
+              "denominator": 2500000,
+              "numerator": 599293
+            },
+            "upper": {
+              "decimal": "0.2427124",
+              "denominator": 2500000,
+              "numerator": 606781
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0054952",
+            "denominator": 1250000,
+            "numerator": 6869
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0029952",
+            "denominator": 78125,
+            "numerator": 234
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.00288",
+        "denominator": 3125,
+        "numerator": 9
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.2397172",
+          "denominator": 2500000,
+          "numerator": 599293
+        },
+        "upper": {
+          "decimal": "0.2427124",
+          "denominator": 2500000,
+          "numerator": 606781
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00160992",
+              "denominator": 3125000,
+              "numerator": 5031
+            },
+            "center": {
+              "decimal": "0.23224738",
+              "denominator": 50000000,
+              "numerator": 11612369
+            },
+            "lower": {
+              "decimal": "0.23063746",
+              "denominator": 50000000,
+              "numerator": 11531873
+            },
+            "upper": {
+              "decimal": "0.2338573",
+              "denominator": 10000000,
+              "numerator": 2338573
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00571984",
+            "denominator": 6250000,
+            "numerator": 35749
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00321984",
+            "denominator": 1562500,
+            "numerator": 5031
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.00160992",
+              "denominator": 3125000,
+              "numerator": 5031
+            },
+            "center": {
+              "decimal": "0.23224738",
+              "denominator": 50000000,
+              "numerator": 11612369
+            },
+            "lower": {
+              "decimal": "0.23063746",
+              "denominator": 50000000,
+              "numerator": 11531873
+            },
+            "upper": {
+              "decimal": "0.2338573",
+              "denominator": 10000000,
+              "numerator": 2338573
+            }
+          },
+          "separate_continuous_gate_branch": "stop",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.00571984",
+            "denominator": 6250000,
+            "numerator": 35749
+          },
+          "separate_finite_gate_branch": "stop",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.00321984",
+            "denominator": 1562500,
+            "numerator": 5031
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.0034272",
+        "denominator": 312500,
+        "numerator": 1071
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "9.52",
+          "denominator": 25,
+          "numerator": 238
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.00036",
+          "denominator": 25000,
+          "numerator": 9
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 36,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.23063746",
+          "denominator": 50000000,
+          "numerator": 11531873
+        },
+        "upper": {
+          "decimal": "0.2338573",
+          "denominator": 10000000,
+          "numerator": 2338573
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "assessment_sample",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0164",
+              "denominator": 2500,
+              "numerator": 41
+            },
+            "center": {
+              "decimal": "0.24996",
+              "denominator": 25000,
+              "numerator": 6249
+            },
+            "lower": {
+              "decimal": "0.23356",
+              "denominator": 25000,
+              "numerator": 5839
+            },
+            "upper": {
+              "decimal": "0.26636",
+              "denominator": 25000,
+              "numerator": 6659
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0353",
+            "denominator": 10000,
+            "numerator": 353
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0328",
+            "denominator": 1250,
+            "numerator": 41
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0164",
+              "denominator": 2500,
+              "numerator": 41
+            },
+            "center": {
+              "decimal": "0.24996",
+              "denominator": 25000,
+              "numerator": 6249
+            },
+            "lower": {
+              "decimal": "0.23356",
+              "denominator": 25000,
+              "numerator": 5839
+            },
+            "upper": {
+              "decimal": "0.26636",
+              "denominator": 25000,
+              "numerator": 6659
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0353",
+            "denominator": 10000,
+            "numerator": 353
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0328",
+            "denominator": 1250,
+            "numerator": 41
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.0328",
+        "denominator": 1250,
+        "numerator": 41
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.23356",
+          "denominator": 25000,
+          "numerator": 5839
+        },
+        "upper": {
+          "decimal": "0.26636",
+          "denominator": 25000,
+          "numerator": 6659
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00487996",
+            "denominator": 25000000,
+            "numerator": 121999
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00237996",
+              "denominator": 25000000,
+              "numerator": 59499
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00237996",
+                "denominator": 25000000,
+                "numerator": 59499
+              },
+              "unclipped": {
+                "decimal": "0.00237996",
+                "denominator": 25000000,
+                "numerator": 59499
+              },
+              "witness": {
+                "codebook_id": 52,
+                "codebook_ticks": [
+                  4,
+                  7
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.01804",
+              "denominator": 25000,
+              "numerator": 451
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.20916358",
+              "denominator": 50000000,
+              "numerator": 10458179
+            },
+            "upper": {
+              "decimal": "0.24524358",
+              "denominator": 50000000,
+              "numerator": 12262179
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03858",
+            "denominator": 50000,
+            "numerator": 1929
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03608",
+            "denominator": 12500,
+            "numerator": 451
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00487996",
+            "denominator": 25000000,
+            "numerator": 121999
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00237996",
+              "denominator": 25000000,
+              "numerator": 59499
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00237996",
+                "denominator": 25000000,
+                "numerator": 59499
+              },
+              "unclipped": {
+                "decimal": "0.00237996",
+                "denominator": 25000000,
+                "numerator": 59499
+              },
+              "witness": {
+                "codebook_id": 52,
+                "codebook_ticks": [
+                  4,
+                  7
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.01804",
+              "denominator": 25000,
+              "numerator": 451
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.20916358",
+              "denominator": 50000000,
+              "numerator": 10458179
+            },
+            "upper": {
+              "decimal": "0.24524358",
+              "denominator": 50000000,
+              "numerator": 12262179
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03858",
+            "denominator": 50000,
+            "numerator": 1929
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03608",
+            "denominator": 12500,
+            "numerator": 451
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.03608",
+        "denominator": 12500,
+        "numerator": 451
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8.8",
+          "denominator": 5,
+          "numerator": 44
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0.00418004",
+          "denominator": 25000000,
+          "numerator": 104501
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "1.6",
+          "denominator": 5,
+          "numerator": 8
+        },
+        "upper_at_candidate": {
+          "decimal": "0.00237996",
+          "denominator": 25000000,
+          "numerator": 59499
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.20916358",
+          "denominator": 50000000,
+          "numerator": 10458179
+        },
+        "upper": {
+          "decimal": "0.24524358",
+          "denominator": 50000000,
+          "numerator": 12262179
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.00487996",
+          "denominator": 25000000,
+          "numerator": 121999
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0.00237996",
+          "denominator": 25000000,
+          "numerator": 59499
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00603608",
+            "denominator": 12500000,
+            "numerator": 75451
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00353608",
+              "denominator": 12500000,
+              "numerator": 44201
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00353608",
+                "denominator": 12500000,
+                "numerator": 44201
+              },
+              "unclipped": {
+                "decimal": "0.00353608",
+                "denominator": 12500000,
+                "numerator": 44201
+              },
+              "witness": {
+                "codebook_id": 52,
+                "codebook_ticks": [
+                  4,
+                  7
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 4,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    13,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.01804",
+              "denominator": 25000,
+              "numerator": 451
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.20916358",
+              "denominator": 50000000,
+              "numerator": 10458179
+            },
+            "upper": {
+              "decimal": "0.24524358",
+              "denominator": 50000000,
+              "numerator": 12262179
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03858",
+            "denominator": 50000,
+            "numerator": 1929
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03608",
+            "denominator": 12500,
+            "numerator": 451
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00603608",
+            "denominator": 12500000,
+            "numerator": 75451
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00353608",
+              "denominator": 12500000,
+              "numerator": 44201
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00353608",
+                "denominator": 12500000,
+                "numerator": 44201
+              },
+              "unclipped": {
+                "decimal": "0.00353608",
+                "denominator": 12500000,
+                "numerator": 44201
+              },
+              "witness": {
+                "codebook_id": 52,
+                "codebook_ticks": [
+                  4,
+                  7
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 0,
+                "used_leaves": 4,
+                "witness": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    13,
+                    1
+                  ],
+                  [
+                    7,
+                    1
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.01804",
+              "denominator": 25000,
+              "numerator": 451
+            },
+            "center": {
+              "decimal": "0.22720358",
+              "denominator": 50000000,
+              "numerator": 11360179
+            },
+            "lower": {
+              "decimal": "0.20916358",
+              "denominator": 50000000,
+              "numerator": 10458179
+            },
+            "upper": {
+              "decimal": "0.24524358",
+              "denominator": 50000000,
+              "numerator": 12262179
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03858",
+            "denominator": 50000,
+            "numerator": 1929
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03608",
+            "denominator": 12500,
+            "numerator": 451
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.03608",
+        "denominator": 12500,
+        "numerator": 451
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8.8",
+          "denominator": 5,
+          "numerator": 44
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0.00285992",
+          "denominator": 12500000,
+          "numerator": 35749
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "1.56",
+          "denominator": 25,
+          "numerator": 39
+        },
+        "upper_at_candidate": {
+          "decimal": "0.00353608",
+          "denominator": 12500000,
+          "numerator": 44201
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.20916358",
+          "denominator": 50000000,
+          "numerator": 10458179
+        },
+        "upper": {
+          "decimal": "0.24524358",
+          "denominator": 50000000,
+          "numerator": 12262179
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "score",
+      "tree_index": 0,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.00603608",
+          "denominator": 12500000,
+          "numerator": 75451
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0.00353608",
+          "denominator": 12500000,
+          "numerator": 44201
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0164",
+              "denominator": 2500,
+              "numerator": 41
+            },
+            "center": {
+              "decimal": "0.2499125",
+              "denominator": 80000,
+              "numerator": 19993
+            },
+            "lower": {
+              "decimal": "0.2335125",
+              "denominator": 80000,
+              "numerator": 18681
+            },
+            "upper": {
+              "decimal": "0.2663125",
+              "denominator": 16000,
+              "numerator": 4261
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0353",
+            "denominator": 10000,
+            "numerator": 353
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0328",
+            "denominator": 1250,
+            "numerator": 41
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.0025",
+            "denominator": 400,
+            "numerator": 1
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 15,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 0
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 5,
+                "codebook_ticks": [
+                  5
+                ],
+                "max_leaves": 1,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 1,
+                "witness": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0164",
+              "denominator": 2500,
+              "numerator": 41
+            },
+            "center": {
+              "decimal": "0.2499125",
+              "denominator": 80000,
+              "numerator": 19993
+            },
+            "lower": {
+              "decimal": "0.2335125",
+              "denominator": 80000,
+              "numerator": 18681
+            },
+            "upper": {
+              "decimal": "0.2663125",
+              "denominator": 16000,
+              "numerator": 4261
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0353",
+            "denominator": 10000,
+            "numerator": 353
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0328",
+            "denominator": 1250,
+            "numerator": 41
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.0328",
+        "denominator": 1250,
+        "numerator": 41
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper_at_candidate": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.2335125",
+          "denominator": 80000,
+          "numerator": 18681
+        },
+        "upper": {
+          "decimal": "0.2663125",
+          "denominator": 16000,
+          "numerator": 4261
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00634054",
+            "denominator": 50000000,
+            "numerator": 317027
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00384054",
+              "denominator": 50000000,
+              "numerator": 192027
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00384054",
+                "denominator": 50000000,
+                "numerator": 192027
+              },
+              "unclipped": {
+                "decimal": "0.00384054",
+                "denominator": 50000000,
+                "numerator": 192027
+              },
+              "witness": {
+                "codebook_id": 43,
+                "codebook_ticks": [
+                  3,
+                  5
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.017056",
+              "denominator": 31250,
+              "numerator": 533
+            },
+            "center": {
+              "decimal": "0.2412148",
+              "denominator": 2500000,
+              "numerator": 603037
+            },
+            "lower": {
+              "decimal": "0.2241588",
+              "denominator": 2500000,
+              "numerator": 560397
+            },
+            "upper": {
+              "decimal": "0.2582708",
+              "denominator": 2500000,
+              "numerator": 645677
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03666738",
+            "denominator": 50000000,
+            "numerator": 1833369
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03416738",
+            "denominator": 50000000,
+            "numerator": 1708369
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00634054",
+            "denominator": 50000000,
+            "numerator": 317027
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 22,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 19096
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00384054",
+              "denominator": 50000000,
+              "numerator": 192027
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00384054",
+                "denominator": 50000000,
+                "numerator": 192027
+              },
+              "unclipped": {
+                "decimal": "0.00384054",
+                "denominator": 50000000,
+                "numerator": 192027
+              },
+              "witness": {
+                "codebook_id": 43,
+                "codebook_ticks": [
+                  3,
+                  5
+                ],
+                "max_leaves": 2,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 2,
+                "witness": [
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.017056",
+              "denominator": 31250,
+              "numerator": 533
+            },
+            "center": {
+              "decimal": "0.2412148",
+              "denominator": 2500000,
+              "numerator": 603037
+            },
+            "lower": {
+              "decimal": "0.2241588",
+              "denominator": 2500000,
+              "numerator": 560397
+            },
+            "upper": {
+              "decimal": "0.2582708",
+              "denominator": 2500000,
+              "numerator": 645677
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.03666738",
+            "denominator": 50000000,
+            "numerator": 1833369
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.03416738",
+            "denominator": 50000000,
+            "numerator": 1708369
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.0328",
+        "denominator": 1250,
+        "numerator": 41
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 0,
+          "codebook_ticks": [
+            0
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "8",
+          "denominator": 1,
+          "numerator": 8
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0.00271946",
+          "denominator": 50000000,
+          "numerator": 135973
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "1.6",
+          "denominator": 5,
+          "numerator": 8
+        },
+        "upper_at_candidate": {
+          "decimal": "0.00384054",
+          "denominator": 50000000,
+          "numerator": 192027
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.22410342",
+          "denominator": 50000000,
+          "numerator": 11205171
+        },
+        "upper": {
+          "decimal": "0.2582708",
+          "denominator": 2500000,
+          "numerator": 645677
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.00634054",
+          "denominator": 50000000,
+          "numerator": 317027
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0.00384054",
+          "denominator": 50000000,
+          "numerator": 192027
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    },
+    {
+      "anchors": {
+        "assessment": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00686218",
+            "denominator": 50000000,
+            "numerator": 343109
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00436218",
+              "denominator": 50000000,
+              "numerator": 218109
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00436218",
+                "denominator": 50000000,
+                "numerator": 218109
+              },
+              "unclipped": {
+                "decimal": "0.00436218",
+                "denominator": 50000000,
+                "numerator": 218109
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 4,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    11,
+                    0
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0183352",
+              "denominator": 1250000,
+              "numerator": 22919
+            },
+            "center": {
+              "decimal": "0.23224738",
+              "denominator": 50000000,
+              "numerator": 11612369
+            },
+            "lower": {
+              "decimal": "0.21391218",
+              "denominator": 50000000,
+              "numerator": 10695609
+            },
+            "upper": {
+              "decimal": "0.25058258",
+              "denominator": 50000000,
+              "numerator": 12529129
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0391704",
+            "denominator": 1250000,
+            "numerator": 48963
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0366704",
+            "denominator": 625000,
+            "numerator": 22919
+          }
+        },
+        "public": {
+          "paired_continuous_gate_branch": "stop",
+          "paired_continuous_residual_improvement_upper": {
+            "decimal": "0.00686218",
+            "denominator": 50000000,
+            "numerator": 343109
+          },
+          "paired_finite_gate_branch": "stop",
+          "paired_finite_residual_improvement": {
+            "arithmetic_counts": {
+              "codebooks": 1364,
+              "finest_action_contrasts": 80080,
+              "peak_states_per_sign": 28,
+              "per_codebook_rows_retained": 0,
+              "split_pairs": 49104
+            },
+            "lower": {
+              "decimal": "0",
+              "denominator": 1,
+              "numerator": 0
+            },
+            "lower_attaining_candidate": {
+              "clipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "unclipped": {
+                "decimal": "0",
+                "denominator": 1,
+                "numerator": 0
+              },
+              "witness": {
+                "codebook_id": 44,
+                "codebook_ticks": [
+                  3,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 3,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            },
+            "scope": "Exact maxima of candidate-wise lower/upper endpoints on the unconstrained coordinate box.",
+            "upper": {
+              "decimal": "0.00436218",
+              "denominator": 50000000,
+              "numerator": 218109
+            },
+            "upper_attaining_candidate": {
+              "clipped": {
+                "decimal": "0.00436218",
+                "denominator": 50000000,
+                "numerator": 218109
+              },
+              "unclipped": {
+                "decimal": "0.00436218",
+                "denominator": 50000000,
+                "numerator": 218109
+              },
+              "witness": {
+                "codebook_id": 51,
+                "codebook_ticks": [
+                  4,
+                  6
+                ],
+                "max_leaves": 4,
+                "max_outputs": 4,
+                "public_depth": 3,
+                "q": 10,
+                "r": 4,
+                "tree_index": 1,
+                "used_leaves": 4,
+                "witness": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    11,
+                    0
+                  ],
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "risk": {
+            "allowance": {
+              "decimal": "0.0183352",
+              "denominator": 1250000,
+              "numerator": 22919
+            },
+            "center": {
+              "decimal": "0.23224738",
+              "denominator": 50000000,
+              "numerator": 11612369
+            },
+            "lower": {
+              "decimal": "0.21391218",
+              "denominator": 50000000,
+              "numerator": 10695609
+            },
+            "upper": {
+              "decimal": "0.25058258",
+              "denominator": 50000000,
+              "numerator": 12529129
+            }
+          },
+          "separate_continuous_gate_branch": "run",
+          "separate_continuous_residual_improvement_upper": {
+            "decimal": "0.0391704",
+            "denominator": 1250000,
+            "numerator": 48963
+          },
+          "separate_finite_gate_branch": "run",
+          "separate_finite_residual_improvement_upper": {
+            "decimal": "0.0366704",
+            "denominator": 625000,
+            "numerator": 22919
+          }
+        }
+      },
+      "assessment_diameter_bound": {
+        "decimal": "0.039032",
+        "denominator": 125000,
+        "numerator": 4879
+      },
+      "assessment_loss_diameter": {
+        "attaining_candidate": {
+          "codebook_id": 10,
+          "codebook_ticks": [
+            10
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "q": 10,
+          "r": 4,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "value": {
+          "decimal": "9.52",
+          "denominator": 25,
+          "numerator": 238
+        }
+      },
+      "assessment_margin_identity_at_upper_witness": {
+        "candidate_empirical_gap_above_assessment_erm": {
+          "decimal": "0.00055782",
+          "denominator": 50000000,
+          "numerator": 27891
+        },
+        "frequency_radius": {
+          "decimal": "0.0041",
+          "denominator": 10000,
+          "numerator": 41
+        },
+        "loss_coefficient_l1_distance": {
+          "decimal": "1.2",
+          "denominator": 5,
+          "numerator": 6
+        },
+        "upper_at_candidate": {
+          "decimal": "0.00436218",
+          "denominator": 50000000,
+          "numerator": 218109
+        }
+      },
+      "count_width": 410,
+      "decoded_laws_identical": true,
+      "finite_class_risk": {
+        "lower": {
+          "decimal": "0.21391218",
+          "denominator": 50000000,
+          "numerator": 10695609
+        },
+        "upper": {
+          "decimal": "0.2498612",
+          "denominator": 2500000,
+          "numerator": 624653
+        }
+      },
+      "joint_failure_upper": {
+        "decimal": "0.05",
+        "denominator": 20,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "public_minus_assessment_risk": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "target": "full_finite_pool",
+      "tree": "ordinary_axis",
+      "tree_index": 1,
+      "two_anchor": {
+        "actual_reserved_training_executed": false,
+        "continuous_gate_branch": "stop",
+        "paired_continuous_residual_improvement_upper": {
+          "decimal": "0.00686218",
+          "denominator": 50000000,
+          "numerator": 343109
+        },
+        "paired_finite_residual_improvement_upper": {
+          "decimal": "0.00436218",
+          "denominator": 50000000,
+          "numerator": 218109
+        },
+        "policy_scope": "Retrospective postprocessing calculation; not a newly executed prospective gate.",
+        "selected_anchor": "public",
+        "tie_rule": "public on equal finite paired upper bounds"
+      }
+    }
+  ],
+  "schema": "retained-assessment-selection-comparison-v1",
+  "status": "Retrospective reanalysis. The original prospective outcomes and released counts were known before this comparison was designed."
+}

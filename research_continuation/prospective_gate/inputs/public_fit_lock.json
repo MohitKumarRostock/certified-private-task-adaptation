@@ -1,0 +1,11 @@
+{
+  "comparison_protocol_lock_sha256": "671f4e9b5339b56ba25f8d8a78a92d986dbfed73ee5d0a4992f3a2d95288377f",
+  "files": {
+    "results/public_only_models.json": "0fe7b2ea9c580ff89b04a5195b4353cd4e51e2c0a62afb521fd375b86a0c65ce"
+  },
+  "fresh_assessment_or_new_noise": false,
+  "new_endpoints_computed_before_this_lock": false,
+  "original_results_previously_inspected": true,
+  "schema": "public-comparator-fit-lock-v1",
+  "time_utc": "2026-12-13T07:27:10.009644+00:00"
+}

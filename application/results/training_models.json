@@ -1,0 +1,436 @@
+{
+  "all_nodes": {
+    "postprocessing_seconds": 0.14608834299997397,
+    "trees": [
+      {
+        "arithmetic_counts": {
+          "codebooks": 1364,
+          "diagnostic_book_rows_stored": 0,
+          "node_action_evaluations": 75075,
+          "peak_scalar_backpointer_states": 28,
+          "split_pair_evaluations": 24552
+        },
+        "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+        "models": {
+          "1": {
+            "codebook_id": 5,
+            "codebook_ticks": [
+              5
+            ],
+            "max_leaves": 1,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.24986875",
+              "denominator": 160000,
+              "numerator": 39979
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 400,
+            "score_numerator": 19989500,
+            "tree_index": 0,
+            "used_leaves": 1,
+            "witness": [
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "2": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 2,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.22709282",
+              "denominator": 50000000,
+              "numerator": 11354641
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 22709282,
+            "tree_index": 0,
+            "used_leaves": 2,
+            "witness": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          "4": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 4,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.22687898",
+              "denominator": 50000000,
+              "numerator": 11343949
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 22687898,
+            "tree_index": 0,
+            "used_leaves": 4,
+            "witness": [
+              [
+                4,
+                0
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+      },
+      {
+        "arithmetic_counts": {
+          "codebooks": 1364,
+          "diagnostic_book_rows_stored": 0,
+          "node_action_evaluations": 75075,
+          "peak_scalar_backpointer_states": 28,
+          "split_pair_evaluations": 24552
+        },
+        "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+        "models": {
+          "1": {
+            "codebook_id": 5,
+            "codebook_ticks": [
+              5
+            ],
+            "max_leaves": 1,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.24973625",
+              "denominator": 800000,
+              "numerator": 199789
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 400,
+            "score_numerator": 19978900,
+            "tree_index": 1,
+            "used_leaves": 1,
+            "witness": [
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "2": {
+            "codebook_id": 51,
+            "codebook_ticks": [
+              4,
+              6
+            ],
+            "max_leaves": 2,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.2407636",
+              "denominator": 2500000,
+              "numerator": 601909
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 24076360,
+            "tree_index": 1,
+            "used_leaves": 2,
+            "witness": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          "4": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 4,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.2316434",
+              "denominator": 5000000,
+              "numerator": 1158217
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 23164340,
+            "tree_index": 1,
+            "used_leaves": 4,
+            "witness": [
+              [
+                4,
+                0
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+      }
+    ]
+  },
+  "finest": {
+    "postprocessing_seconds": 0.13575579499956802,
+    "trees": [
+      {
+        "arithmetic_counts": {
+          "codebooks": 1364,
+          "diagnostic_book_rows_stored": 0,
+          "node_action_evaluations": 75075,
+          "peak_scalar_backpointer_states": 28,
+          "split_pair_evaluations": 24552
+        },
+        "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+        "models": {
+          "1": {
+            "codebook_id": 5,
+            "codebook_ticks": [
+              5
+            ],
+            "max_leaves": 1,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.25007",
+              "denominator": 100000,
+              "numerator": 25007
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 400,
+            "score_numerator": 20005600,
+            "tree_index": 0,
+            "used_leaves": 1,
+            "witness": [
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "2": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 2,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.22762478",
+              "denominator": 50000000,
+              "numerator": 11381239
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 22762478,
+            "tree_index": 0,
+            "used_leaves": 2,
+            "witness": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          "4": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 4,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.22762478",
+              "denominator": 50000000,
+              "numerator": 11381239
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 22762478,
+            "tree_index": 0,
+            "used_leaves": 2,
+            "witness": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+      },
+      {
+        "arithmetic_counts": {
+          "codebooks": 1364,
+          "diagnostic_book_rows_stored": 0,
+          "node_action_evaluations": 75075,
+          "peak_scalar_backpointer_states": 28,
+          "split_pair_evaluations": 24552
+        },
+        "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+        "models": {
+          "1": {
+            "codebook_id": 5,
+            "codebook_ticks": [
+              5
+            ],
+            "max_leaves": 1,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.250125",
+              "denominator": 8000,
+              "numerator": 2001
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 400,
+            "score_numerator": 20010000,
+            "tree_index": 1,
+            "used_leaves": 1,
+            "witness": [
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "2": {
+            "codebook_id": 51,
+            "codebook_ticks": [
+              4,
+              6
+            ],
+            "max_leaves": 2,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.2410932",
+              "denominator": 2500000,
+              "numerator": 602733
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 24109320,
+            "tree_index": 1,
+            "used_leaves": 2,
+            "witness": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          "4": {
+            "codebook_id": 44,
+            "codebook_ticks": [
+              3,
+              6
+            ],
+            "max_leaves": 4,
+            "max_outputs": 4,
+            "noisy_risk": {
+              "decimal": "0.23234932",
+              "denominator": 25000000,
+              "numerator": 5808733
+            },
+            "public_depth": 3,
+            "q": 10,
+            "r": 4,
+            "score_denominator": 500,
+            "score_numerator": 23234932,
+            "tree_index": 1,
+            "used_leaves": 3,
+            "witness": [
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+      }
+    ]
+  }
+}

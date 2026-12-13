@@ -1,0 +1,102 @@
+{
+  "noisy_counts": [
+    [
+      [
+        15086,
+        1123
+      ],
+      [
+        6826,
+        1662
+      ],
+      [
+        10034,
+        4115
+      ],
+      [
+        4750,
+        2957
+      ],
+      [
+        4342,
+        4492
+      ],
+      [
+        3716,
+        6293
+      ],
+      [
+        5578,
+        18666
+      ],
+      [
+        1131,
+        9213
+      ]
+    ],
+    [
+      [
+        5658,
+        196
+      ],
+      [
+        975,
+        233
+      ],
+      [
+        13569,
+        34678
+      ],
+      [
+        6743,
+        5939
+      ],
+      [
+        2264,
+        1891
+      ],
+      [
+        16891,
+        5355
+      ],
+      [
+        4295,
+        64
+      ],
+      [
+        1065,
+        149
+      ]
+    ]
+  ],
+  "public": {
+    "alpha_exact": "4*log(5/4)",
+    "alpha_rational_upper": {
+      "decimal": "1",
+      "denominator": 1,
+      "numerator": 1
+    },
+    "beta": {
+      "decimal": "0.8",
+      "denominator": 5,
+      "numerator": 4
+    },
+    "common_second_moment": "per-tree sum of released label-one finest-cell counts",
+    "complete_observed_release": "noisy counts and public postprocessing only",
+    "coordinate_count": 32,
+    "depth": 3,
+    "finest_cells": 8,
+    "integer_l1_sensitivity": 4,
+    "likelihood_factor_exact": {
+      "decimal": "2.44140625",
+      "denominator": 256,
+      "numerator": 625
+    },
+    "mode": "finest",
+    "n": 100000,
+    "nodes_per_tree": 15,
+    "randomness_model": "independent ideal uniform integers; secrets.randbelow",
+    "tree_count": 2
+  },
+  "schema": "joint-binary-tree-release-v1"
+}

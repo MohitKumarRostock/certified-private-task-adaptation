@@ -1,0 +1,46 @@
+{
+  "frozen_scientific_bytes": 11075956,
+  "frozen_scientific_files": 113,
+  "immutable_metadata": "Frozen protocol/result metadata may retain historical descriptions. Its bytes are unchanged because other retained artifacts bind their hashes. It is provenance data, not a dependency on an external document.",
+  "input_boundary": "No raw Covertype source/cache is distributed or required for retained replay. Public simulation draws are synthetic and fully retained.",
+  "new_random_or_private_producers_in_default_runner": false,
+  "numerical_assertion_scope": "Checks establish exact arithmetic and implementation agreement under declared mathematical sampling/privacy assumptions, not physical random-source independence or hardware privacy.",
+  "public_source_verification": "Optional public-development routing verification requires the pinned Covertype source file. It is not part of default retained-result replay.",
+  "reference_tag": "reference-v0.6",
+  "replay_manifest": "REPLAY_INPUTS.json",
+  "schema": "standalone-scientific-export-v1",
+  "source_policy": "Scientific Python, protocols, models, released counts and numeric results are retained byte for byte. New orchestration uses separate build outputs.",
+  "verification_scope_exceptions": [
+    {
+      "adapter": "reproduction/export_adapters.py: original-application and refined-application",
+      "count": 4,
+      "effect": "These same four non-numerical document hashes are not verified in each of the original and refinement audits. All numerical checks and every exported-source, protocol, model and release binding remain verified. The original full document lock is not claimed as verified.",
+      "files": [
+        {
+          "expected_sha256": "b88a04a9210d272cca9a16cdc0ab09761526d9faa0cb6c4ef901297e0916d256",
+          "path": "application/data_audit.md"
+        },
+        {
+          "expected_sha256": "42206c57410e10c1b787cccb73cf3ba3fe8a8bc2fa02ea4ef74f815c309655e9",
+          "path": "application/design_audit.md"
+        },
+        {
+          "expected_sha256": "069202350e518fe57f6e17a507788fb6af215fe8b573c01fe7e54afa0afa6cf0",
+          "path": "application/geometric_control_audit.md"
+        },
+        {
+          "expected_sha256": "a1d3163615d9993e7ec59d48a0ab2fcd705a2e476ffac80f76a19a9815679697",
+          "path": "application/implementation_audit.md"
+        }
+      ],
+      "kind": "unavailable_narrative_file_bindings",
+      "status": "OMITTED"
+    },
+    {
+      "adapter": "reproduction/export_adapters.py retained-comparison",
+      "effect": "Assessment-reuse replay compares its scientific result JSON, selected-model JSON and numeric CSV. Generated prose and typesetting outputs are outside the export. No numerical comparison is omitted; the independent numeric verifier runs unchanged.",
+      "kind": "generated_presentation_outputs",
+      "status": "NOT_DISTRIBUTED"
+    }
+  ]
+}

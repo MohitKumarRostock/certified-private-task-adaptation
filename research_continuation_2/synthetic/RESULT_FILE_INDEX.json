@@ -1,0 +1,13 @@
+{
+  "ablation": "results/certificate_ablation.csv",
+  "counts_noise_and_bounds": "results/draws_and_bounds.npz",
+  "coverage": "results/coverage_diagnostics.csv",
+  "full_policy_outcomes": "results/policy_outcomes.csv",
+  "invariants": "results/invariant_checks.json",
+  "lock": "protocol_lock.json",
+  "model_catalog": "models.json",
+  "paired_differences": "results/paired_comparisons.csv",
+  "protocol": "protocol.json",
+  "run": "results/run_record.json",
+  "summaries": "results/policy_summary.csv"
+}

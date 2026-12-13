@@ -1,0 +1,17 @@
+{
+  "DP_noise_seeds_published": false,
+  "algorithm": "partial Fisher-Yates; secrets.randbelow(M-i), i=0,...,n-1",
+  "assessment_n": 100000,
+  "files": {
+    "assessment_indices.npy": "e5db505fd3695d1817edfc44bd1d1bd51242c07079e9ad3ba1c4585dd61f0673",
+    "reserved_training_indices.npy": "d963085416d2fcb4eacdc21de1badfa2b1731d85e11720ccd7b2a774c3c9e894"
+  },
+  "fresh_record_values_accessed": false,
+  "partition_public": true,
+  "pool_n": 161012,
+  "pool_original_role_sha256": "e1cb69ea361f04383a7784ba1b7856f71fec47e644a7bd7199325658cb909567",
+  "randomness_model": "independent ideal uniform integers; no fixed pseudorandom seed",
+  "reserved_training_n": 61012,
+  "schema": "uniform-finite-pool-partition-v1",
+  "time_utc": "2026-12-13T07:41:55.324523+00:00"
+}

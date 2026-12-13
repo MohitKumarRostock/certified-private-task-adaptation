@@ -1,0 +1,291 @@
+{
+  "additional_protected_training_records": 0,
+  "fit_is_post_assessment_development": true,
+  "new_randomness_or_private_release": false,
+  "private_training_models_refit": false,
+  "protocol_sha256": "69cf6594e912fffcfc6b444ea336ffef138d829b03be6f308e6161cb95fedc47",
+  "public_histograms": [
+    [
+      [
+        3024,
+        205
+      ],
+      [
+        1344,
+        327
+      ],
+      [
+        2087,
+        859
+      ],
+      [
+        943,
+        606
+      ],
+      [
+        842,
+        875
+      ],
+      [
+        786,
+        1300
+      ],
+      [
+        1101,
+        3643
+      ],
+      [
+        214,
+        1844
+      ]
+    ],
+    [
+      [
+        1126,
+        33
+      ],
+      [
+        188,
+        36
+      ],
+      [
+        2732,
+        6881
+      ],
+      [
+        1346,
+        1248
+      ],
+      [
+        455,
+        385
+      ],
+      [
+        3448,
+        1039
+      ],
+      [
+        859,
+        12
+      ],
+      [
+        187,
+        25
+      ]
+    ]
+  ],
+  "public_labels": 20000,
+  "public_role_index_sha256": "60e0c17e2a61791f88882d27accad24655e8e418f40364504ba2243a8fc00bc2",
+  "schema": "matched-public-only-fit-v1",
+  "source_access": "Compressed source scanned by index; only public-development rows parsed into features/targets. No protected or unused row is parsed, routed or aggregated.",
+  "source_compressed_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "training_source": "Original 20000 public-development records only; frozen representation, score and trees.",
+  "trees": [
+    {
+      "arithmetic_counts": {
+        "codebooks": 1364,
+        "diagnostic_book_rows_stored": 0,
+        "node_action_evaluations": 75075,
+        "peak_scalar_backpointer_states": 28,
+        "split_pair_evaluations": 24552
+      },
+      "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+      "models": {
+        "1": {
+          "codebook_id": 5,
+          "codebook_ticks": [
+            5
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.25",
+            "denominator": 4,
+            "numerator": 1
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 400,
+          "score_numerator": 2000000,
+          "tree_index": 0,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "2": {
+          "codebook_id": 44,
+          "codebook_ticks": [
+            3,
+            6
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.2272105",
+            "denominator": 2000000,
+            "numerator": 454421
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 500,
+          "score_numerator": 2272105,
+          "tree_index": 0,
+          "used_leaves": 2,
+          "witness": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        "4": {
+          "codebook_id": 44,
+          "codebook_ticks": [
+            3,
+            6
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.2272105",
+            "denominator": 2000000,
+            "numerator": 454421
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 500,
+          "score_numerator": 2272105,
+          "tree_index": 0,
+          "used_leaves": 2,
+          "witness": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      },
+      "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+    },
+    {
+      "arithmetic_counts": {
+        "codebooks": 1364,
+        "diagnostic_book_rows_stored": 0,
+        "node_action_evaluations": 75075,
+        "peak_scalar_backpointer_states": 28,
+        "split_pair_evaluations": 24552
+      },
+      "arithmetic_scope": "exact Python integer scores and rational final comparisons; counted solver events only",
+      "models": {
+        "1": {
+          "codebook_id": 5,
+          "codebook_ticks": [
+            5
+          ],
+          "max_leaves": 1,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.25",
+            "denominator": 4,
+            "numerator": 1
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 400,
+          "score_numerator": 2000000,
+          "tree_index": 1,
+          "used_leaves": 1,
+          "witness": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "2": {
+          "codebook_id": 51,
+          "codebook_ticks": [
+            4,
+            6
+          ],
+          "max_leaves": 2,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.241118",
+            "denominator": 500000,
+            "numerator": 120559
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 500,
+          "score_numerator": 2411180,
+          "tree_index": 1,
+          "used_leaves": 2,
+          "witness": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        "4": {
+          "codebook_id": 44,
+          "codebook_ticks": [
+            3,
+            6
+          ],
+          "max_leaves": 4,
+          "max_outputs": 4,
+          "public_depth": 3,
+          "public_empirical_risk": {
+            "decimal": "0.2317807",
+            "denominator": 10000000,
+            "numerator": 2317807
+          },
+          "q": 10,
+          "r": 4,
+          "score_denominator": 500,
+          "score_numerator": 2317807,
+          "tree_index": 1,
+          "used_leaves": 3,
+          "witness": [
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      },
+      "tie_rule": "objective, fewer retained leaves, catalog order; smaller split and action within book"
+    }
+  ]
+}

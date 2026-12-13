@@ -1,0 +1,20 @@
+{
+  "amended_runner_sha256": "483f4964ea554bda0bc14f415b1a12d6b94b956a5b495b8dbce78383c09c35b1",
+  "assessment_accessed_before_amendment": false,
+  "changes_to_task_family_budget_or_decisions": false,
+  "fitted_models_changed": false,
+  "original_runner_sha256": "bdef7d4a8d11020a9d4cc0bc007c991dc66891b57e08f49e3b2bc2e614d41837",
+  "original_source_snapshot": "history/run_application_before_transcript_fix.py",
+  "private_noise_redrawn": false,
+  "protected_contract_sha256": "48de7835aae697b9291f3f62a24bf1264ae0c7d37a3b4f1f60334bea9e87b112",
+  "public_protocol_date": "2026-12-13",
+  "reason": "Remove an unpublished post-private training timestamp from the declared observable transcript. The fixed public protocol date replaces it.",
+  "retained_training_artifacts": {
+    "training_all_nodes_release.json": "7495f6460073ea88c856882f93adc9a86046fe8696e138b646217d0e1b2af64f",
+    "training_finest_release.json": "e7ba302b0df2ccb46985c88fb280a4b3879347b83f268d26e807d8982e952c1a",
+    "training_models.json": "004cfc354d24ce14e6d3c5f534ec1427c30baff6a106ea841baf9a790b1b646f"
+  },
+  "schema": "note24-transcript-only-runner-amendment-v1",
+  "stage": "after training, before any assessment release",
+  "training_timestamp_published": false
+}

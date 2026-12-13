@@ -1,0 +1,222 @@
+{
+  "analytic_design_reason": "Weak-anchor headroom .0081 exceeds gamma .005; good-anchor headroom .0001 is below gamma. This was chosen before simulated outcomes.",
+  "anchor_tie_rule": "prefer public anchor when paired certificate bounds tie",
+  "anchors": {
+    "good_rr": {
+      "model_id": 265,
+      "true_continuous_headroom": {
+        "decimal": 0.0001,
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "true_risk": {
+        "decimal": 0.242,
+        "denominator": 500,
+        "numerator": 121
+      }
+    },
+    "weak_constant": {
+      "model_id": 10,
+      "true_continuous_headroom": {
+        "decimal": 0.0081,
+        "denominator": 10000,
+        "numerator": 81
+      },
+      "true_risk": {
+        "decimal": 0.25,
+        "denominator": 4,
+        "numerator": 1
+      }
+    }
+  },
+  "assessment_erm_certificate": "B(assessment ERM) is computed and reported; same predictions and n records. Fitting alone one pass; fitting with this certificate two passes. No extra privacy allocation.",
+  "assessment_sizes": [
+    50,
+    200,
+    1000,
+    5000,
+    20000,
+    50000
+  ],
+  "authorization": "Root approved the pre-outcome protocol plan for execution.",
+  "client_record_date": "2026-12-13",
+  "codebook_grid_q": 10,
+  "codebook_lengths": [
+    1,
+    2
+  ],
+  "continuous_grid_allowance": {
+    "decimal": 0.0025,
+    "denominator": 400,
+    "numerator": 1
+  },
+  "continuous_optimum": {
+    "decimal": 0.2419,
+    "denominator": 10000,
+    "numerator": 2419
+  },
+  "coordinate_order": [
+    "H0Y0",
+    "H0Y1",
+    "H1Y0",
+    "H1Y1"
+  ],
+  "cost_scope": "Policy-implied role-record counts, not observed simulator acquisition savings. Public-only=0; assessment ERM=n; gates=n+(M-n)*run; unconditional TWO-ROLE pipeline=M.",
+  "count_sampler": "NumPy Generator.multivariate_hypergeometric, method=marginals",
+  "counterfactual_training": "Always generate the common complement histogram and its independent noise in this PUBLIC simulation, including stop replicates.",
+  "excluded_cost_comparison": "A reserved-only learner without assessment uses M-n records and is a different protocol; no claim of improvement over every unconditional learner.",
+  "gamma": {
+    "decimal": 0.005,
+    "denominator": 200,
+    "numerator": 1
+  },
+  "gate_rule": "stop iff clipped paired finite-family B plus 1/400 is strictly below 1/200",
+  "geometric_beta": {
+    "decimal": 0.6666666666666666,
+    "denominator": 3,
+    "numerator": 2
+  },
+  "grid_optimum": {
+    "decimal": 0.242,
+    "denominator": 500,
+    "numerator": 121
+  },
+  "master_seed": 2026121306,
+  "model_descriptions": 418,
+  "model_tie_order": "codebook length then lexicographic values; root before two leaves; lexicographic assignments",
+  "name": "Public finite-pool comparison of paired training gates",
+  "no_outcome_adaptation": "No law, threshold, seed, replicate-count or n changes after first outcomes; all outcomes retained. No repeated run for preferred outcomes.",
+  "noise_failure": {
+    "decimal": 0.01,
+    "denominator": 100,
+    "numerator": 1
+  },
+  "noise_sampler": "difference of independent geometric failure counts; success is a uniform integer in {0,1,2} equal to zero",
+  "paired_contrasts": [
+    [
+      "two_anchor_gate",
+      "public_anchor_gate"
+    ],
+    [
+      "two_anchor_gate",
+      "assessment_erm"
+    ],
+    [
+      "two_anchor_gate",
+      "unconditional_two_role"
+    ],
+    [
+      "assessment_erm",
+      "public_only_unassessed"
+    ],
+    [
+      "unconditional_two_role",
+      "public_only_unassessed"
+    ]
+  ],
+  "per_role_central_privacy": "alpha=2 log(3/2)<1; disjoint roles compose by maximum",
+  "policies": [
+    "public_only_unassessed",
+    "assessment_erm",
+    "public_anchor_gate",
+    "two_anchor_gate",
+    "unconditional_two_role"
+  ],
+  "population_counts": [
+    32500,
+    17500,
+    17500,
+    32500
+  ],
+  "population_size": 100000,
+  "public_synthetic_only": true,
+  "purpose": "Compare useful fitting, reuse of assessment ERM, and paired certification under matched simulated releases.",
+  "query_privacy": "epsilon=log(4)",
+  "radii": [
+    {
+      "assessment_n": 50,
+      "certificate_denominator": 25000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 26508050,
+      "sampling_radius": 0.230161,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 230161,
+      "training_n": 99950
+    },
+    {
+      "assessment_n": 200,
+      "certificate_denominator": 100000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 37999000,
+      "sampling_radius": 0.114995,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 114995,
+      "training_n": 99800
+    },
+    {
+      "assessment_n": 1000,
+      "certificate_denominator": 500000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 66221000,
+      "sampling_radius": 0.051221,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 51221,
+      "training_n": 99000
+    },
+    {
+      "assessment_n": 5000,
+      "certificate_denominator": 2500000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 127195000,
+      "sampling_radius": 0.022439,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 22439,
+      "training_n": 95000
+    },
+    {
+      "assessment_n": 20000,
+      "certificate_denominator": 10000000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 220920000,
+      "sampling_radius": 0.010296,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 10296,
+      "training_n": 80000
+    },
+    {
+      "assessment_n": 50000,
+      "certificate_denominator": 25000000000000,
+      "noise_radius": 15,
+      "omega_denominator": 1000000,
+      "omega_numerator": 272400000,
+      "sampling_radius": 0.005148,
+      "sampling_radius_denominator": 1000000,
+      "sampling_radius_numerator": 5148,
+      "training_n": 50000
+    }
+  ],
+  "replacement_sensitivity": 2,
+  "replicates_per_size": 1000,
+  "reporting": "All n and both public-anchor contexts; risk means/Monte Carlo SE, paired differences/SE, stop and anchor rates, role counts, logical optimization passes, coverage diagnostics, event-conditioned regret and pathwise run-set checks.",
+  "sampling_failure": {
+    "decimal": 0.04,
+    "denominator": 25,
+    "numerator": 1
+  },
+  "seed_rule": "SeedSequence([master_seed, assessment_n, replicate_0_based, stream]); PCG64",
+  "separate_ablation": "Clip individual upper/lower risk endpoints to [0,1], subtract, clip difference; compare public, ERM and min-of-two certificates with paired versions.",
+  "simulation_scope": "Seeded public pseudorandom simulation of mathematical mechanisms; not a private deployment or empirical privacy proof.",
+  "sorted_codebooks": 77,
+  "streams": {
+    "0": "multivariate hypergeometric assessment counts",
+    "1": "assessment geometric noise",
+    "2": "reserved-training geometric noise"
+  },
+  "tree": "Two fixed finest cells H0 and H1; root or two-leaf pruning; cap two.",
+  "version": "1.0"
+}

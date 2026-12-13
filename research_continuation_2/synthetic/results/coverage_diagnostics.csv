@@ -1,0 +1,13 @@
+assessment_n,replicates,assessment_noise_event_rate,training_noise_event_rate_diagnostic_only,sampling_event_rate,joint_component_event_rate,combined_coordinate_envelope_rate,erm_continuous_headroom_coverage_rate,anchor,public_continuous_headroom_coverage_rate,selected_anchor_continuous_headroom_coverage_rate
+50,1000,0.996,0.99,0.998,0.994,0.999,1.0,weak_constant,1.0,1.0
+50,1000,0.996,0.99,0.998,0.994,0.999,1.0,good_rr,1.0,1.0
+200,1000,0.996,0.998,1.0,0.996,1.0,1.0,weak_constant,1.0,1.0
+200,1000,0.996,0.998,1.0,0.996,1.0,1.0,good_rr,1.0,1.0
+1000,1000,0.997,0.994,1.0,0.997,1.0,1.0,weak_constant,1.0,1.0
+1000,1000,0.997,0.994,1.0,0.997,1.0,1.0,good_rr,1.0,1.0
+5000,1000,0.989,0.991,1.0,0.989,1.0,1.0,weak_constant,1.0,1.0
+5000,1000,0.989,0.991,1.0,0.989,1.0,1.0,good_rr,1.0,1.0
+20000,1000,0.994,0.993,1.0,0.994,1.0,1.0,weak_constant,1.0,1.0
+20000,1000,0.994,0.993,1.0,0.994,1.0,1.0,good_rr,1.0,1.0
+50000,1000,0.997,0.992,0.999,0.996,0.999,1.0,weak_constant,1.0,1.0
+50000,1000,0.997,0.992,0.999,0.996,0.999,1.0,good_rr,1.0,1.0

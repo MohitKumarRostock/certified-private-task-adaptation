@@ -1,0 +1,10 @@
+{
+  "assertions": 72,
+  "checker_sha256": "22c56c9b3a08f882f6e4ba2441664093eb229b6d479c34d73472771c5875f0da",
+  "fixtures": 12,
+  "independent_method": "Exhaustive pruning enumeration and direct loss probabilities; compare new producer only on public synthetic counts.",
+  "new_noise_drawn": false,
+  "producer_sha256_at_review": "68d6984ece718cf710dd792f95b1d11709a275dfc116cf538137f101ca95fc4d",
+  "raw_records_read": false,
+  "status": "passed"
+}

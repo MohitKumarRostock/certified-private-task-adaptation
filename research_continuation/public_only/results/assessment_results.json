@@ -1,0 +1,1342 @@
+{
+  "additional_privacy_budget": {
+    "decimal": "0",
+    "denominator": 1,
+    "numerator": 0
+  },
+  "assessment_n": 200000,
+  "confidence": {
+    "finest_noise_event_failure_bound": {
+      "decimal": "0.005",
+      "denominator": 200,
+      "numerator": 1
+    },
+    "joint_with_original_all_node_event_failure_bound": {
+      "decimal": "0.01",
+      "denominator": 100,
+      "numerator": 1
+    },
+    "new_failure_allocation": {
+      "decimal": "0",
+      "denominator": 1,
+      "numerator": 0
+    },
+    "sampling_assumption": "None for finite-benchmark target; no population claim.",
+    "simultaneous_for_all_listed_fits_and_pairs": true
+  },
+  "fresh_validation": false,
+  "new_protected_record_access": false,
+  "new_randomness": false,
+  "noise_bound": 74,
+  "original_primary_results_changed": false,
+  "paired_program_comparisons": [
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 1,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.249925",
+          "denominator": 40000,
+          "numerator": 9997
+        },
+        "lower": {
+          "decimal": "0.248445",
+          "denominator": 200000,
+          "numerator": 49689
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.251405",
+          "denominator": 200000,
+          "numerator": 50281
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.249925",
+          "denominator": 40000,
+          "numerator": 9997
+        },
+        "lower": {
+          "decimal": "0.248445",
+          "denominator": 200000,
+          "numerator": 49689
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.251405",
+          "denominator": 200000,
+          "numerator": 50281
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 1,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.249925",
+          "denominator": 40000,
+          "numerator": 9997
+        },
+        "lower": {
+          "decimal": "0.248445",
+          "denominator": 200000,
+          "numerator": 49689
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.251405",
+          "denominator": 200000,
+          "numerator": 50281
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.249925",
+          "denominator": 40000,
+          "numerator": 9997
+        },
+        "lower": {
+          "decimal": "0.248445",
+          "denominator": 200000,
+          "numerator": 49689
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.251405",
+          "denominator": 200000,
+          "numerator": 50281
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 2,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 2,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 4,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": true,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 4,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 1,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.24997875",
+          "denominator": 800000,
+          "numerator": 199983
+        },
+        "lower": {
+          "decimal": "0.24849875",
+          "denominator": 800000,
+          "numerator": 198799
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.25145875",
+          "denominator": 800000,
+          "numerator": 201167
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.24997875",
+          "denominator": 800000,
+          "numerator": 199983
+        },
+        "lower": {
+          "decimal": "0.24849875",
+          "denominator": 800000,
+          "numerator": 198799
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.25145875",
+          "denominator": 800000,
+          "numerator": 201167
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 1,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.24997875",
+          "denominator": 800000,
+          "numerator": 199983
+        },
+        "lower": {
+          "decimal": "0.24849875",
+          "denominator": 800000,
+          "numerator": 198799
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.25145875",
+          "denominator": 800000,
+          "numerator": 201167
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.24997875",
+          "denominator": 800000,
+          "numerator": 199983
+        },
+        "lower": {
+          "decimal": "0.24849875",
+          "denominator": 800000,
+          "numerator": 198799
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.25145875",
+          "denominator": 800000,
+          "numerator": 201167
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 2,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.2410326",
+          "denominator": 5000000,
+          "numerator": 1205163
+        },
+        "lower": {
+          "decimal": "0.2394934",
+          "denominator": 5000000,
+          "numerator": 1197467
+        },
+        "radius": {
+          "decimal": "0.0015392",
+          "denominator": 312500,
+          "numerator": 481
+        },
+        "upper": {
+          "decimal": "0.2425718",
+          "denominator": 5000000,
+          "numerator": 1212859
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.2410326",
+          "denominator": 5000000,
+          "numerator": 1205163
+        },
+        "lower": {
+          "decimal": "0.2394934",
+          "denominator": 5000000,
+          "numerator": 1197467
+        },
+        "radius": {
+          "decimal": "0.0015392",
+          "denominator": 312500,
+          "numerator": 481
+        },
+        "upper": {
+          "decimal": "0.2425718",
+          "denominator": 5000000,
+          "numerator": 1212859
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 2,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.2410326",
+          "denominator": 5000000,
+          "numerator": 1205163
+        },
+        "lower": {
+          "decimal": "0.2394934",
+          "denominator": 5000000,
+          "numerator": 1197467
+        },
+        "radius": {
+          "decimal": "0.0015392",
+          "denominator": 312500,
+          "numerator": 481
+        },
+        "upper": {
+          "decimal": "0.2425718",
+          "denominator": 5000000,
+          "numerator": 1212859
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.2410326",
+          "denominator": 5000000,
+          "numerator": 1205163
+        },
+        "lower": {
+          "decimal": "0.2394934",
+          "denominator": 5000000,
+          "numerator": 1197467
+        },
+        "radius": {
+          "decimal": "0.0015392",
+          "denominator": 312500,
+          "numerator": 481
+        },
+        "upper": {
+          "decimal": "0.2425718",
+          "denominator": 5000000,
+          "numerator": 1212859
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 4,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.23247052",
+          "denominator": 25000000,
+          "numerator": 5811763
+        },
+        "lower": {
+          "decimal": "0.23081588",
+          "denominator": 25000000,
+          "numerator": 5770397
+        },
+        "radius": {
+          "decimal": "0.00165464",
+          "denominator": 12500000,
+          "numerator": 20683
+        },
+        "upper": {
+          "decimal": "0.23412516",
+          "denominator": 25000000,
+          "numerator": 5853129
+        }
+      },
+      "private_training_mode": "finest",
+      "public_risk": {
+        "center": {
+          "decimal": "0.23247052",
+          "denominator": 25000000,
+          "numerator": 5811763
+        },
+        "lower": {
+          "decimal": "0.23081588",
+          "denominator": 25000000,
+          "numerator": 5770397
+        },
+        "radius": {
+          "decimal": "0.00165464",
+          "denominator": 12500000,
+          "numerator": 20683
+        },
+        "upper": {
+          "decimal": "0.23412516",
+          "denominator": 25000000,
+          "numerator": 5853129
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "certifies_private_improvement_at_least_0_01": false,
+      "certifies_strict_private_improvement": false,
+      "certifies_strict_public_improvement": false,
+      "comparison": "Risk(public-only fitted predictor)-Risk(original private fitted predictor)",
+      "comparison_is_class_gain": false,
+      "excludes_private_improvement_0_01": true,
+      "identical_integrated_binary_loss_on_every_finest_cell": true,
+      "identical_prediction_distribution_on_every_finest_cell": true,
+      "interpretation": "algebraic risk equality for every law on the declared binary target domain",
+      "leaf_cap": 4,
+      "paired_center": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_radius": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "paired_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "positive_direction": "Improvement due to the particular private fitted predictor over this public-only comparator.",
+      "primary": false,
+      "private_risk_on_finest_assessment": {
+        "center": {
+          "decimal": "0.23247052",
+          "denominator": 25000000,
+          "numerator": 5811763
+        },
+        "lower": {
+          "decimal": "0.23081588",
+          "denominator": 25000000,
+          "numerator": 5770397
+        },
+        "radius": {
+          "decimal": "0.00165464",
+          "denominator": 12500000,
+          "numerator": 20683
+        },
+        "upper": {
+          "decimal": "0.23412516",
+          "denominator": 25000000,
+          "numerator": 5853129
+        }
+      },
+      "private_training_mode": "all_nodes",
+      "public_risk": {
+        "center": {
+          "decimal": "0.23247052",
+          "denominator": 25000000,
+          "numerator": 5811763
+        },
+        "lower": {
+          "decimal": "0.23081588",
+          "denominator": 25000000,
+          "numerator": 5770397
+        },
+        "radius": {
+          "decimal": "0.00165464",
+          "denominator": 12500000,
+          "numerator": 20683
+        },
+        "upper": {
+          "decimal": "0.23412516",
+          "denominator": 25000000,
+          "numerator": 5853129
+        }
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    }
+  ],
+  "protocol_sha256": "69cf6594e912fffcfc6b444ea336ffef138d829b03be6f308e6161cb95fedc47",
+  "public_fit_sha256": "0fe7b2ea9c580ff89b04a5195b4353cd4e51e2c0a62afb521fd375b86a0c65ce",
+  "public_only_fitted_risks_and_class_headroom": [
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": false,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 1,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.00296",
+        "denominator": 12500,
+        "numerator": 37
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.249925",
+          "denominator": 40000,
+          "numerator": 9997
+        },
+        "lower": {
+          "decimal": "0.248445",
+          "denominator": 200000,
+          "numerator": 49689
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.251405",
+          "denominator": 200000,
+          "numerator": 50281
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.248445",
+        "denominator": 200000,
+        "numerator": 49689
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.251405",
+        "denominator": 200000,
+        "numerator": 50281
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": true,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 2,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.003256",
+        "denominator": 125000,
+        "numerator": 407
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.22609378",
+        "denominator": 50000000,
+        "numerator": 11304689
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.22934978",
+        "denominator": 50000000,
+        "numerator": 11467489
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": true,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 4,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.003256",
+        "denominator": 125000,
+        "numerator": 407
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.22772178",
+          "denominator": 50000000,
+          "numerator": 11386089
+        },
+        "lower": {
+          "decimal": "0.22609378",
+          "denominator": 50000000,
+          "numerator": 11304689
+        },
+        "radius": {
+          "decimal": "0.001628",
+          "denominator": 250000,
+          "numerator": 407
+        },
+        "upper": {
+          "decimal": "0.22934978",
+          "denominator": 50000000,
+          "numerator": 11467489
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.22609378",
+        "denominator": 50000000,
+        "numerator": 11304689
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.22934978",
+        "denominator": 50000000,
+        "numerator": 11467489
+      },
+      "tree": "score",
+      "tree_index": 0
+    },
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": false,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 1,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.00296",
+        "denominator": 12500,
+        "numerator": 37
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.24997875",
+          "denominator": 800000,
+          "numerator": 199983
+        },
+        "lower": {
+          "decimal": "0.24849875",
+          "denominator": 800000,
+          "numerator": 198799
+        },
+        "radius": {
+          "decimal": "0.00148",
+          "denominator": 25000,
+          "numerator": 37
+        },
+        "upper": {
+          "decimal": "0.25145875",
+          "denominator": 800000,
+          "numerator": 201167
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.24849875",
+        "denominator": 800000,
+        "numerator": 198799
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.25145875",
+        "denominator": 800000,
+        "numerator": 201167
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": false,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 2,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.0030784",
+        "denominator": 156250,
+        "numerator": 481
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.2410326",
+          "denominator": 5000000,
+          "numerator": 1205163
+        },
+        "lower": {
+          "decimal": "0.2394934",
+          "denominator": 5000000,
+          "numerator": 1197467
+        },
+        "radius": {
+          "decimal": "0.0015392",
+          "denominator": 312500,
+          "numerator": 481
+        },
+        "upper": {
+          "decimal": "0.2425718",
+          "denominator": 5000000,
+          "numerator": 1212859
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.2394934",
+        "denominator": 5000000,
+        "numerator": 1197467
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.2425718",
+        "denominator": 5000000,
+        "numerator": 1212859
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    },
+    {
+      "absolute_risk_target": {
+        "decimal": "0.23",
+        "denominator": 100,
+        "numerator": 23
+      },
+      "certifies_absolute_risk_target": false,
+      "class_regret_bound_method": "Conservative subtraction U(public fit)-L(shared finite class); not a paired class bound.",
+      "class_risk_changes_with_training_procedure": false,
+      "leaf_cap": 4,
+      "public_only_class_regret_lower": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_only_class_regret_upper": {
+        "decimal": "0.00330928",
+        "denominator": 6250000,
+        "numerator": 20683
+      },
+      "public_only_risk": {
+        "center": {
+          "decimal": "0.23247052",
+          "denominator": 25000000,
+          "numerator": 5811763
+        },
+        "lower": {
+          "decimal": "0.23081588",
+          "denominator": 25000000,
+          "numerator": 5770397
+        },
+        "radius": {
+          "decimal": "0.00165464",
+          "denominator": 12500000,
+          "numerator": 20683
+        },
+        "upper": {
+          "decimal": "0.23412516",
+          "denominator": 25000000,
+          "numerator": 5853129
+        }
+      },
+      "shared_finite_class_lower": {
+        "decimal": "0.23081588",
+        "denominator": 25000000,
+        "numerator": 5770397
+      },
+      "shared_finite_class_upper": {
+        "decimal": "0.23412516",
+        "denominator": 25000000,
+        "numerator": 5853129
+      },
+      "tree": "ordinary_axis",
+      "tree_index": 1
+    }
+  ],
+  "schema": "public-only-retrospective-comparison-v1",
+  "scope": "Retrospective comparison on the uniform law of the original 200000 assessment records."
+}

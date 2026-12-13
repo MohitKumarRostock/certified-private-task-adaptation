@@ -1,0 +1,22 @@
+{
+  "files": {
+    "inputs/application_result.json": "cdec2857ba6173fa051d9e2131c21084c1e1e159f2d2ff2eed2eaf9fd596cde3",
+    "inputs/assessment_finest_release.json": "f8a181ab7d80f9a9bbd45a89783888f500eb4e7e7aef92f94ec60d7b3d8d079e",
+    "inputs/original_protocol.json": "9b2464a085a1faa47386292d04dfd298cf84ad1e7b0ecab8b720251388b3e631",
+    "inputs/post_assessment_box_refinement.json": "c6219ee68d5792cd3c71be6aff83d93ee9d6c37d8114b7c250b9a8878d55f5ba",
+    "inputs/public_models.json": "b8c22c06141f9234a8ceec0d5f4621fc292fabb9cd1f887606f0f7bfe66754cc",
+    "inputs/role_manifest.json": "9583ffffe14d59774c500d40d2b9919ed55dd9c283892abfb9fc5f85c0ffa70e",
+    "inputs/source_provenance.json": "115edf9d10ebb3d5a24524da53a82ca1ef7e49c1e48dca9d74d00a70016fa249",
+    "inputs/training_models.json": "004cfc354d24ce14e6d3c5f534ec1427c30baff6a106ea841baf9a790b1b646f",
+    "protocol.json": "69cf6594e912fffcfc6b444ea336ffef138d829b03be6f308e6161cb95fedc47",
+    "public_only_comparison.py": "0609ec903745fd8f34d670646b6250272aa69be2a9bfb1f80a9c9bfe4fe7b829",
+    "vendor/private_tree_application.py": "c9eb173d2fcc52b1056f6dc3037306d31fc62a2aca10515eb3ee34a21429583a",
+    "vendor/public_application.py": "e238dfc01adbbbfd19fe703ac700d65aeb6b140ce27bbc5ae91b53eb8b689403"
+  },
+  "lock_scope": "Local chronology record, not independent preregistration or a fresh test.",
+  "new_assessment_endpoints_computed": false,
+  "new_public_fit_completed": false,
+  "original_assessment_results_already_inspected": true,
+  "schema": "public-only-retrospective-local-lock-v1",
+  "time_utc": "2026-12-13T07:27:08.815722+00:00"
+}

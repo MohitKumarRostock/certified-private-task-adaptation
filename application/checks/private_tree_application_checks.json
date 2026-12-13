@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "assertions": 2377,
+  "targeted_rejections": 2,
+  "no_noise_drawn": true,
+  "no_application_data_read": true,
+  "source_sha256": "c9eb173d2fcc52b1056f6dc3037306d31fc62a2aca10515eb3ee34a21429583a"
+}

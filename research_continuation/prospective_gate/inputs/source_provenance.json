@@ -1,0 +1,12 @@
+{
+  "compressed_bytes": 11240707,
+  "compressed_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "dataset": "Covertype",
+  "features": 54,
+  "records": 581012,
+  "sampling_scope": "Spatial benchmark; source does not establish iid ecological sampling.",
+  "source_doi": "10.24432/C50K5N",
+  "source_hash_scope": "Public acquisition provenance; not a hash released by the protected-record mechanism.",
+  "source_license": "CC BY 4.0 (UCI metadata)",
+  "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/covtype/covtype.data.gz"
+}

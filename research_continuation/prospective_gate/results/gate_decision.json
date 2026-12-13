@@ -1,0 +1,40 @@
+{
+  "assessment_records_indexed": 100000,
+  "assessment_results_sha256": "2db63e11fac817c92bdcdeae41c3854ebdd736a7fb2e85ff89e4abdd177c478f",
+  "complete_procedure_alpha_exact": "4*log(5/4)",
+  "complete_procedure_alpha_upper": {
+    "decimal": "1",
+    "denominator": 1,
+    "numerator": 1
+  },
+  "continuous_headroom_upper": {
+    "decimal": "0.00603608",
+    "denominator": 12500000,
+    "numerator": 75451
+  },
+  "decision": "stop",
+  "decision_scope": "Exclusion of gain0.01over the frozen public-only fit within this score-tree continuous-summary family; no claim every positive gain is excluded.",
+  "joint_finite_pool_failure_upper": {
+    "decimal": "0.05",
+    "denominator": 20,
+    "numerator": 1
+  },
+  "paired_finite_headroom_upper": {
+    "decimal": "0.00353608",
+    "denominator": 12500000,
+    "numerator": 44201
+  },
+  "primary_leaf_cap": 4,
+  "primary_target": "full_finite_pool",
+  "primary_tree": "score",
+  "requested_gain": {
+    "decimal": "0.01",
+    "denominator": 100,
+    "numerator": 1
+  },
+  "reserved_training_n": 61012,
+  "reserved_training_records_indexed_before_decision": 0,
+  "schema": "prospective-training-access-decision-v1",
+  "stage_order": "after retained assessment, before any reserved-training access",
+  "strict_inequality_required": true
+}

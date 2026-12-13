@@ -1,0 +1,108 @@
+{
+  "contract_sha256": "48de7835aae697b9291f3f62a24bf1264ae0c7d37a3b4f1f60334bea9e87b112",
+  "mode": "finest",
+  "observable_scope": "Noisy counts and public metadata only; no seed or raw count.",
+  "release": {
+    "noisy_counts": [
+      [
+        [
+          29669,
+          2387
+        ],
+        [
+          13648,
+          3264
+        ],
+        [
+          20230,
+          8448
+        ],
+        [
+          9379,
+          5865
+        ],
+        [
+          8555,
+          9118
+        ],
+        [
+          7336,
+          12678
+        ],
+        [
+          11204,
+          37422
+        ],
+        [
+          2147,
+          18706
+        ]
+      ],
+      [
+        [
+          11200,
+          349
+        ],
+        [
+          1986,
+          494
+        ],
+        [
+          26916,
+          70174
+        ],
+        [
+          13399,
+          12003
+        ],
+        [
+          4449,
+          3842
+        ],
+        [
+          33920,
+          10513
+        ],
+        [
+          8440,
+          142
+        ],
+        [
+          1949,
+          324
+        ]
+      ]
+    ],
+    "public": {
+      "alpha_exact": "4*log(9/8)",
+      "alpha_rational_upper": {
+        "decimal": "0.5",
+        "denominator": 2,
+        "numerator": 1
+      },
+      "beta": {
+        "decimal": "0.888888888888889",
+        "denominator": 9,
+        "numerator": 8
+      },
+      "common_second_moment": "per-tree sum of released label-one finest-cell counts",
+      "complete_observed_release": "noisy counts and public postprocessing only",
+      "coordinate_count": 32,
+      "depth": 3,
+      "finest_cells": 8,
+      "integer_l1_sensitivity": 4,
+      "likelihood_factor_exact": {
+        "decimal": "1.601806640625",
+        "denominator": 4096,
+        "numerator": 6561
+      },
+      "mode": "finest",
+      "n": 200000,
+      "nodes_per_tree": 15,
+      "randomness_model": "independent ideal uniform integers; secrets.randbelow",
+      "tree_count": 2
+    },
+    "schema": "joint-binary-tree-release-v1"
+  },
+  "role": "training"
+}

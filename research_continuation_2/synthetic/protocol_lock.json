@@ -1,0 +1,9 @@
+{
+  "analytic_preflight_sha256": "ef835484755f726ccb36756610d92966bbf230f3f61912e681a654c99f95613e",
+  "code_sha256": "48cf1adf9cbb6cb38006ede536d2080b5f1ffadf2ab19a01878ceb9a7599d6e7",
+  "executor_wall_clock_utc": "2026-12-13T15:18:35.893644+00:00",
+  "models_sha256": "9c760410711577fdb27174870d618304b5500d99bbcf10970f9d84bc86a1ecd1",
+  "protocol_sha256": "a7befa251481d22a8c1cd6530b1b80340134ea45cbbce54c2a6234ed5af4db2c",
+  "random_outcomes_generated": false,
+  "rule": "Run checks these hashes before any simulation; existing attempt files block a second run."
+}

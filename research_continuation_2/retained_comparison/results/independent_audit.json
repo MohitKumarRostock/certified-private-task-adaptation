@@ -1,0 +1,168 @@
+{
+  "all_six_decoded_laws_equal": true,
+  "assertions": 1562,
+  "comparison_producer_imported": false,
+  "comparison_source_sha256": "55f78bfa623d5960b2b4c2c8ac0d011e103d0ea126d73079c935bff92fa7ab32",
+  "decoded_laws_checked": 48,
+  "diameter_signed_codebook_pruning_evaluations": 122760,
+  "diameter_witnesses_checked": 12,
+  "endpoint_rows_checked": 12,
+  "method": "Direct randomized-output probabilities, exhaustive pruning/codebook enumeration, independent deterministic tie reconstruction and frozen independent paired-extrema primitives.",
+  "minimum_codebook_pruning_evaluations": 122760,
+  "original_calibration_constants_verified": true,
+  "original_optimizer_imported": false,
+  "paired_attaining_candidates_checked": 48,
+  "paired_signed_codebook_pruning_evaluations": 245520,
+  "primitive_source_sha256": "22c56c9b3a08f882f6e4ba2441664093eb229b6d479c34d73472771c5875f0da",
+  "random_draws": 0,
+  "raw_record_reads": 0,
+  "results_sha256": "c90a0d3963cc8a965cb0719e57e645fee500076cb14392530c7cd1c6c5413876",
+  "rows": [
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 1,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 2,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 4,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 1,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 2,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 4,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 1,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 2,
+      "paired_continuous_upper": {
+        "decimal": "0.00487996",
+        "denominator": 25000000,
+        "numerator": 121999
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 4,
+      "paired_continuous_upper": {
+        "decimal": "0.00603608",
+        "denominator": 12500000,
+        "numerator": 75451
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 1,
+      "paired_continuous_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 1
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 2,
+      "paired_continuous_upper": {
+        "decimal": "0.00634054",
+        "denominator": 50000000,
+        "numerator": 317027
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 1
+    },
+    {
+      "decoded_laws_identical": true,
+      "leaf_cap": 4,
+      "paired_continuous_upper": {
+        "decimal": "0.00686218",
+        "denominator": 50000000,
+        "numerator": 343109
+      },
+      "selected_anchor": "public",
+      "target": "full_finite_pool",
+      "tree_index": 1
+    }
+  ],
+  "selected_models_checked": 6,
+  "status": "passed"
+}

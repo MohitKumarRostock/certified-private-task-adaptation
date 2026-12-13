@@ -1,0 +1,1379 @@
+{
+  "status": "passed",
+  "arithmetic": "Python standard-library Fraction; no floating tolerances",
+  "scope": "Deterministic public finite-law/algorithm validation and analytic finite-sample certificate-power calculation. No sampled application assessment and no private training sampler implementation.",
+  "source_sha256": "f61b92e8f166d941d1a0835051e7372f8bea484e84d8ac3fd7ef53bd685f2920",
+  "public_law": {
+    "H": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "masses": [
+      {
+        "numerator": 1,
+        "denominator": 8,
+        "decimal": "0.125"
+      },
+      {
+        "numerator": 1,
+        "denominator": 8,
+        "decimal": "0.125"
+      },
+      {
+        "numerator": 1,
+        "denominator": 4,
+        "decimal": "0.25"
+      },
+      {
+        "numerator": 0,
+        "denominator": 1,
+        "decimal": "0"
+      },
+      {
+        "numerator": 1,
+        "denominator": 4,
+        "decimal": "0.25"
+      },
+      {
+        "numerator": 0,
+        "denominator": 1,
+        "decimal": "0"
+      },
+      {
+        "numerator": 1,
+        "denominator": 8,
+        "decimal": "0.125"
+      },
+      {
+        "numerator": 1,
+        "denominator": 8,
+        "decimal": "0.125"
+      }
+    ],
+    "Y": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "empty_finest_cells": [
+      3,
+      5
+    ],
+    "public_tree": "complete depth-3 ordered threshold tree",
+    "second_moment": {
+      "numerator": 1,
+      "denominator": 2,
+      "decimal": "0.5"
+    }
+  },
+  "r2": {
+    "r": {
+      "numerator": 2,
+      "denominator": 1,
+      "decimal": "2"
+    },
+    "grid": [
+      {
+        "numerator": 0,
+        "denominator": 1,
+        "decimal": "0"
+      },
+      {
+        "numerator": 1,
+        "denominator": 4,
+        "decimal": "0.25"
+      },
+      {
+        "numerator": 1,
+        "denominator": 2,
+        "decimal": "0.5"
+      },
+      {
+        "numerator": 3,
+        "denominator": 4,
+        "decimal": "0.75"
+      },
+      {
+        "numerator": 1,
+        "denominator": 1,
+        "decimal": "1"
+      }
+    ],
+    "codebook_count": 55,
+    "solutions": {
+      "1": {
+        "cost": {
+          "numerator": -1,
+          "denominator": 4,
+          "decimal": "-0.25"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "codebook_id": 2,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "2": {
+        "cost": {
+          "numerator": -1,
+          "denominator": 4,
+          "decimal": "-0.25"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "codebook_id": 2,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "3": {
+        "cost": {
+          "numerator": -1,
+          "denominator": 4,
+          "decimal": "-0.25"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "codebook_id": 2,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "4": {
+        "cost": {
+          "numerator": -13,
+          "denominator": 48,
+          "decimal": "-0.270833333333333"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 11,
+          "denominator": 48,
+          "decimal": "0.229166666666667"
+        },
+        "codebook_id": 12,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 4,
+            "decimal": "0.25"
+          },
+          {
+            "numerator": 3,
+            "denominator": 4,
+            "decimal": "0.75"
+          }
+        ]
+      },
+      "5": {
+        "cost": {
+          "numerator": -13,
+          "denominator": 48,
+          "decimal": "-0.270833333333333"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 11,
+          "denominator": 48,
+          "decimal": "0.229166666666667"
+        },
+        "codebook_id": 12,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 4,
+            "decimal": "0.25"
+          },
+          {
+            "numerator": 3,
+            "denominator": 4,
+            "decimal": "0.75"
+          }
+        ]
+      },
+      "6": {
+        "cost": {
+          "numerator": -13,
+          "denominator": 48,
+          "decimal": "-0.270833333333333"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 11,
+          "denominator": 48,
+          "decimal": "0.229166666666667"
+        },
+        "codebook_id": 12,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 4,
+            "decimal": "0.25"
+          },
+          {
+            "numerator": 3,
+            "denominator": 4,
+            "decimal": "0.75"
+          }
+        ]
+      },
+      "7": {
+        "cost": {
+          "numerator": -13,
+          "denominator": 48,
+          "decimal": "-0.270833333333333"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 11,
+          "denominator": 48,
+          "decimal": "0.229166666666667"
+        },
+        "codebook_id": 12,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 4,
+            "decimal": "0.25"
+          },
+          {
+            "numerator": 3,
+            "denominator": 4,
+            "decimal": "0.75"
+          }
+        ]
+      },
+      "8": {
+        "cost": {
+          "numerator": -13,
+          "denominator": 48,
+          "decimal": "-0.270833333333333"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 11,
+          "denominator": 48,
+          "decimal": "0.229166666666667"
+        },
+        "codebook_id": 12,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 4,
+            "decimal": "0.25"
+          },
+          {
+            "numerator": 3,
+            "denominator": 4,
+            "decimal": "0.75"
+          }
+        ]
+      }
+    },
+    "checks": {
+      "exhaustive_candidates": 778240,
+      "per_codebook_budget_equalities": 440,
+      "node_action_evaluations": 2100,
+      "split_pair_evaluations": 1540,
+      "peak_solver_states": 32
+    }
+  },
+  "r4": {
+    "r": {
+      "numerator": 4,
+      "denominator": 1,
+      "decimal": "4"
+    },
+    "grid": [
+      {
+        "numerator": 0,
+        "denominator": 1,
+        "decimal": "0"
+      },
+      {
+        "numerator": 1,
+        "denominator": 5,
+        "decimal": "0.2"
+      },
+      {
+        "numerator": 2,
+        "denominator": 5,
+        "decimal": "0.4"
+      },
+      {
+        "numerator": 3,
+        "denominator": 5,
+        "decimal": "0.6"
+      },
+      {
+        "numerator": 4,
+        "denominator": 5,
+        "decimal": "0.8"
+      },
+      {
+        "numerator": 1,
+        "denominator": 1,
+        "decimal": "1"
+      }
+    ],
+    "extra_codebook": [
+      {
+        "numerator": 1,
+        "denominator": 2,
+        "decimal": "0.5"
+      }
+    ],
+    "codebook_count": 210,
+    "solutions": {
+      "1": {
+        "cost": {
+          "numerator": -1,
+          "denominator": 4,
+          "decimal": "-0.25"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "2": {
+        "cost": {
+          "numerator": -1,
+          "denominator": 4,
+          "decimal": "-0.25"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "3": {
+        "cost": {
+          "numerator": -34,
+          "denominator": 125,
+          "decimal": "-0.272"
+        },
+        "used_leaves": 3,
+        "witness": [
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 57,
+          "denominator": 250,
+          "decimal": "0.228"
+        },
+        "codebook_id": 14,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 5,
+            "decimal": "0.2"
+          },
+          {
+            "numerator": 3,
+            "denominator": 5,
+            "decimal": "0.6"
+          }
+        ]
+      },
+      "4": {
+        "cost": {
+          "numerator": -17,
+          "denominator": 50,
+          "decimal": "-0.34"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 4,
+          "denominator": 25,
+          "decimal": "0.16"
+        },
+        "codebook_id": 15,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 5,
+            "decimal": "0.2"
+          },
+          {
+            "numerator": 4,
+            "denominator": 5,
+            "decimal": "0.8"
+          }
+        ]
+      }
+    },
+    "checks": {
+      "exhaustive_candidates": 208509,
+      "per_codebook_budget_equalities": 840,
+      "node_action_evaluations": 10815,
+      "split_pair_evaluations": 3780,
+      "peak_solver_states": 28
+    }
+  },
+  "all_node_fixture": {
+    "noise": {
+      "8": [
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "decimal": "0"
+        },
+        {
+          "numerator": 1,
+          "denominator": 2048,
+          "decimal": "0.00048828125"
+        }
+      ],
+      "9": [
+        {
+          "numerator": 3,
+          "denominator": 4096,
+          "decimal": "0.000732421875"
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "decimal": "0"
+        }
+      ],
+      "10": [
+        {
+          "numerator": -1,
+          "denominator": 4096,
+          "decimal": "-0.000244140625"
+        },
+        {
+          "numerator": -1,
+          "denominator": 2048,
+          "decimal": "-0.00048828125"
+        }
+      ],
+      "11": [
+        {
+          "numerator": 1,
+          "denominator": 2048,
+          "decimal": "0.00048828125"
+        },
+        {
+          "numerator": 3,
+          "denominator": 4096,
+          "decimal": "0.000732421875"
+        }
+      ],
+      "12": [
+        {
+          "numerator": -1,
+          "denominator": 2048,
+          "decimal": "-0.00048828125"
+        },
+        {
+          "numerator": 1,
+          "denominator": 4096,
+          "decimal": "0.000244140625"
+        }
+      ],
+      "13": [
+        {
+          "numerator": 1,
+          "denominator": 4096,
+          "decimal": "0.000244140625"
+        },
+        {
+          "numerator": -1,
+          "denominator": 4096,
+          "decimal": "-0.000244140625"
+        }
+      ],
+      "14": [
+        {
+          "numerator": -3,
+          "denominator": 4096,
+          "decimal": "-0.000732421875"
+        },
+        {
+          "numerator": -3,
+          "denominator": 4096,
+          "decimal": "-0.000732421875"
+        }
+      ],
+      "15": [
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "decimal": "0"
+        },
+        {
+          "numerator": 1,
+          "denominator": 2048,
+          "decimal": "0.00048828125"
+        }
+      ],
+      "7": [
+        {
+          "numerator": -3,
+          "denominator": 4096,
+          "decimal": "-0.000732421875"
+        },
+        {
+          "numerator": -3,
+          "denominator": 4096,
+          "decimal": "-0.000732421875"
+        }
+      ],
+      "6": [
+        {
+          "numerator": 1,
+          "denominator": 4096,
+          "decimal": "0.000244140625"
+        },
+        {
+          "numerator": -1,
+          "denominator": 4096,
+          "decimal": "-0.000244140625"
+        }
+      ],
+      "5": [
+        {
+          "numerator": -1,
+          "denominator": 2048,
+          "decimal": "-0.00048828125"
+        },
+        {
+          "numerator": 1,
+          "denominator": 4096,
+          "decimal": "0.000244140625"
+        }
+      ],
+      "4": [
+        {
+          "numerator": 1,
+          "denominator": 2048,
+          "decimal": "0.00048828125"
+        },
+        {
+          "numerator": 3,
+          "denominator": 4096,
+          "decimal": "0.000732421875"
+        }
+      ],
+      "3": [
+        {
+          "numerator": -1,
+          "denominator": 4096,
+          "decimal": "-0.000244140625"
+        },
+        {
+          "numerator": -1,
+          "denominator": 2048,
+          "decimal": "-0.00048828125"
+        }
+      ],
+      "2": [
+        {
+          "numerator": 3,
+          "denominator": 4096,
+          "decimal": "0.000732421875"
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "decimal": "0"
+        }
+      ],
+      "1": [
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "decimal": "0"
+        },
+        {
+          "numerator": 1,
+          "denominator": 2048,
+          "decimal": "0.00048828125"
+        }
+      ]
+    },
+    "second_moment_noise": {
+      "numerator": 1,
+      "denominator": 4096,
+      "decimal": "0.000244140625"
+    },
+    "inconsistent_internal_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "solutions": {
+      "1": {
+        "cost": {
+          "numerator": -2051,
+          "denominator": 8192,
+          "decimal": "-0.2503662109375"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 2047,
+          "denominator": 8192,
+          "decimal": "0.2498779296875"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ],
+        "known_public_law_risk": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "deterministic_uniform_allowance": {
+          "numerator": 7,
+          "denominator": 4096,
+          "decimal": "0.001708984375"
+        }
+      },
+      "2": {
+        "cost": {
+          "numerator": -2051,
+          "denominator": 8192,
+          "decimal": "-0.2503662109375"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 2047,
+          "denominator": 8192,
+          "decimal": "0.2498779296875"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ],
+        "known_public_law_risk": {
+          "numerator": 1,
+          "denominator": 4,
+          "decimal": "0.25"
+        },
+        "deterministic_uniform_allowance": {
+          "numerator": 13,
+          "denominator": 4096,
+          "decimal": "0.003173828125"
+        }
+      },
+      "3": {
+        "cost": {
+          "numerator": -8723,
+          "denominator": 32000,
+          "decimal": "-0.27259375"
+        },
+        "used_leaves": 3,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 116557,
+          "denominator": 512000,
+          "decimal": "0.227650390625"
+        },
+        "codebook_id": 19,
+        "codebook": [
+          {
+            "numerator": 2,
+            "denominator": 5,
+            "decimal": "0.4"
+          },
+          {
+            "numerator": 4,
+            "denominator": 5,
+            "decimal": "0.8"
+          }
+        ],
+        "known_public_law_risk": {
+          "numerator": 57,
+          "denominator": 250,
+          "decimal": "0.228"
+        },
+        "deterministic_uniform_allowance": {
+          "numerator": 19,
+          "denominator": 4096,
+          "decimal": "0.004638671875"
+        }
+      },
+      "4": {
+        "cost": {
+          "numerator": -34851,
+          "denominator": 102400,
+          "decimal": "-0.340341796875"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 8187,
+          "denominator": 51200,
+          "decimal": "0.15990234375"
+        },
+        "codebook_id": 15,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 5,
+            "decimal": "0.2"
+          },
+          {
+            "numerator": 4,
+            "denominator": 5,
+            "decimal": "0.8"
+          }
+        ],
+        "known_public_law_risk": {
+          "numerator": 4,
+          "denominator": 25,
+          "decimal": "0.16"
+        },
+        "deterministic_uniform_allowance": {
+          "numerator": 25,
+          "denominator": 4096,
+          "decimal": "0.006103515625"
+        }
+      }
+    },
+    "checks": {
+      "exhaustive_candidates": 208509,
+      "per_codebook_budget_equalities": 840,
+      "node_action_evaluations": 10815,
+      "split_pair_evaluations": 3780,
+      "peak_solver_states": 28
+    },
+    "noise_is_private_draw": false
+  },
+  "leaf_consistent_fixture": {
+    "solutions": {
+      "1": {
+        "cost": {
+          "numerator": -2049,
+          "denominator": 8192,
+          "decimal": "-0.2501220703125"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 2047,
+          "denominator": 8192,
+          "decimal": "0.2498779296875"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "2": {
+        "cost": {
+          "numerator": -2049,
+          "denominator": 8192,
+          "decimal": "-0.2501220703125"
+        },
+        "used_leaves": 1,
+        "witness": [
+          [
+            1,
+            0
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 2047,
+          "denominator": 8192,
+          "decimal": "0.2498779296875"
+        },
+        "codebook_id": 209,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 2,
+            "decimal": "0.5"
+          }
+        ]
+      },
+      "3": {
+        "cost": {
+          "numerator": -139359,
+          "denominator": 512000,
+          "decimal": "-0.272185546875"
+        },
+        "used_leaves": 3,
+        "witness": [
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 116641,
+          "denominator": 512000,
+          "decimal": "0.227814453125"
+        },
+        "codebook_id": 14,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 5,
+            "decimal": "0.2"
+          },
+          {
+            "numerator": 3,
+            "denominator": 5,
+            "decimal": "0.6"
+          }
+        ]
+      },
+      "4": {
+        "cost": {
+          "numerator": -34833,
+          "denominator": 102400,
+          "decimal": "-0.340166015625"
+        },
+        "used_leaves": 4,
+        "witness": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "risk_estimate": {
+          "numerator": 16367,
+          "denominator": 102400,
+          "decimal": "0.159833984375"
+        },
+        "codebook_id": 15,
+        "codebook": [
+          {
+            "numerator": 1,
+            "denominator": 5,
+            "decimal": "0.2"
+          },
+          {
+            "numerator": 4,
+            "denominator": 5,
+            "decimal": "0.8"
+          }
+        ]
+      }
+    },
+    "checks": {
+      "exhaustive_candidates": 208509,
+      "per_codebook_budget_equalities": 840,
+      "node_action_evaluations": 10815,
+      "split_pair_evaluations": 3780,
+      "peak_solver_states": 28
+    },
+    "noise_is_private_draw": false
+  },
+  "inconsistent_objective_counterexample": {
+    "node": 2,
+    "B_bump": {
+      "numerator": 1,
+      "denominator": 8,
+      "decimal": "0.125"
+    },
+    "budget": 2,
+    "common_second_moment_solution": {
+      "cost": {
+        "numerator": -69,
+        "denominator": 200,
+        "decimal": "-0.345"
+      },
+      "used_leaves": 2,
+      "witness": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "risk_estimate": {
+        "numerator": 31,
+        "denominator": 200,
+        "decimal": "0.155"
+      },
+      "codebook_id": 3,
+      "codebook": [
+        {
+          "numerator": 3,
+          "denominator": 5,
+          "decimal": "0.6"
+        }
+      ]
+    },
+    "full_row_solution": {
+      "cost": {
+        "numerator": 1,
+        "denominator": 4,
+        "decimal": "0.25"
+      },
+      "used_leaves": 1,
+      "witness": [
+        [
+          1,
+          0
+        ]
+      ],
+      "codebook_id": 209,
+      "codebook": [
+        {
+          "numerator": 1,
+          "denominator": 2,
+          "decimal": "0.5"
+        }
+      ]
+    }
+  },
+  "row_loss_and_query_privacy": {
+    "exact_row_loss_equalities": 4004,
+    "privacy_ratio_scope": "Every action pair/output for every declared codebook, including null input cells. This checks query laws, not a floating-point random sampler."
+  },
+  "sensitivity": {
+    "replace_one_record_count_sensitivities": [
+      2,
+      8,
+      9
+    ],
+    "release_order": [
+      "finest_histogram",
+      "all_node_moments",
+      "all_nodes_and_separate_y_squared"
+    ],
+    "adjacent_record_pairs_checked": 256
+  },
+  "degeneracies_passed": [
+    "epsilon=0",
+    "one finest cell",
+    "budget exceeds finest leaves",
+    "all zero moments",
+    "repeated codebook values",
+    "empty cells",
+    "negative noisy coordinates",
+    "inconsistent node moments"
+  ],
+  "matched_ordinary_kernel_tree": {
+    "kernel": "exp(-log(2)*(h-x)^2)",
+    "references": [
+      0,
+      7
+    ],
+    "ridge": {
+      "numerator": 1,
+      "denominator": 2,
+      "decimal": "0.5"
+    },
+    "native_covariance_ridge_claim": false,
+    "matrix_scalar_equalities": 15,
+    "ordinary_vs_kernel_tree_decisions": 56,
+    "all_real_argument": "rho=2^(14h-49) increases strictly; reconstruction derivative in rho is 7(s+b)/[(s-b)(1+rho)^2]>0. Mapped thresholds give the identical total tree, including null cells.",
+    "scope": "Matched realization of this public tree. No kernel or geometry superiority claim."
+  },
+  "resource_counts": [
+    {
+      "depth": 3,
+      "finest_leaves": 8,
+      "tree_nodes": 15,
+      "maximum_retained_leaves": 4,
+      "codebook_count": 210,
+      "total_codebook_entries": 721,
+      "protected_all_node_plus_second_moment_scalars": 31,
+      "node_action_evaluations": 10815,
+      "split_pair_evaluations": 3780,
+      "peak_dp_states_in_streaming_solver": 28,
+      "structural_prunings_by_leaf_count": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5
+      },
+      "exhaustive_pruning_action_candidates": 208509,
+      "count_model": "Exact counts of the named solver events and states. Arithmetic work per event, bit complexity, statistics acquisition, and validation overhead are not totaled here."
+    },
+    {
+      "depth": 10,
+      "finest_leaves": 1024,
+      "tree_nodes": 2047,
+      "maximum_retained_leaves": 4,
+      "codebook_count": 210,
+      "total_codebook_entries": 721,
+      "protected_all_node_plus_second_moment_scalars": 4095,
+      "node_action_evaluations": 1475887,
+      "split_pair_evaluations": 643860,
+      "peak_dp_states_in_streaming_solver": 4092,
+      "structural_prunings_by_leaf_count": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5
+      },
+      "exhaustive_pruning_action_candidates": 208509,
+      "count_model": "Exact counts of the named solver events and states. Arithmetic work per event, bit complexity, statistics acquisition, and validation overhead are not totaled here."
+    },
+    {
+      "depth": 10,
+      "finest_leaves": 1024,
+      "tree_nodes": 2047,
+      "maximum_retained_leaves": 16,
+      "codebook_count": 210,
+      "total_codebook_entries": 721,
+      "protected_all_node_plus_second_moment_scalars": 4095,
+      "node_action_evaluations": 1475887,
+      "split_pair_evaluations": 3200400,
+      "peak_dp_states_in_streaming_solver": 6128,
+      "structural_prunings_by_leaf_count": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 14,
+        "6": 42,
+        "7": 132,
+        "8": 429,
+        "9": 1430,
+        "10": 4862,
+        "11": 16796,
+        "12": 57762,
+        "13": 196236,
+        "14": 658420,
+        "15": 2185992,
+        "16": 7197053
+      },
+      "exhaustive_pruning_action_candidates": 4233919546631910653,
+      "count_model": "Exact counts of the named solver events and states. Arithmetic work per event, bit complexity, statistics acquisition, and validation overhead are not totaled here."
+    }
+  ],
+  "finite_n_power_calculation": {
+    "n": 1000000,
+    "training_mechanism_for_bound": "Independent integer two-sided geometric noise on all node counts and a separate Y-squared count, q=15/16, alpha=9*log(16/15). Binary records only for this discrete formulation.",
+    "query_privacy": "epsilon=log(4)",
+    "statistical_family_cardinality_upper_bound": 208509,
+    "statistical_uniform_radius": {
+      "numerator": 1,
+      "denominator": 320,
+      "decimal": "0.003125"
+    },
+    "statistical_failure_upper": {
+      "numerator": 541481065183657416359392719242284260252860447708765704890638881098934389838787236299875603197503806810173333188231145351198237945700015707856966217757937811345255575699793315520957548498100582132865371680488401977073913603179886686147638108141717088823918705506754557220566157683064832,
+      "denominator": 394223557886479448006347976193361299303183899112422642928260128617836761649761537403390619465473815350688243942009543410627544752138857345755810584013568731871650416638303764399344001030953119831594647198760952662082712150614890921181890346311034128442205194730329412983422095215402755449,
+      "decimal": "0.00137353807085162"
+    },
+    "integer_noise_threshold": 160,
+    "noise_failure_upper": {
+      "numerator": 2242294790658452067086392258177577842005071897455851660603248417215907135877753528062009616249866702350675286393653498527560893419390093170587987896590076442038252935162745416164398193359375,
+      "denominator": 2281220308811097609320585802850145662446614253624279965289596258949637583604338693252956405658685699889321154786797203655344352360687718999126330659861107094125997337180132475041437096123301888,
+      "decimal": "0.000982936537079607"
+    },
+    "total_uniform_risk_radius_m4": {
+      "numerator": 913,
+      "denominator": 200000,
+      "decimal": "0.004565"
+    },
+    "exact_law_gain_m4_over_m1": {
+      "numerator": 9,
+      "denominator": 100,
+      "decimal": "0.09"
+    },
+    "baseline_lower_minus_predictor_upper_if_centers_equal_fixture": {
+      "numerator": 8087,
+      "denominator": 100000,
+      "decimal": "0.08087"
+    },
+    "class_gain_upper_for_m2_if_centers_equal_fixture": {
+      "numerator": 913,
+      "denominator": 100000,
+      "decimal": "0.00913"
+    },
+    "decision": "The displayed simultaneous radius would certify gain >.08 for the m4 fixture and exclude gain >=.01 for m2 if privatized empirical centers equal these public-law centers. This is a power calculation, not an observed iid confidence claim.",
+    "protected_complete_release": "All noisy moments, learned pruning/actions/codebook, estimates, and bounds are postprocessing of the single protected moment release; fresh query output is separately epsilon-LDP conditional on that release."
+  }
+}

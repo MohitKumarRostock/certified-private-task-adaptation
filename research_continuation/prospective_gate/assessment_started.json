@@ -1,0 +1,7 @@
+{
+  "partition_manifest_sha256": "0932f22b9e4f545095fd15f1f8da63e7da72928aff2e5931f661fa56d2929de9",
+  "protocol_lock_sha256": "953f3fb8aed8576b1b538f63b608897c065cb74b2d5e0ade5dc0123339dfb669",
+  "release_calls_authorized": 1,
+  "reserved_training_access_authorized": false,
+  "stage_order": "after partition, before protected assessment"
+}

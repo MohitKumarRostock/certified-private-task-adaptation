@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "threadpoolctl": "3.6.0",
+  "cpu_model": "AMD EPYC 7763",
+  "approx_system_ram_gib": 9.7,
+  "gpu_used": false,
+  "public_fit_thread_limit": 1,
+  "private_randomness": "secrets.randbelow; ideal independent uniform-integer assumption",
+  "arithmetic": "integer score optimization and fractions.Fraction endpoints",
+  "date": "2026-12-13",
+  "scope": "Static execution environment; no protected-input or sampler timing."
+}

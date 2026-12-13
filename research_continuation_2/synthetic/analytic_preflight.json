@@ -1,0 +1,102 @@
+{
+  "codebook_count": 77,
+  "continuous_optimum_derivation": "Balanced H and epsilon=log4 imply P(H1|Z) in [1/5,4/5]. Thus E[Y|Z] in [.41,.59], mean .5. Its second moment is at most (.41^2+.59^2)/2. Binary Y gives risk at least .5-that second moment=.2419, attained by binary randomized response with conditional-mean decoder (.41,.59).",
+  "description_count": 418,
+  "direct_integrated_risk_checks": 418,
+  "grid_optimum": {
+    "decimal": 0.242,
+    "denominator": 500,
+    "numerator": 121
+  },
+  "radii_verification": {
+    "log_200_upper": {
+      "decimal": 5.3,
+      "denominator": 10,
+      "numerator": 53
+    },
+    "noise_union_tail_at_t": {
+      "decimal": 0.007307706433667735,
+      "denominator": 71744535,
+      "numerator": 524288
+    },
+    "noise_union_tail_at_t_minus_one": {
+      "decimal": 0.010961559650501603,
+      "denominator": 23914845,
+      "numerator": 262144
+    },
+    "positive_exponential_taylor_degree": 13,
+    "positive_exponential_taylor_sum": {
+      "decimal": 200.09594577792612,
+      "denominator": 256256000000000000000,
+      "numerator": 51275786681268232979821
+    },
+    "radius_rows": [
+      {
+        "assessment_n": 50,
+        "certificate_denominator": 25000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 26508050,
+        "sampling_radius": 0.230161,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 230161,
+        "training_n": 99950
+      },
+      {
+        "assessment_n": 200,
+        "certificate_denominator": 100000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 37999000,
+        "sampling_radius": 0.114995,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 114995,
+        "training_n": 99800
+      },
+      {
+        "assessment_n": 1000,
+        "certificate_denominator": 500000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 66221000,
+        "sampling_radius": 0.051221,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 51221,
+        "training_n": 99000
+      },
+      {
+        "assessment_n": 5000,
+        "certificate_denominator": 2500000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 127195000,
+        "sampling_radius": 0.022439,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 22439,
+        "training_n": 95000
+      },
+      {
+        "assessment_n": 20000,
+        "certificate_denominator": 10000000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 220920000,
+        "sampling_radius": 0.010296,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 10296,
+        "training_n": 80000
+      },
+      {
+        "assessment_n": 50000,
+        "certificate_denominator": 25000000000000,
+        "noise_radius": 15,
+        "omega_denominator": 1000000,
+        "omega_numerator": 272400000,
+        "sampling_radius": 0.005148,
+        "sampling_radius_denominator": 1000000,
+        "sampling_radius_numerator": 5148,
+        "training_n": 50000
+      }
+    ]
+  }
+}

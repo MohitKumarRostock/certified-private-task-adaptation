@@ -1,0 +1,18 @@
+{
+  "files": {
+    "research_continuation/prospective_gate/inputs/public_only_models.json": "0fe7b2ea9c580ff89b04a5195b4353cd4e51e2c0a62afb521fd375b86a0c65ce",
+    "research_continuation/prospective_gate/prospective_gate.py": "68d6984ece718cf710dd792f95b1d11709a275dfc116cf538137f101ca95fc4d",
+    "research_continuation/prospective_gate/protocol.json": "8dcc8b10e829b956f1549936a35fbb06efedbb8a8661d447d2f49fbe6380c784",
+    "research_continuation/prospective_gate/protocol_lock.json": "953f3fb8aed8576b1b538f63b608897c065cb74b2d5e0ade5dc0123339dfb669",
+    "research_continuation/prospective_gate/results/assessment_release.json": "5d8c18ed6bc9583103d4602189ad41eb987dc0485f61afaab54fa3a980925d73",
+    "research_continuation/prospective_gate/vendor/private_tree_application.py": "c9eb173d2fcc52b1056f6dc3037306d31fc62a2aca10515eb3ee34a21429583a",
+    "research_continuation_2/retained_comparison/protocol.json": "68fb2dee2e259ffc99a757c06289b53ce74f05099c1edc0e73160f8720dd9e43",
+    "research_continuation_2/retained_comparison/retained_comparison.py": "55f78bfa623d5960b2b4c2c8ac0d011e103d0ea126d73079c935bff92fa7ab32"
+  },
+  "new_comparison_endpoints_computed": false,
+  "original_release_and_outcomes_already_known": true,
+  "raw_records_accessed": 0,
+  "schema": "retrospective-postprocessing-lock-v1",
+  "scope": "Local retrospective execution lock, not preregistration or fresh validation.",
+  "time_utc": "2026-12-13T15:09:25.531968+00:00"
+}

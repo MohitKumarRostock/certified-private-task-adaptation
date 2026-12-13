@@ -1,0 +1,7 @@
+# Preserve the exact bytes bound by the scientific and distribution manifests.
+* -text
+*.npy binary
+*.npz binary
+*.zip binary
+*.pdf binary
+*.png binary

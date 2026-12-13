@@ -1,0 +1,98 @@
+{
+  "design_constants": {
+    "M": 161012,
+    "beta": {
+      "decimal": "0.8",
+      "denominator": 5,
+      "numerator": 4
+    },
+    "combined_count_width": {
+      "decimal": "410",
+      "denominator": 1,
+      "numerator": 410
+    },
+    "continuous_grid_bridge": {
+      "decimal": "0.0025",
+      "denominator": 400,
+      "numerator": 1
+    },
+    "e_lower_bound": {
+      "decimal": "2.70833333333333",
+      "denominator": 24,
+      "numerator": 65
+    },
+    "exp_lower_bound": {
+      "decimal": "1601.3540321372",
+      "denominator": 5190977620236541681963642307875091032411825158770105165583849907720787389409089485070580849424004554748535156250000,
+      "numerator": 8312592942899736826587908613378247543706746604180188910620105838493779460723588490731668220357883061961636718313340547
+    },
+    "exp_positive_taylor_degree": 15,
+    "exp_required_lower_bound": {
+      "decimal": "1600",
+      "denominator": 1,
+      "numerator": 1600
+    },
+    "full_pool_failure": {
+      "decimal": "0.05",
+      "denominator": 20,
+      "numerator": 1
+    },
+    "gain_request": {
+      "decimal": "0.01",
+      "denominator": 100,
+      "numerator": 1
+    },
+    "n": 100000,
+    "noise_failure": {
+      "decimal": "0.01",
+      "denominator": 100,
+      "numerator": 1
+    },
+    "noise_tail_upper": {
+      "decimal": "0.00923074997072858",
+      "denominator": 130967237055301666259765625,
+      "numerator": 1208925819614629174706176
+    },
+    "noise_threshold": 36,
+    "p": 32,
+    "previous_threshold_tail_upper": {
+      "decimal": "0.0115384374634107",
+      "denominator": 26193447411060333251953125,
+      "numerator": 302231454903657293676544
+    },
+    "privacy_alpha_less_than_one": true,
+    "privacy_likelihood_factor": {
+      "decimal": "2.44140625",
+      "denominator": 256,
+      "numerator": 625
+    },
+    "replacement_sensitivity": 4,
+    "sampling_coordinate_radius": {
+      "decimal": "0.00374",
+      "denominator": 50000,
+      "numerator": 187
+    },
+    "sampling_failure": {
+      "decimal": "0.04",
+      "denominator": 25,
+      "numerator": 1
+    },
+    "serfling_correction": {
+      "decimal": "0.378934489354831",
+      "denominator": 161012,
+      "numerator": 61013
+    },
+    "serfling_exponent": {
+      "decimal": "7.38259535246587",
+      "denominator": 11215625,
+      "numerator": 82800421
+    },
+    "status": "passed"
+  },
+  "small_fixture_checks": {
+    "assertions": 264,
+    "explicit_candidate_corner_evaluations": 2016,
+    "fixtures": "Positive, signed and zero count vectors; zero, integer and fractional widths; anchor varies within a candidate leaf; repeated decoder values.",
+    "status": "passed"
+  }
+}

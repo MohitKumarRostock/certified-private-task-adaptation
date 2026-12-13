@@ -1,0 +1,20 @@
+{
+  "anchor_contexts": 2,
+  "code_sha256": "48cf1adf9cbb6cb38006ede536d2080b5f1ffadf2ab19a01878ceb9a7599d6e7",
+  "completed_executor_utc": "2026-12-13T15:18:54.194476+00:00",
+  "completed_n": [
+    50,
+    200,
+    1000,
+    5000,
+    20000,
+    50000
+  ],
+  "no_prior_random_outcomes": true,
+  "policy_outcomes": 60000,
+  "protocol_sha256": "a7befa251481d22a8c1cd6530b1b80340134ea45cbbce54c2a6234ed5af4db2c",
+  "replicates": 6000,
+  "reported_invariant_violations": 0,
+  "started_executor_utc": "2026-12-13T15:18:52.874454+00:00",
+  "status": "completed"
+}

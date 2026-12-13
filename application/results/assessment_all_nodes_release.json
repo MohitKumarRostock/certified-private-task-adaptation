@@ -1,0 +1,164 @@
+{
+  "contract_sha256": "48de7835aae697b9291f3f62a24bf1264ae0c7d37a3b4f1f60334bea9e87b112",
+  "mode": "all_nodes",
+  "observable_scope": "Noisy counts and public metadata only; no seed or raw count.",
+  "release": {
+    "noisy_counts": [
+      [
+        [
+          102291,
+          97653
+        ],
+        [
+          72922,
+          20060
+        ],
+        [
+          29382,
+          77495
+        ],
+        [
+          43125,
+          5853
+        ],
+        [
+          29649,
+          14211
+        ],
+        [
+          16107,
+          21527
+        ],
+        [
+          13371,
+          56044
+        ],
+        [
+          29627,
+          2302
+        ],
+        [
+          13602,
+          3526
+        ],
+        [
+          20238,
+          8334
+        ],
+        [
+          9436,
+          5954
+        ],
+        [
+          8374,
+          8948
+        ],
+        [
+          7539,
+          12538
+        ],
+        [
+          11217,
+          37128
+        ],
+        [
+          2256,
+          18871
+        ]
+      ],
+      [
+        [
+          102393,
+          97692
+        ],
+        [
+          53390,
+          82610
+        ],
+        [
+          48973,
+          15005
+        ],
+        [
+          13064,
+          854
+        ],
+        [
+          40311,
+          81738
+        ],
+        [
+          38658,
+          14580
+        ],
+        [
+          10292,
+          405
+        ],
+        [
+          11182,
+          387
+        ],
+        [
+          1858,
+          549
+        ],
+        [
+          26941,
+          69716
+        ],
+        [
+          13463,
+          12026
+        ],
+        [
+          4432,
+          3863
+        ],
+        [
+          34102,
+          10863
+        ],
+        [
+          8217,
+          141
+        ],
+        [
+          2072,
+          273
+        ]
+      ]
+    ],
+    "public": {
+      "alpha_exact": "16*log(33/32)",
+      "alpha_rational_upper": {
+        "decimal": "0.5",
+        "denominator": 2,
+        "numerator": 1
+      },
+      "beta": {
+        "decimal": "0.96969696969697",
+        "denominator": 33,
+        "numerator": 32
+      },
+      "common_second_moment": "first-tree noisy root label-one count",
+      "complete_observed_release": "noisy counts and public postprocessing only",
+      "coordinate_count": 60,
+      "depth": 3,
+      "finest_cells": 8,
+      "integer_l1_sensitivity": 16,
+      "likelihood_factor_exact": {
+        "decimal": "1.63615101056662",
+        "denominator": 1208925819614629174706176,
+        "numerator": 1977985201462558877934081
+      },
+      "mode": "all_nodes",
+      "n": 200000,
+      "nodes_per_tree": 15,
+      "randomness_model": "independent ideal uniform integers; secrets.randbelow",
+      "tree_count": 2
+    },
+    "schema": "joint-binary-tree-release-v1"
+  },
+  "role": "assessment"
+}

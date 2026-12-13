@@ -1,0 +1,103 @@
+{
+  "files": {
+    "inputs/public_fit_lock.json": "6ece5856a27111021dd50cfb88c1dce7881cfb79fdd33d17f69686957e6e9cce",
+    "inputs/public_models.json": "b8c22c06141f9234a8ceec0d5f4621fc292fabb9cd1f887606f0f7bfe66754cc",
+    "inputs/public_only_models.json": "0fe7b2ea9c580ff89b04a5195b4353cd4e51e2c0a62afb521fd375b86a0c65ce",
+    "inputs/role_manifest.json": "9583ffffe14d59774c500d40d2b9919ed55dd9c283892abfb9fc5f85c0ffa70e",
+    "inputs/source_provenance.json": "115edf9d10ebb3d5a24524da53a82ca1ef7e49c1e48dca9d74d00a70016fa249",
+    "prospective_gate.py": "68d6984ece718cf710dd792f95b1d11709a275dfc116cf538137f101ca95fc4d",
+    "protocol.json": "8dcc8b10e829b956f1549936a35fbb06efedbb8a8661d447d2f49fbe6380c784",
+    "vendor/private_tree_application.py": "c9eb173d2fcc52b1056f6dc3037306d31fc62a2aca10515eb3ee34a21429583a",
+    "vendor/public_application.py": "e238dfc01adbbbfd19fe703ac700d65aeb6b140ce27bbc5ae91b53eb8b689403"
+  },
+  "fresh_partition_drawn": false,
+  "fresh_role_values_inspected": false,
+  "public_constants": {
+    "M": 161012,
+    "coordinates": 32,
+    "finite_pool_count_width": {
+      "decimal": "410",
+      "denominator": 1,
+      "numerator": 410
+    },
+    "finite_pool_frequency_width": {
+      "decimal": "0.0041",
+      "denominator": 10000,
+      "numerator": 41
+    },
+    "finite_pool_joint_failure_upper": {
+      "decimal": "0.05",
+      "denominator": 20,
+      "numerator": 1
+    },
+    "grid_bridge": {
+      "decimal": "0.0025",
+      "denominator": 400,
+      "numerator": 1
+    },
+    "n": 100000,
+    "noise": {
+      "beta": {
+        "decimal": "0.8",
+        "denominator": 5,
+        "numerator": 4
+      },
+      "coordinates": 32,
+      "failure_requested": {
+        "decimal": "0.01",
+        "denominator": 100,
+        "numerator": 1
+      },
+      "failure_upper": {
+        "decimal": "0.00923074997072858",
+        "denominator": 130967237055301666259765625,
+        "numerator": 1208925819614629174706176
+      },
+      "max_abs_integer_noise": 36
+    },
+    "positive_taylor_degree": 15,
+    "requested_gain": {
+      "decimal": "0.01",
+      "denominator": 100,
+      "numerator": 1
+    },
+    "sample_count_width": {
+      "decimal": "36",
+      "denominator": 1,
+      "numerator": 36
+    },
+    "sampling_failure_certified_upper": {
+      "decimal": "0.0399661778192699",
+      "denominator": 8312592942899736826587908613378247543706746604180188910620105838493779460723588490731668220357883061961636718313340547,
+      "numerator": 332222567695138667645673107704005826074356810161286730597366394094130392922181727044517174363136291503906250000000000
+    },
+    "sampling_failure_requested": {
+      "decimal": "0.04",
+      "denominator": 25,
+      "numerator": 1
+    },
+    "sampling_radius": {
+      "decimal": "0.00374",
+      "denominator": 50000,
+      "numerator": 187
+    },
+    "serfling_rho": {
+      "decimal": "0.378934489354831",
+      "denominator": 161012,
+      "numerator": 61013
+    },
+    "taylor_argument": {
+      "decimal": "7.38259535246587",
+      "denominator": 11215625,
+      "numerator": 82800421
+    },
+    "taylor_lower_bound": {
+      "decimal": "1601.3540321372",
+      "denominator": 5190977620236541681963642307875091032411825158770105165583849907720787389409089485070580849424004554748535156250000,
+      "numerator": 8312592942899736826587908613378247543706746604180188910620105838493779460723588490731668220357883061961636718313340547
+    }
+  },
+  "schema": "prospective-finite-pool-local-lock-v1",
+  "scope": "Local execution lock, not externally witnessed preregistration. Original study and retrospective control already inspected.",
+  "time_utc": "2026-12-13T07:41:54.754904+00:00"
+}

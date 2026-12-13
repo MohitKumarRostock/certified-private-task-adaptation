@@ -1,0 +1,554 @@
+{
+  "assertions": 836,
+  "attaining_candidates_verified": 24,
+  "class_signed_codebook_pruning_evaluations": 98208,
+  "code_review": {
+    "post_access_wall_clock_fields": false,
+    "privacy_review": "Disjoint role budgets compose by maximum under the observed postprocessing branch; stop preserves the ex ante global contract.",
+    "resource_review": "Reserved-role indexing/processing in this continuation; no claim of avoiding original source acquisition.",
+    "reviewed_producer_sha256": "68d6984ece718cf710dd792f95b1d11709a275dfc116cf538137f101ca95fc4d",
+    "sampling_algorithm": "Partial Fisher-Yates with independent ideal uniform integers, independent of record values."
+  },
+  "decision": "stop",
+  "enumerator_sha256": "22c56c9b3a08f882f6e4ba2441664093eb229b6d479c34d73472771c5875f0da",
+  "implementation_limits": "Ideal independent uniform integers assumed; no claim about OS entropy or hardware side channels.",
+  "input_sha256": {
+    "prospective_gate.py": "68d6984ece718cf710dd792f95b1d11709a275dfc116cf538137f101ca95fc4d",
+    "protocol.json": "8dcc8b10e829b956f1549936a35fbb06efedbb8a8661d447d2f49fbe6380c784",
+    "protocol_lock.json": "953f3fb8aed8576b1b538f63b608897c065cb74b2d5e0ade5dc0123339dfb669",
+    "public/partition_manifest.json": "0932f22b9e4f545095fd15f1f8da63e7da72928aff2e5931f661fa56d2929de9",
+    "results/assessment_release.json": "5d8c18ed6bc9583103d4602189ad41eb987dc0485f61afaab54fa3a980925d73",
+    "results/assessment_results.json": "2db63e11fac817c92bdcdeae41c3854ebdd736a7fb2e85ff89e4abdd177c478f",
+    "results/completion.json": "8da44a7a120cabcb9ef2e96812c10fb9f9cd5b13a91236ab11ea9b6fd7be5b04",
+    "results/gate_decision.json": "21ddac36613c4dc07070468c94319bbd56de3fb23584c795fb74e9e6e76ccd97"
+  },
+  "new_randomness_or_private_release": false,
+  "paired_signed_codebook_pruning_evaluations": 245520,
+  "partition": {
+    "assessment_indices": 100000,
+    "distinct_and_disjoint": true,
+    "raw_record_values_read_by_audit": false,
+    "reserved_indices": 61012,
+    "union_equals_original_unused_role": true
+  },
+  "primary_continuous_headroom_upper": {
+    "decimal": "0.00603608",
+    "denominator": 12500000,
+    "numerator": 75451
+  },
+  "producer_imported": false,
+  "raw_prospective_records_read": false,
+  "rows_verified": 12,
+  "sampling_scope": "Finite-pool coverage includes uniform index-partition randomness; privacy holds conditional on each fixed public partition.",
+  "schema": "independent-prospective-gate-audit-v1",
+  "small_fixture_assertions": 264,
+  "small_fixture_corner_evaluations": 2016,
+  "source_sha256": "15247355be3d2956fe79022fda4d6b0cd2c151dc3ef3c95d5f027c1c9332f7ab",
+  "status": "passed",
+  "verified_rows": [
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.00144",
+          "denominator": 6250,
+          "numerator": 9
+        },
+        "center": {
+          "decimal": "0.24996",
+          "denominator": 25000,
+          "numerator": 6249
+        },
+        "lower": {
+          "decimal": "0.24852",
+          "denominator": 25000,
+          "numerator": 6213
+        },
+        "upper": {
+          "decimal": "0.2514",
+          "denominator": 5000,
+          "numerator": 1257
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.00538",
+        "denominator": 50000,
+        "numerator": 269
+      },
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.001584",
+          "denominator": 62500,
+          "numerator": 99
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.22561958",
+          "denominator": 50000000,
+          "numerator": 11280979
+        },
+        "upper": {
+          "decimal": "0.22878758",
+          "denominator": 50000000,
+          "numerator": 11439379
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.005668",
+        "denominator": 250000,
+        "numerator": 1417
+      },
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.001584",
+          "denominator": 62500,
+          "numerator": 99
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.22561958",
+          "denominator": 50000000,
+          "numerator": 11280979
+        },
+        "upper": {
+          "decimal": "0.22878758",
+          "denominator": 50000000,
+          "numerator": 11439379
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.005668",
+        "denominator": 250000,
+        "numerator": 1417
+      },
+      "target": "assessment_sample",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.00144",
+          "denominator": 6250,
+          "numerator": 9
+        },
+        "center": {
+          "decimal": "0.2499125",
+          "denominator": 80000,
+          "numerator": 19993
+        },
+        "lower": {
+          "decimal": "0.2484725",
+          "denominator": 400000,
+          "numerator": 99389
+        },
+        "upper": {
+          "decimal": "0.2513525",
+          "denominator": 400000,
+          "numerator": 100541
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.00538",
+        "denominator": 50000,
+        "numerator": 269
+      },
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 2,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.0014976",
+          "denominator": 78125,
+          "numerator": 117
+        },
+        "center": {
+          "decimal": "0.2412148",
+          "denominator": 2500000,
+          "numerator": 603037
+        },
+        "lower": {
+          "decimal": "0.2397172",
+          "denominator": 2500000,
+          "numerator": 599293
+        },
+        "upper": {
+          "decimal": "0.2427124",
+          "denominator": 2500000,
+          "numerator": 606781
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.0054952",
+        "denominator": 1250000,
+        "numerator": 6869
+      },
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 4,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.00160992",
+          "denominator": 3125000,
+          "numerator": 5031
+        },
+        "center": {
+          "decimal": "0.23224738",
+          "denominator": 50000000,
+          "numerator": 11612369
+        },
+        "lower": {
+          "decimal": "0.23063746",
+          "denominator": 50000000,
+          "numerator": 11531873
+        },
+        "upper": {
+          "decimal": "0.2338573",
+          "denominator": 10000000,
+          "numerator": 2338573
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.00571984",
+        "denominator": 6250000,
+        "numerator": 35749
+      },
+      "target": "assessment_sample",
+      "tree_index": 1
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.0164",
+          "denominator": 2500,
+          "numerator": 41
+        },
+        "center": {
+          "decimal": "0.24996",
+          "denominator": 25000,
+          "numerator": 6249
+        },
+        "lower": {
+          "decimal": "0.23356",
+          "denominator": 25000,
+          "numerator": 5839
+        },
+        "upper": {
+          "decimal": "0.26636",
+          "denominator": 25000,
+          "numerator": 6659
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.0353",
+        "denominator": 10000,
+        "numerator": 353
+      },
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.00487996",
+        "denominator": 25000000,
+        "numerator": 121999
+      },
+      "leaf_cap": 2,
+      "paired_finite_headroom_upper": {
+        "decimal": "0.00237996",
+        "denominator": 25000000,
+        "numerator": 59499
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.01804",
+          "denominator": 25000,
+          "numerator": 451
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.20916358",
+          "denominator": 50000000,
+          "numerator": 10458179
+        },
+        "upper": {
+          "decimal": "0.24524358",
+          "denominator": 50000000,
+          "numerator": 12262179
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.03858",
+        "denominator": 50000,
+        "numerator": 1929
+      },
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.00603608",
+        "denominator": 12500000,
+        "numerator": 75451
+      },
+      "leaf_cap": 4,
+      "paired_finite_headroom_upper": {
+        "decimal": "0.00353608",
+        "denominator": 12500000,
+        "numerator": 44201
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.01804",
+          "denominator": 25000,
+          "numerator": 451
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.20916358",
+          "denominator": 50000000,
+          "numerator": 10458179
+        },
+        "upper": {
+          "decimal": "0.24524358",
+          "denominator": 50000000,
+          "numerator": 12262179
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.03858",
+        "denominator": 50000,
+        "numerator": 1929
+      },
+      "target": "full_finite_pool",
+      "tree_index": 0
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.0025",
+        "denominator": 400,
+        "numerator": 1
+      },
+      "leaf_cap": 1,
+      "paired_finite_headroom_upper": {
+        "decimal": "0",
+        "denominator": 1,
+        "numerator": 0
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.0164",
+          "denominator": 2500,
+          "numerator": 41
+        },
+        "center": {
+          "decimal": "0.2499125",
+          "denominator": 80000,
+          "numerator": 19993
+        },
+        "lower": {
+          "decimal": "0.2335125",
+          "denominator": 80000,
+          "numerator": 18681
+        },
+        "upper": {
+          "decimal": "0.2663125",
+          "denominator": 16000,
+          "numerator": 4261
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.0353",
+        "denominator": 10000,
+        "numerator": 353
+      },
+      "target": "full_finite_pool",
+      "tree_index": 1
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.00634054",
+        "denominator": 50000000,
+        "numerator": 317027
+      },
+      "leaf_cap": 2,
+      "paired_finite_headroom_upper": {
+        "decimal": "0.00384054",
+        "denominator": 50000000,
+        "numerator": 192027
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.017056",
+          "denominator": 31250,
+          "numerator": 533
+        },
+        "center": {
+          "decimal": "0.2412148",
+          "denominator": 2500000,
+          "numerator": 603037
+        },
+        "lower": {
+          "decimal": "0.2241588",
+          "denominator": 2500000,
+          "numerator": 560397
+        },
+        "upper": {
+          "decimal": "0.2582708",
+          "denominator": 2500000,
+          "numerator": 645677
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.03666738",
+        "denominator": 50000000,
+        "numerator": 1833369
+      },
+      "target": "full_finite_pool",
+      "tree_index": 1
+    },
+    {
+      "continuous_headroom_upper": {
+        "decimal": "0.00686218",
+        "denominator": 50000000,
+        "numerator": 343109
+      },
+      "leaf_cap": 4,
+      "paired_finite_headroom_upper": {
+        "decimal": "0.00436218",
+        "denominator": 50000000,
+        "numerator": 218109
+      },
+      "public_fit_risk": {
+        "allowance": {
+          "decimal": "0.0183352",
+          "denominator": 1250000,
+          "numerator": 22919
+        },
+        "center": {
+          "decimal": "0.23224738",
+          "denominator": 50000000,
+          "numerator": 11612369
+        },
+        "lower": {
+          "decimal": "0.21391218",
+          "denominator": 50000000,
+          "numerator": 10695609
+        },
+        "upper": {
+          "decimal": "0.25058258",
+          "denominator": 50000000,
+          "numerator": 12529129
+        }
+      },
+      "separate_continuous_headroom_upper": {
+        "decimal": "0.0391704",
+        "denominator": 1250000,
+        "numerator": 48963
+      },
+      "target": "full_finite_pool",
+      "tree_index": 1
+    }
+  ]
+}

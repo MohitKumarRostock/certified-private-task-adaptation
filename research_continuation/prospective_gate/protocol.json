@@ -1,0 +1,107 @@
+{
+  "assessment_n": 100000,
+  "assessment_release": {
+    "alpha_exact": "4log(5/4)",
+    "alpha_rational_upper": 1,
+    "beta": "4/5",
+    "calls": 1,
+    "coordinates": 32,
+    "mode": "finest",
+    "raw_second_moment_or_data_diagnostics_released": false,
+    "replacement_sensitivity": 4,
+    "trees": 2
+  },
+  "chronology": "Original Note24/application and retrospective matched public-only findings already inspected; none of this unused pool was fitted or assessed in those analyses. Local lock, not externally witnessed preregistration.",
+  "complete_privacy": "Conditional on each publicpartition: max(alpha_assessment,alpha_training)=4log(5/4)<1. Zeroactualreservedtrainingaccess onstop does not lower the exanteglobalbudget. Disjoint from original protected roles.",
+  "confidence": {
+    "combined_count_width": 410,
+    "finite_pool_joint_coverage": "at least95% overpartitionandnoise, conditionalfixedpool andpublicconstruction",
+    "noise_abs_count_bound": 36,
+    "noise_failure": "1/100",
+    "positive_taylor_degree": 15,
+    "sample_benchmark_coverage": "at least99% overnoise; no sampling premise",
+    "sampling_failure": "1/25",
+    "sampling_radius": "187/50000",
+    "serfling_rho": "1-(n-1)/M"
+  },
+  "date": "2026-12-13",
+  "failure_policy": "Persist started markers before each random release and protected counts immediately after. Never rerun a started mechanism. Postprocessing may replay retained releases. Report inconclusive or negative results.",
+  "families": {
+    "codebook_max_outputs": 4,
+    "codebooks": 1364,
+    "decoder_grid_q": 10,
+    "finest_cells": 8,
+    "leaf_caps": [
+      1,
+      2,
+      4
+    ],
+    "loss": "integrated squared error of actual randomized prediction; binary target Cover_Type==2",
+    "names": [
+      "score",
+      "ordinary_axis"
+    ],
+    "nodes": 15,
+    "query_epsilon": "log4",
+    "randomized_response_ratio": 4,
+    "tree_indices": [
+      0,
+      1
+    ]
+  },
+  "forbidden_outputs": [
+    "raw histograms",
+    "record losses",
+    "raw-data timings",
+    "noise seeds",
+    "noise loop counts",
+    "private retry diagnostics"
+  ],
+  "new_experiment_separate_from_original": true,
+  "optimization": "Maximize paired signed endpoints exactly over1364books/allprunings<=cap/allassignments. Stream books/actions and retain alloutcomes. Exact rational arithmetic, public tie rules.",
+  "partition": "One exact uniform subset without replacement by partialFisherYates with independent idealuniformintegers. Indices public; no fixed seed, no redraw.",
+  "pool_n": 161012,
+  "primary": {
+    "anchor": "frozen public-only score fit",
+    "gate": "stop iff paired fullfinitepool class headroom upper +1/400 <1/100",
+    "leaf_cap": 4,
+    "requested_gain": "1/100",
+    "tree_index": 0
+  },
+  "public_acquisition_cache_bytes": 127822768,
+  "public_acquisition_cache_sha256": "a5b03de916d3135cd08310a4fa0e547a75b354a820eb90644d9df8fac13f4581",
+  "public_construction": "Original encoder/logistic score/two depth3trees, frozen matched public-only fits. No adaptation using unused pool.",
+  "purpose": "Test a predeclared assessment-before-training exclusion on unused records of the same source, preserving all outcomes.",
+  "reserved_training_n": 61012,
+  "resources_claim": "Actual reserved-role record indexing avoided relative to unconditional execution of this two-role pipeline. Does not establish global data minimality or superiority to selecting a predictor fromassessmentstatistics.",
+  "schema": "prospective-paired-gate-protocol-v1",
+  "secondary_diagnostics": [
+    "all sixanchors underbothsampleandpoolevents",
+    "paired vsseparateinterval bounds",
+    "finite vscontinuousclass headroom",
+    "individualrisk andclassrisk bounds",
+    "postbranch gain/risk"
+  ],
+  "source": "Covertype, original unused role under PCG64(2401) permutation of581012sourceindices",
+  "source_access": "Read-only npy memory map; only authorized index arrays copied/routed. Public acquisition checksum verified before freeze, no fresh row-level outcome inspection. No other role is indexed.",
+  "source_compressed_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "target": "Uniform law on all161012unused pool records, including assessment subset and reserved complement.",
+  "target_not_claimed": [
+    "ecological superpopulation",
+    "geographic transfer",
+    "independent external dataset",
+    "iid sampling from nature"
+  ],
+  "training_if_run": {
+    "alpha_exact": "4log(5/4)",
+    "alpha_upper": 1,
+    "beta": "4/5",
+    "calls": 1,
+    "fit": "same exact optimizer for bothfixedtrees andcaps1,2,4; released primary score cap4",
+    "n": 61012,
+    "randomness": "independent ofassessment; no seed disclosure or retries",
+    "release_mode": "finest",
+    "role": "reserved complement only"
+  },
+  "version": "research continuation1"
+}

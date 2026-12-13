@@ -1,0 +1,7779 @@
+[
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 0,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 1,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 2,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 3,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 4,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 5,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 6,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 7,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 8,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 9,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 10,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 11,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 12,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 13,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 14,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 15,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 16,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 17,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 18,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 19,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 20,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 21,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 22,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 23,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 24,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 25,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 26,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      0
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      0,
+      500,
+      0,
+      500
+    ],
+    "model_id": 27,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      1,
+      481,
+      1,
+      481
+    ],
+    "model_id": 28,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      424,
+      4,
+      424
+    ],
+    "model_id": 29,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      1,
+      481,
+      1,
+      481
+    ],
+    "model_id": 30,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      1,
+      481,
+      4,
+      424
+    ],
+    "model_id": 31,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      424,
+      1,
+      481
+    ],
+    "model_id": 32,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      424,
+      4,
+      424
+    ],
+    "model_id": 33,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      464,
+      4,
+      464
+    ],
+    "model_id": 34,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      356,
+      16,
+      356
+    ],
+    "model_id": 35,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      464,
+      4,
+      464
+    ],
+    "model_id": 36,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      4,
+      464,
+      16,
+      356
+    ],
+    "model_id": 37,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      356,
+      4,
+      464
+    ],
+    "model_id": 38,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      356,
+      16,
+      356
+    ],
+    "model_id": 39,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      9,
+      449,
+      9,
+      449
+    ],
+    "model_id": 40,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      296,
+      36,
+      296
+    ],
+    "model_id": 41,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      9,
+      449,
+      9,
+      449
+    ],
+    "model_id": 42,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      9,
+      449,
+      36,
+      296
+    ],
+    "model_id": 43,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      296,
+      9,
+      449
+    ],
+    "model_id": 44,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      296,
+      36,
+      296
+    ],
+    "model_id": 45,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      436,
+      16,
+      436
+    ],
+    "model_id": 46,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      244,
+      64,
+      244
+    ],
+    "model_id": 47,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      436,
+      16,
+      436
+    ],
+    "model_id": 48,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      16,
+      436,
+      64,
+      244
+    ],
+    "model_id": 49,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      244,
+      16,
+      436
+    ],
+    "model_id": 50,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      244,
+      64,
+      244
+    ],
+    "model_id": 51,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      425,
+      25,
+      425
+    ],
+    "model_id": 52,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      100,
+      200
+    ],
+    "model_id": 53,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      425,
+      25,
+      425
+    ],
+    "model_id": 54,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      425,
+      100,
+      200
+    ],
+    "model_id": 55,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      25,
+      425
+    ],
+    "model_id": 56,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      100,
+      200
+    ],
+    "model_id": 57,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      416,
+      36,
+      416
+    ],
+    "model_id": 58,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      144,
+      164,
+      144,
+      164
+    ],
+    "model_id": 59,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      416,
+      36,
+      416
+    ],
+    "model_id": 60,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      36,
+      416,
+      144,
+      164
+    ],
+    "model_id": 61,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      144,
+      164,
+      36,
+      416
+    ],
+    "model_id": 62,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      144,
+      164,
+      144,
+      164
+    ],
+    "model_id": 63,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      49,
+      409,
+      49,
+      409
+    ],
+    "model_id": 64,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      196,
+      136,
+      196,
+      136
+    ],
+    "model_id": 65,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      49,
+      409,
+      49,
+      409
+    ],
+    "model_id": 66,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      49,
+      409,
+      196,
+      136
+    ],
+    "model_id": 67,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      196,
+      136,
+      49,
+      409
+    ],
+    "model_id": 68,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      196,
+      136,
+      196,
+      136
+    ],
+    "model_id": 69,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      404,
+      64,
+      404
+    ],
+    "model_id": 70,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      256,
+      116,
+      256,
+      116
+    ],
+    "model_id": 71,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      404,
+      64,
+      404
+    ],
+    "model_id": 72,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      64,
+      404,
+      256,
+      116
+    ],
+    "model_id": 73,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      256,
+      116,
+      64,
+      404
+    ],
+    "model_id": 74,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      256,
+      116,
+      256,
+      116
+    ],
+    "model_id": 75,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      81,
+      401,
+      81,
+      401
+    ],
+    "model_id": 76,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      324,
+      104,
+      324,
+      104
+    ],
+    "model_id": 77,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      81,
+      401,
+      81,
+      401
+    ],
+    "model_id": 78,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      81,
+      401,
+      324,
+      104
+    ],
+    "model_id": 79,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      324,
+      104,
+      81,
+      401
+    ],
+    "model_id": 80,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      324,
+      104,
+      324,
+      104
+    ],
+    "model_id": 81,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      400,
+      100,
+      400
+    ],
+    "model_id": 82,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      400,
+      100,
+      400,
+      100
+    ],
+    "model_id": 83,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      400,
+      100,
+      400
+    ],
+    "model_id": 84,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      400,
+      400,
+      100
+    ],
+    "model_id": 85,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      400,
+      100,
+      100,
+      400
+    ],
+    "model_id": 86,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      0,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      400,
+      100,
+      400,
+      100
+    ],
+    "model_id": 87,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 88,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 89,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 90,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 91,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 92,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      1
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      5,
+      405,
+      5,
+      405
+    ],
+    "model_id": 93,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      8,
+      388,
+      8,
+      388
+    ],
+    "model_id": 94,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      17,
+      337,
+      17,
+      337
+    ],
+    "model_id": 95,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      8,
+      388,
+      8,
+      388
+    ],
+    "model_id": 96,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      8,
+      388,
+      17,
+      337
+    ],
+    "model_id": 97,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      17,
+      337,
+      8,
+      388
+    ],
+    "model_id": 98,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      17,
+      337,
+      17,
+      337
+    ],
+    "model_id": 99,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      13,
+      373,
+      13,
+      373
+    ],
+    "model_id": 100,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      37,
+      277,
+      37,
+      277
+    ],
+    "model_id": 101,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      13,
+      373,
+      13,
+      373
+    ],
+    "model_id": 102,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      13,
+      373,
+      37,
+      277
+    ],
+    "model_id": 103,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      37,
+      277,
+      13,
+      373
+    ],
+    "model_id": 104,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      37,
+      277,
+      37,
+      277
+    ],
+    "model_id": 105,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      360,
+      20,
+      360
+    ],
+    "model_id": 106,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      225,
+      65,
+      225
+    ],
+    "model_id": 107,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      360,
+      20,
+      360
+    ],
+    "model_id": 108,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      360,
+      65,
+      225
+    ],
+    "model_id": 109,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      225,
+      20,
+      360
+    ],
+    "model_id": 110,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      225,
+      65,
+      225
+    ],
+    "model_id": 111,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      29,
+      349,
+      29,
+      349
+    ],
+    "model_id": 112,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      101,
+      181,
+      101,
+      181
+    ],
+    "model_id": 113,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      29,
+      349,
+      29,
+      349
+    ],
+    "model_id": 114,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      29,
+      349,
+      101,
+      181
+    ],
+    "model_id": 115,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      101,
+      181,
+      29,
+      349
+    ],
+    "model_id": 116,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      101,
+      181,
+      101,
+      181
+    ],
+    "model_id": 117,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      340,
+      40,
+      340
+    ],
+    "model_id": 118,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      145,
+      145
+    ],
+    "model_id": 119,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      340,
+      40,
+      340
+    ],
+    "model_id": 120,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      340,
+      145,
+      145
+    ],
+    "model_id": 121,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      40,
+      340
+    ],
+    "model_id": 122,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      145,
+      145
+    ],
+    "model_id": 123,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      53,
+      333,
+      53,
+      333
+    ],
+    "model_id": 124,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      197,
+      117,
+      197,
+      117
+    ],
+    "model_id": 125,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      53,
+      333,
+      53,
+      333
+    ],
+    "model_id": 126,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      53,
+      333,
+      197,
+      117
+    ],
+    "model_id": 127,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      197,
+      117,
+      53,
+      333
+    ],
+    "model_id": 128,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      197,
+      117,
+      197,
+      117
+    ],
+    "model_id": 129,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      328,
+      68,
+      328
+    ],
+    "model_id": 130,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      257,
+      97,
+      257,
+      97
+    ],
+    "model_id": 131,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      328,
+      68,
+      328
+    ],
+    "model_id": 132,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      328,
+      257,
+      97
+    ],
+    "model_id": 133,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      257,
+      97,
+      68,
+      328
+    ],
+    "model_id": 134,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      257,
+      97,
+      257,
+      97
+    ],
+    "model_id": 135,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      325,
+      85,
+      325
+    ],
+    "model_id": 136,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      325,
+      85,
+      325,
+      85
+    ],
+    "model_id": 137,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      325,
+      85,
+      325
+    ],
+    "model_id": 138,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      325,
+      325,
+      85
+    ],
+    "model_id": 139,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      325,
+      85,
+      85,
+      325
+    ],
+    "model_id": 140,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      325,
+      85,
+      325,
+      85
+    ],
+    "model_id": 141,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      324,
+      104,
+      324
+    ],
+    "model_id": 142,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      401,
+      81,
+      401,
+      81
+    ],
+    "model_id": 143,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      324,
+      104,
+      324
+    ],
+    "model_id": 144,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      324,
+      401,
+      81
+    ],
+    "model_id": 145,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      401,
+      81,
+      104,
+      324
+    ],
+    "model_id": 146,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      1,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      401,
+      81,
+      401,
+      81
+    ],
+    "model_id": 147,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 148,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 149,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 150,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 151,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 152,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      2
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      20,
+      320,
+      20,
+      320
+    ],
+    "model_id": 153,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      305,
+      25,
+      305
+    ],
+    "model_id": 154,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      260,
+      40,
+      260
+    ],
+    "model_id": 155,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      305,
+      25,
+      305
+    ],
+    "model_id": 156,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      25,
+      305,
+      40,
+      260
+    ],
+    "model_id": 157,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      260,
+      25,
+      305
+    ],
+    "model_id": 158,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      40,
+      260,
+      40,
+      260
+    ],
+    "model_id": 159,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      32,
+      292,
+      32,
+      292
+    ],
+    "model_id": 160,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      208,
+      68,
+      208
+    ],
+    "model_id": 161,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      32,
+      292,
+      32,
+      292
+    ],
+    "model_id": 162,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      32,
+      292,
+      68,
+      208
+    ],
+    "model_id": 163,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      208,
+      32,
+      292
+    ],
+    "model_id": 164,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      68,
+      208,
+      68,
+      208
+    ],
+    "model_id": 165,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      41,
+      281,
+      41,
+      281
+    ],
+    "model_id": 166,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      164,
+      104,
+      164
+    ],
+    "model_id": 167,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      41,
+      281,
+      41,
+      281
+    ],
+    "model_id": 168,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      41,
+      281,
+      104,
+      164
+    ],
+    "model_id": 169,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      164,
+      41,
+      281
+    ],
+    "model_id": 170,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      104,
+      164,
+      104,
+      164
+    ],
+    "model_id": 171,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      272,
+      52,
+      272
+    ],
+    "model_id": 172,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      148,
+      128,
+      148,
+      128
+    ],
+    "model_id": 173,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      272,
+      52,
+      272
+    ],
+    "model_id": 174,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      272,
+      148,
+      128
+    ],
+    "model_id": 175,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      148,
+      128,
+      52,
+      272
+    ],
+    "model_id": 176,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      148,
+      128,
+      148,
+      128
+    ],
+    "model_id": 177,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      265,
+      65,
+      265
+    ],
+    "model_id": 178,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      200,
+      100
+    ],
+    "model_id": 179,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      265,
+      65,
+      265
+    ],
+    "model_id": 180,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      65,
+      265,
+      200,
+      100
+    ],
+    "model_id": 181,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      65,
+      265
+    ],
+    "model_id": 182,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      200,
+      100
+    ],
+    "model_id": 183,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      260,
+      80,
+      260
+    ],
+    "model_id": 184,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      80,
+      260,
+      80
+    ],
+    "model_id": 185,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      260,
+      80,
+      260
+    ],
+    "model_id": 186,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      260,
+      260,
+      80
+    ],
+    "model_id": 187,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      80,
+      80,
+      260
+    ],
+    "model_id": 188,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      80,
+      260,
+      80
+    ],
+    "model_id": 189,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      97,
+      257,
+      97,
+      257
+    ],
+    "model_id": 190,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      328,
+      68,
+      328,
+      68
+    ],
+    "model_id": 191,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      97,
+      257,
+      97,
+      257
+    ],
+    "model_id": 192,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      97,
+      257,
+      328,
+      68
+    ],
+    "model_id": 193,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      328,
+      68,
+      97,
+      257
+    ],
+    "model_id": 194,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      328,
+      68,
+      328,
+      68
+    ],
+    "model_id": 195,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      256,
+      116,
+      256
+    ],
+    "model_id": 196,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      404,
+      64,
+      404,
+      64
+    ],
+    "model_id": 197,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      256,
+      116,
+      256
+    ],
+    "model_id": 198,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      256,
+      404,
+      64
+    ],
+    "model_id": 199,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      404,
+      64,
+      116,
+      256
+    ],
+    "model_id": 200,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      2,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      404,
+      64,
+      404,
+      64
+    ],
+    "model_id": 201,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 202,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 203,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 204,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 205,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 206,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      3
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      45,
+      245,
+      45,
+      245
+    ],
+    "model_id": 207,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      232,
+      52,
+      232
+    ],
+    "model_id": 208,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      73,
+      193,
+      73,
+      193
+    ],
+    "model_id": 209,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      232,
+      52,
+      232
+    ],
+    "model_id": 210,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      52,
+      232,
+      73,
+      193
+    ],
+    "model_id": 211,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      73,
+      193,
+      52,
+      232
+    ],
+    "model_id": 212,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      73,
+      193,
+      73,
+      193
+    ],
+    "model_id": 213,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      61,
+      221,
+      61,
+      221
+    ],
+    "model_id": 214,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      109,
+      149,
+      109,
+      149
+    ],
+    "model_id": 215,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      61,
+      221,
+      61,
+      221
+    ],
+    "model_id": 216,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      61,
+      221,
+      109,
+      149
+    ],
+    "model_id": 217,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      109,
+      149,
+      61,
+      221
+    ],
+    "model_id": 218,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      109,
+      149,
+      109,
+      149
+    ],
+    "model_id": 219,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      72,
+      212,
+      72,
+      212
+    ],
+    "model_id": 220,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      153,
+      113,
+      153,
+      113
+    ],
+    "model_id": 221,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      72,
+      212,
+      72,
+      212
+    ],
+    "model_id": 222,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      72,
+      212,
+      153,
+      113
+    ],
+    "model_id": 223,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      153,
+      113,
+      72,
+      212
+    ],
+    "model_id": 224,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      153,
+      113,
+      153,
+      113
+    ],
+    "model_id": 225,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      205,
+      85,
+      205
+    ],
+    "model_id": 226,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      205,
+      85,
+      205,
+      85
+    ],
+    "model_id": 227,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      205,
+      85,
+      205
+    ],
+    "model_id": 228,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      85,
+      205,
+      205,
+      85
+    ],
+    "model_id": 229,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      205,
+      85,
+      85,
+      205
+    ],
+    "model_id": 230,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      205,
+      85,
+      205,
+      85
+    ],
+    "model_id": 231,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      100,
+      200
+    ],
+    "model_id": 232,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      265,
+      65,
+      265,
+      65
+    ],
+    "model_id": 233,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      100,
+      200
+    ],
+    "model_id": 234,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      200,
+      265,
+      65
+    ],
+    "model_id": 235,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      265,
+      65,
+      100,
+      200
+    ],
+    "model_id": 236,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      265,
+      65,
+      265,
+      65
+    ],
+    "model_id": 237,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      117,
+      197,
+      117,
+      197
+    ],
+    "model_id": 238,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      333,
+      53,
+      333,
+      53
+    ],
+    "model_id": 239,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      117,
+      197,
+      117,
+      197
+    ],
+    "model_id": 240,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      117,
+      197,
+      333,
+      53
+    ],
+    "model_id": 241,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      333,
+      53,
+      117,
+      197
+    ],
+    "model_id": 242,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      333,
+      53,
+      333,
+      53
+    ],
+    "model_id": 243,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      196,
+      136,
+      196
+    ],
+    "model_id": 244,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      409,
+      49,
+      409,
+      49
+    ],
+    "model_id": 245,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      196,
+      136,
+      196
+    ],
+    "model_id": 246,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      196,
+      409,
+      49
+    ],
+    "model_id": 247,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      409,
+      49,
+      136,
+      196
+    ],
+    "model_id": 248,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      3,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      409,
+      49,
+      409,
+      49
+    ],
+    "model_id": 249,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 250,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 251,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 252,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 253,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 254,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      4
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      80,
+      180,
+      80,
+      180
+    ],
+    "model_id": 255,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      89,
+      169,
+      89,
+      169
+    ],
+    "model_id": 256,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      136,
+      116,
+      136
+    ],
+    "model_id": 257,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      89,
+      169,
+      89,
+      169
+    ],
+    "model_id": 258,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      89,
+      169,
+      116,
+      136
+    ],
+    "model_id": 259,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      136,
+      89,
+      169
+    ],
+    "model_id": 260,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      116,
+      136,
+      116,
+      136
+    ],
+    "model_id": 261,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      160,
+      100,
+      160
+    ],
+    "model_id": 262,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      160,
+      100,
+      160,
+      100
+    ],
+    "model_id": 263,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      160,
+      100,
+      160
+    ],
+    "model_id": 264,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      100,
+      160,
+      160,
+      100
+    ],
+    "model_id": 265,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      160,
+      100,
+      100,
+      160
+    ],
+    "model_id": 266,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      160,
+      100,
+      160,
+      100
+    ],
+    "model_id": 267,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      113,
+      153,
+      113,
+      153
+    ],
+    "model_id": 268,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      212,
+      72,
+      212,
+      72
+    ],
+    "model_id": 269,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      113,
+      153,
+      113,
+      153
+    ],
+    "model_id": 270,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      113,
+      153,
+      212,
+      72
+    ],
+    "model_id": 271,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      212,
+      72,
+      113,
+      153
+    ],
+    "model_id": 272,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      212,
+      72,
+      212,
+      72
+    ],
+    "model_id": 273,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      128,
+      148,
+      128,
+      148
+    ],
+    "model_id": 274,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      272,
+      52,
+      272,
+      52
+    ],
+    "model_id": 275,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      128,
+      148,
+      128,
+      148
+    ],
+    "model_id": 276,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      128,
+      148,
+      272,
+      52
+    ],
+    "model_id": 277,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      272,
+      52,
+      128,
+      148
+    ],
+    "model_id": 278,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      272,
+      52,
+      272,
+      52
+    ],
+    "model_id": 279,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      145,
+      145
+    ],
+    "model_id": 280,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      340,
+      40,
+      340,
+      40
+    ],
+    "model_id": 281,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      145,
+      145
+    ],
+    "model_id": 282,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      145,
+      145,
+      340,
+      40
+    ],
+    "model_id": 283,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      340,
+      40,
+      145,
+      145
+    ],
+    "model_id": 284,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      340,
+      40,
+      340,
+      40
+    ],
+    "model_id": 285,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      144,
+      164,
+      144
+    ],
+    "model_id": 286,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      416,
+      36,
+      416,
+      36
+    ],
+    "model_id": 287,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      144,
+      164,
+      144
+    ],
+    "model_id": 288,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      144,
+      416,
+      36
+    ],
+    "model_id": 289,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      416,
+      36,
+      164,
+      144
+    ],
+    "model_id": 290,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      4,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      416,
+      36,
+      416,
+      36
+    ],
+    "model_id": 291,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 292,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 293,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 294,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 295,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 296,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      5
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      125,
+      125,
+      125,
+      125
+    ],
+    "model_id": 297,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      116,
+      136,
+      116
+    ],
+    "model_id": 298,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      169,
+      89,
+      169,
+      89
+    ],
+    "model_id": 299,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      116,
+      136,
+      116
+    ],
+    "model_id": 300,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      136,
+      116,
+      169,
+      89
+    ],
+    "model_id": 301,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      169,
+      89,
+      136,
+      116
+    ],
+    "model_id": 302,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      169,
+      89,
+      169,
+      89
+    ],
+    "model_id": 303,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      149,
+      109,
+      149,
+      109
+    ],
+    "model_id": 304,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      221,
+      61,
+      221,
+      61
+    ],
+    "model_id": 305,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      149,
+      109,
+      149,
+      109
+    ],
+    "model_id": 306,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      149,
+      109,
+      221,
+      61
+    ],
+    "model_id": 307,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      221,
+      61,
+      149,
+      109
+    ],
+    "model_id": 308,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      221,
+      61,
+      221,
+      61
+    ],
+    "model_id": 309,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      104,
+      164,
+      104
+    ],
+    "model_id": 310,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      281,
+      41,
+      281,
+      41
+    ],
+    "model_id": 311,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      104,
+      164,
+      104
+    ],
+    "model_id": 312,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      164,
+      104,
+      281,
+      41
+    ],
+    "model_id": 313,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      281,
+      41,
+      164,
+      104
+    ],
+    "model_id": 314,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      281,
+      41,
+      281,
+      41
+    ],
+    "model_id": 315,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      181,
+      101,
+      181,
+      101
+    ],
+    "model_id": 316,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      349,
+      29,
+      349,
+      29
+    ],
+    "model_id": 317,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      181,
+      101,
+      181,
+      101
+    ],
+    "model_id": 318,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      181,
+      101,
+      349,
+      29
+    ],
+    "model_id": 319,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      349,
+      29,
+      181,
+      101
+    ],
+    "model_id": 320,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      349,
+      29,
+      349,
+      29
+    ],
+    "model_id": 321,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      200,
+      100
+    ],
+    "model_id": 322,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      425,
+      25,
+      425,
+      25
+    ],
+    "model_id": 323,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      200,
+      100
+    ],
+    "model_id": 324,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      200,
+      100,
+      425,
+      25
+    ],
+    "model_id": 325,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      425,
+      25,
+      200,
+      100
+    ],
+    "model_id": 326,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      5,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      425,
+      25,
+      425,
+      25
+    ],
+    "model_id": 327,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 328,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 329,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 330,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 331,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 332,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      6
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      180,
+      80,
+      180,
+      80
+    ],
+    "model_id": 333,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      193,
+      73,
+      193,
+      73
+    ],
+    "model_id": 334,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      232,
+      52,
+      232,
+      52
+    ],
+    "model_id": 335,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      193,
+      73,
+      193,
+      73
+    ],
+    "model_id": 336,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      193,
+      73,
+      232,
+      52
+    ],
+    "model_id": 337,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      232,
+      52,
+      193,
+      73
+    ],
+    "model_id": 338,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      232,
+      52,
+      232,
+      52
+    ],
+    "model_id": 339,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      208,
+      68,
+      208,
+      68
+    ],
+    "model_id": 340,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      292,
+      32,
+      292,
+      32
+    ],
+    "model_id": 341,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      208,
+      68,
+      208,
+      68
+    ],
+    "model_id": 342,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      208,
+      68,
+      292,
+      32
+    ],
+    "model_id": 343,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      292,
+      32,
+      208,
+      68
+    ],
+    "model_id": 344,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      292,
+      32,
+      292,
+      32
+    ],
+    "model_id": 345,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      225,
+      65,
+      225,
+      65
+    ],
+    "model_id": 346,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      360,
+      20,
+      360,
+      20
+    ],
+    "model_id": 347,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      225,
+      65,
+      225,
+      65
+    ],
+    "model_id": 348,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      225,
+      65,
+      360,
+      20
+    ],
+    "model_id": 349,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      360,
+      20,
+      225,
+      65
+    ],
+    "model_id": 350,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      360,
+      20,
+      360,
+      20
+    ],
+    "model_id": 351,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      244,
+      64,
+      244,
+      64
+    ],
+    "model_id": 352,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      436,
+      16,
+      436,
+      16
+    ],
+    "model_id": 353,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      244,
+      64,
+      244,
+      64
+    ],
+    "model_id": 354,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      244,
+      64,
+      436,
+      16
+    ],
+    "model_id": 355,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      436,
+      16,
+      244,
+      64
+    ],
+    "model_id": 356,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      6,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      436,
+      16,
+      436,
+      16
+    ],
+    "model_id": 357,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 358,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 359,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 360,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 361,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 362,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      7
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      245,
+      45,
+      245,
+      45
+    ],
+    "model_id": 363,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      40,
+      260,
+      40
+    ],
+    "model_id": 364,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      305,
+      25,
+      305,
+      25
+    ],
+    "model_id": 365,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      40,
+      260,
+      40
+    ],
+    "model_id": 366,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      260,
+      40,
+      305,
+      25
+    ],
+    "model_id": 367,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      305,
+      25,
+      260,
+      40
+    ],
+    "model_id": 368,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      305,
+      25,
+      305,
+      25
+    ],
+    "model_id": 369,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      277,
+      37,
+      277,
+      37
+    ],
+    "model_id": 370,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      373,
+      13,
+      373,
+      13
+    ],
+    "model_id": 371,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      277,
+      37,
+      277,
+      37
+    ],
+    "model_id": 372,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      277,
+      37,
+      373,
+      13
+    ],
+    "model_id": 373,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      373,
+      13,
+      277,
+      37
+    ],
+    "model_id": 374,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      373,
+      13,
+      373,
+      13
+    ],
+    "model_id": 375,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      296,
+      36,
+      296,
+      36
+    ],
+    "model_id": 376,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      449,
+      9,
+      449,
+      9
+    ],
+    "model_id": 377,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      296,
+      36,
+      296,
+      36
+    ],
+    "model_id": 378,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      296,
+      36,
+      449,
+      9
+    ],
+    "model_id": 379,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      449,
+      9,
+      296,
+      36
+    ],
+    "model_id": 380,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      7,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      449,
+      9,
+      449,
+      9
+    ],
+    "model_id": 381,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 382,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 383,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 384,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 385,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 386,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      8
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      320,
+      20,
+      320,
+      20
+    ],
+    "model_id": 387,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      337,
+      17,
+      337,
+      17
+    ],
+    "model_id": 388,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      388,
+      8,
+      388,
+      8
+    ],
+    "model_id": 389,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      337,
+      17,
+      337,
+      17
+    ],
+    "model_id": 390,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      337,
+      17,
+      388,
+      8
+    ],
+    "model_id": 391,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      388,
+      8,
+      337,
+      17
+    ],
+    "model_id": 392,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      388,
+      8,
+      388,
+      8
+    ],
+    "model_id": 393,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      356,
+      16,
+      356,
+      16
+    ],
+    "model_id": 394,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      464,
+      4,
+      464,
+      4
+    ],
+    "model_id": 395,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      356,
+      16,
+      356,
+      16
+    ],
+    "model_id": 396,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      356,
+      16,
+      464,
+      4
+    ],
+    "model_id": 397,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      464,
+      4,
+      356,
+      16
+    ],
+    "model_id": 398,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      8,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      464,
+      4,
+      464,
+      4
+    ],
+    "model_id": 399,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 400,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 401,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 402,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 403,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 404,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      9
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      405,
+      5,
+      405,
+      5
+    ],
+    "model_id": 405,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      424,
+      4,
+      424,
+      4
+    ],
+    "model_id": 406,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      481,
+      1,
+      481,
+      1
+    ],
+    "model_id": 407,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      424,
+      4,
+      424,
+      4
+    ],
+    "model_id": 408,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      424,
+      4,
+      481,
+      1
+    ],
+    "model_id": 409,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      481,
+      1,
+      424,
+      4
+    ],
+    "model_id": 410,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      9,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      481,
+      1,
+      481,
+      1
+    ],
+    "model_id": 411,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 412,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      1
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 413,
+    "retained_cells": 1
+  },
+  {
+    "assignments": [
+      0,
+      0
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 414,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      0,
+      1
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 415,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      0
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 416,
+    "retained_cells": 2
+  },
+  {
+    "assignments": [
+      1,
+      1
+    ],
+    "codebook_tenths": [
+      10,
+      10
+    ],
+    "loss_coefficient_denominator": 500,
+    "loss_coefficient_numerators": [
+      500,
+      0,
+      500,
+      0
+    ],
+    "model_id": 417,
+    "retained_cells": 2
+  }
+]

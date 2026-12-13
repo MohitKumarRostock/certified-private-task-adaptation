@@ -1,0 +1,141 @@
+{
+  "assessment": {
+    "absolute_risk_target": "23/100",
+    "continuous_exclusion": "subtract1/400 from enhancement class lower; baseline continuous class upper may use finite-family upper",
+    "gain_target": "1/100",
+    "no_population_sampling_verification_claim": true,
+    "no_post_assessment_redesign": true,
+    "noise_failure_per_mode": "1/200",
+    "primary_confidence": "at least99percent jointly over the two assessment releases, conditional on fixed benchmark and training; no iid ecological assumption",
+    "primary_target": "uniform law on the200000fixed held-out assessment records",
+    "secondary_joint_confidence": "at least95percent only if that unverified iid premise holds",
+    "secondary_one_sided_tail": "1/900 for each of12class lower,12fixed lower,12fixed upper tails",
+    "secondary_target": "population risk only under explicitly additional fresh iid assessment independent of frozen design/training"
+  },
+  "date": "2026-12-13",
+  "families": {
+    "baseline_class": "all cap-m prunings/assignments/codebooks of the all-coordinate public tree",
+    "catalog": "all nondecreasing grid sequences of lengths1 through4, with repetitions; same catalog across all leaf caps",
+    "codebooks": 1364,
+    "depth": 3,
+    "enhancement_class": "all cap-m prunings/assignments/codebooks of the score tree",
+    "finest_cells_per_tree": 8,
+    "grid_allowance": "1/400",
+    "grid_q": 10,
+    "leaf_caps": [
+      1,
+      2,
+      4
+    ],
+    "main_leaf_cap": 4,
+    "matched_ordinary_class": "exactly the score-tree family",
+    "max_codebook_length": 4,
+    "query_privacy": "epsilon=log4 per released query",
+    "response_ratio": 4,
+    "ties": "noisy risk, fewer retained leaves, catalog order; smaller split/action internally",
+    "tree_order": [
+      "score",
+      "ordinary_axis"
+    ]
+  },
+  "geometric_control": {
+    "class_relation": "identical to the ordinary scalar-score family; reuse same protected block and predictor",
+    "construction": "native G one-dimensional two-reference KAHM reconstruction for public references0,1",
+    "implementation": "exact compiled integer comparison score_ticks<=threshold_ticks; monotonicity holds for every positive ridge",
+    "native_kernel": "exp[-(s-t)^2]",
+    "native_ridge": "lambda*=e_hat+1>=1 from G public construction",
+    "predicate": "A_lambda*(score_ticks/4096)<=A_lambda*(threshold_ticks/4096)",
+    "scope": "reconstruction coordinate, not discrepancy or class affinity; no separate floating Gaussian evaluation"
+  },
+  "mechanisms": {
+    "all_nodes": {
+      "beta": "32/33",
+      "coordinates": 60,
+      "objective": "original common-T objective; T is first-tree released root-one count; signed/inconsistent coordinates retained",
+      "sensitivity": 16,
+      "uniform_error": "(2*m+1)*t/n"
+    },
+    "finest": {
+      "beta": "8/9",
+      "coordinates": 32,
+      "objective": "full binary integrated loss on consistent finest-leaf histograms",
+      "sensitivity": 4,
+      "uniform_error": "8*t/n"
+    },
+    "full_transcript": "public model/protocol plus protected count vectors, fitted predictors, certificates, decisions and their postprocessing; excludes raw counts, individual routing/losses, seeds, sampler counts, protected-input timing",
+    "modes": [
+      "finest",
+      "all_nodes"
+    ],
+    "offline_composition": "each fixed role has alpha=4log(9/8)+16log(33/32)<1; disjoint roles compose by maximum",
+    "per_mode_role_budget": "1/2",
+    "randomness": "one unseeded exact geometric release for each mode/role using secrets.randbelow under ideal independent uniform-integer assumption",
+    "reruns": "never redraw for a better result; postprocessing replay uses retained releases only",
+    "roles": [
+      "training",
+      "assessment"
+    ]
+  },
+  "objective": "Learn a task-relevant private summary from a fixed representation and assess useful risk under declared budgets.",
+  "preservation": "v0.1 manuscript and v0.23 notes remain unchanged; create v0.2 and Note24/v0.24 only after this step.",
+  "public_design": {
+    "cart": {
+      "criterion": "gini",
+      "max_depth": 3,
+      "min_samples_leaf": 100,
+      "random_state": 2401
+    },
+    "freeze": "public model hash and implementation hash locked before protected training or assessment",
+    "routing": "export integer thresholds; <= goes left; early public leaves padded with always-left tests; exactly8finest cells per tree",
+    "score": "StandardScaler fitted on public development only; L2 logistic C1, lbfgs, tol1e-8, maxiter1000, seed2401",
+    "score_evaluation": "stored float64 parameters, fixed54-term loop then intercept, scaled4096, clipped+-1048576, nearest integer ties-to-even; nonfinite score maps0",
+    "source_script": "checks/public_application.py",
+    "trees": [
+      "CART on public integer logistic score",
+      "CART on all54 raw integer coordinates"
+    ]
+  },
+  "resource_contract": {
+    "catalog_search": "one streamed exact integer dynamic-program pass for all3leaf caps for each tree and role/mode",
+    "feature_work": "score uses54normalizations/products and additions perrecord, plus3tree tests; axis uses3tree tests; compiledgeometric test has no extra Gaussian calls",
+    "memory": "report model parameters, released coordinate counts and actual streamed solver states; nounused all-book diagnostic storage",
+    "record_budgets": "20000public+200000protected training+200000protected assessment",
+    "timing": "only public-design and protected-output postprocessing times may be published; no raw-input-dependent timing"
+  },
+  "roles": {
+    "allocation": "numpy.Generator(PCG64(2401)).permutation(581012), fixed source row indices, no target stratification",
+    "protected_assessment": 200000,
+    "protected_training": 200000,
+    "protected_unit": "one complete feature/target record in a fixed role; row slots are disjoint",
+    "public_development": 20000,
+    "public_development_protection": "public design records deliberately outside the protected roles",
+    "raw_values_released": false,
+    "unused": 161012
+  },
+  "schema": "note24-covertype-frozen-application-v1",
+  "source": {
+    "doi": "10.24432/C50K5N",
+    "expected_compressed_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+    "features": 54,
+    "historical_split_used": false,
+    "license": "CC BY 4.0 per official UCI metadata",
+    "name": "UCI Covertype",
+    "records": 581012,
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/covtype/covtype.data.gz"
+  },
+  "status_at_lock": "No Covertype data body or row-level outcome has been inspected; official metadata and schema only.",
+  "stopping": {
+    "failure_result": "retain inconclusive or negative findings under the same scope; no success-driven resampling",
+    "no_hyperparameter_tuning_after_assessment": true,
+    "single_public_design": true,
+    "single_release_per_mode_role": true,
+    "single_task": true
+  },
+  "task": {
+    "encoder": "fixed identity on the 54 integer cartographic fields",
+    "loss": "squared loss of actual randomized-response prediction, integrated over channel randomness",
+    "model_scope": "tabular fixed representation, not a pretrained neural representation",
+    "representation_domain": "54-dimensional int32 records; binary targets",
+    "target": "1{Cover_Type=2}, else0"
+  }
+}

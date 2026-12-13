@@ -1,0 +1,7 @@
+{
+  "count_sampler_method": "marginals",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "public_seed": 2026121306,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+}

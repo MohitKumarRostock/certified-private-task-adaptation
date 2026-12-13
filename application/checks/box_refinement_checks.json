@@ -1,0 +1,10 @@
+{
+  "assertions": 603,
+  "no_application_results_read": true,
+  "no_noise_drawn": true,
+  "no_raw_records_read": true,
+  "source_sha256": "96f0e7db99e2ea043b79dfb72da5c66d0018d2cf4c68a11c7dc4b9a9d823f505",
+  "status": "passed",
+  "strict_improvement_on_public_fixture": true,
+  "targeted_rejections": 2
+}

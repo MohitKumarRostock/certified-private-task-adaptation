@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "scope": "Prospective exact inequality verification for the ideal Laplace theorem; no sampled study, protected release, or observed utility.",
+  "source_sha256": "b44388b960117f0fc6c10c5c323aaf9ff1cfd10bb8e8e18548c8983fa5636282",
+  "codebooks": 209,
+  "labelled_family_bound": 208500,
+  "records_per_role": 131072,
+  "total_records_in_plan": 262144,
+  "central_privacy_each_role": "1",
+  "query_privacy": "log(4)",
+  "conditional_structural_premise": "best allowed continuous private-summary risk <= 4/25",
+  "joint_confidence": "49/50",
+  "failure_allocation": "five events each 1/250; fitted two-sided event splits into delta_U=delta_plus=1/500",
+  "positive_taylor_proofs": [
+    {
+      "log_argument": 104250000,
+      "strict_log_upper": 19,
+      "positive_taylor_order": 20,
+      "taylor_lower_exceeds_argument": true
+    },
+    {
+      "log_argument": 7750,
+      "strict_log_upper": 9,
+      "positive_taylor_order": 14,
+      "taylor_lower_exceeds_argument": true
+    },
+    {
+      "log_argument": 500,
+      "strict_log_upper": 7,
+      "positive_taylor_order": 7,
+      "taylor_lower_exceeds_argument": true
+    },
+    {
+      "log_argument": 250,
+      "strict_log_upper": 6,
+      "positive_taylor_order": 7,
+      "taylor_lower_exceeds_argument": true
+    }
+  ],
+  "risk_upper_exact": "356753/1638400",
+  "risk_upper_decimal": 0.2177447509765625,
+  "target": "11/50",
+  "strict_margin": "739/327680",
+  "numerical_arithmetic": "Fraction and exact integer comparisons"
+}

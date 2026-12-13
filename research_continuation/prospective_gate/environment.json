@@ -1,0 +1,23 @@
+{
+  "arithmetic": "Python exact integers and fractions.Fraction; frozen public scores evaluated with binary64 in fixed feature order",
+  "dependencies": [
+    "Python standard library",
+    "NumPy for public index arrays and frozen public routing"
+  ],
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "public_acquisition_cache": {
+    "bytes": 127822768,
+    "metadata_source": "The protocol lock; no fresh raw cache read for this environment record",
+    "sha256_pinned_before_freeze": "a5b03de916d3135cd08310a4fa0e547a75b354a820eb90644d9df8fac13f4581",
+    "source_compressed_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771"
+  },
+  "public_date": "2026-12-13",
+  "python": "3.12.16",
+  "python_implementation": "CPython",
+  "randomness_model": "Ideal independent uniform integers assumed; actual exact integer draws use secrets.randbelow; private seeds and loop counts are never output",
+  "replay_draws_private_noise": false,
+  "replay_reads_raw_records": false,
+  "schema": "public-prospective-runtime-record-v1",
+  "system": "Linux"
+}

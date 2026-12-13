@@ -1,0 +1,3265 @@
+{
+  "certificates": {
+    "all_nodes": {
+      "assessment_postprocessing_seconds": 0.15468697999949654,
+      "conditional_decisions": {
+        "absolute_risk": [
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.258688351993561",
+              "denominator": 52428800000,
+              "numerator": 13562719869
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.258669601993561",
+              "denominator": 52428800000,
+              "numerator": 13561736829
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.239853201993561",
+              "denominator": 1310720000000,
+              "numerator": 314380388917
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.253013351993561",
+              "denominator": 52428800000,
+              "numerator": 13265186429
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.245631361993561",
+              "denominator": 6553600000000,
+              "numerator": 1609769693961
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.250642651993561",
+              "denominator": 1310720000000,
+              "numerator": 328522336821
+            }
+          }
+        ],
+        "cap2_to_cap4": [
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.0325385439871216",
+              "denominator": 3276800000000,
+              "numerator": 106622300937
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "score_or_matched_native_G",
+            "finite_class_gain_upper": {
+              "decimal": "0.0300385439871216",
+              "denominator": 3276800000000,
+              "numerator": 98430300937
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          },
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.0410676539871216",
+              "denominator": 655360000000,
+              "numerator": 26914097717
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "ordinary_axis",
+            "finite_class_gain_upper": {
+              "decimal": "0.0385676539871216",
+              "denominator": 655360000000,
+              "numerator": 25275697717
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          }
+        ],
+        "same_budget": [
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.0200354539871216",
+              "denominator": 5242880000,
+              "numerator": -105043481
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0199979539871216",
+              "denominator": 5242880000,
+              "numerator": 104846873
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.0175354539871216",
+              "denominator": 5242880000,
+              "numerator": -91936281
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0174979539871216",
+              "denominator": 5242880000,
+              "numerator": 91739673
+            },
+            "leaf_cap": 1,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.0129565539871216",
+              "denominator": 655360000000,
+              "numerator": -8491207221
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0392768539871216",
+              "denominator": 655360000000,
+              "numerator": 25740479029
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.0104565539871216",
+              "denominator": 655360000000,
+              "numerator": -6852807221
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0367768539871216",
+              "denominator": 655360000000,
+              "numerator": 24102079029
+            },
+            "leaf_cap": 2,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.0336856639871216",
+              "denominator": 3276800000000,
+              "numerator": -110381183753
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0433279939871216",
+              "denominator": 3276800000000,
+              "numerator": 141977170697
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.0311856639871216",
+              "denominator": 3276800000000,
+              "numerator": -102189183753
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0408279939871216",
+              "denominator": 3276800000000,
+              "numerator": 133785170697
+            },
+            "leaf_cap": 4,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          }
+        ]
+      },
+      "conditional_iid": {
+        "assessment_arithmetic_counts": [
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          },
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          }
+        ],
+        "class_lower_sampling_radius": {
+          "decimal": "0.00418335199356079",
+          "denominator": 16777216,
+          "numerator": 70185
+        },
+        "class_radius_proof": {
+          "failure_requested": {
+            "decimal": "0.00111111111111111",
+            "denominator": 900,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.000911723712314153",
+            "denominator": 855429189286871568568335849103607937994336247278753389858385143810951484106293712163715238799585427520926084574620042313981586243817609598947636360891860533159518661136216012571278435809012862022484109008896858510307976229858619730795380929143370925985982770171040438928027571250296849910763062111414243270635282136590773340153174631134594513547866137484761361456368570590523201190240128294622236549267560649010500535693100447164974735508004725080854155434783413232749785073715377196296353171874135267039360467203784020458850938611596618983596036046627409331095958952562783731605475431789861507712747538419145356806007569303749995461015955723444621268373997999992774712782974259731101951244502035573466466347020782539806709363391978780436424791299535021623271582062420282375277074461121163488017062160094489333048619916252339535629986848034025917317617399466673411078211058600572160791776995765982166113894701685711570520415250070374579606946039893078003172123283127992674383178159759082478287849388049443655336463091323115112771992449404466025299675817584949250464018073858843416095611933338714003778539002454441921527326320500452200889162321172585431520454637287169378293050365781650853873244049740991705299863756239094916838575678306079369615454454454762286530185182100190190219318587966137043587,
+            "numerator": 779915076078512500172276140659466996669701034996706352143745124269668650408116110314319814470707697969395144434294062711433259186833368632295999247398304691628488054571261745069740436105984654699478969210854284360453828208478753891293733988991305758072915682833352984509652817033211248873831204081781385863920398070972281275063380521917692078244685339403154902149888430408149095265428892309768915740937199752722310504126203592959118092560883675139807036961196875108407886823224915739007335973061862435545193856920056221554927975645910190770742999598613741136036694487504585655821100527696791371487092003536147492902647333802714836240863881094561340220787013104808623805408570487625857885889867601031730799973143782222258017425619157941740281592986613056454733443625480901762612108697926991790750408366256188387586220446864397091008273670249031728845545062878923370133344282930258085784064041152377106912672317037967488151872713593235562103389645425742005318788596747094405279377998758200361912849895098147119282572008603367533180590246442633003990460883911575378399688905615637730139916631758274072345544066352396607635617205141751480762276228593321740120088809841390340456295941153447705387992683531061501854159076993056402194284101064034940213252190697637307216353751434044260986170524368371712
+          },
+          "fractional_bits": 24,
+          "multiplicity": 1,
+          "n": 200000,
+          "positive_taylor_degree": 96,
+          "radius": {
+            "decimal": "0.00418335199356079",
+            "denominator": 16777216,
+            "numerator": 70185
+          }
+        },
+        "continuous_scope": "Every locally private channel after the declared tree prunings only where the full required grid/codebook bridge is validated; never another tree.",
+        "families": [
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24993",
+                "denominator": 100000,
+                "numerator": 24993
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19994400,
+              "tree_index": 0,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.238671648006439",
+              "denominator": 52428800000,
+              "numerator": 12513268099
+            },
+            "family_lower": {
+              "decimal": "0.241171648006439",
+              "denominator": 52428800000,
+              "numerator": 12644340099
+            },
+            "family_upper": {
+              "decimal": "0.258688351993561",
+              "denominator": 52428800000,
+              "numerator": 13562719869
+            },
+            "fitted_lower": {
+              "decimal": "0.241171648006439",
+              "denominator": 52428800000,
+              "numerator": 12644340099
+            },
+            "fitted_upper": {
+              "decimal": "0.258688351993561",
+              "denominator": 52428800000,
+              "numerator": 13562719869
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24993",
+              "denominator": 100000,
+              "numerator": 24993
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24993",
+              "denominator": 100000,
+              "numerator": 24993
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.004575",
+              "denominator": 40000,
+              "numerator": 183
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22804485",
+                "denominator": 20000000,
+                "numerator": 4560897
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22804485,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.213736498006439",
+              "denominator": 1310720000000,
+              "numerator": 280148702667
+            },
+            "family_lower": {
+              "decimal": "0.216236498006439",
+              "denominator": 1310720000000,
+              "numerator": 283425502667
+            },
+            "family_upper": {
+              "decimal": "0.239853201993561",
+              "denominator": 1310720000000,
+              "numerator": 314380388917
+            },
+            "fitted_lower": {
+              "decimal": "0.216236498006439",
+              "denominator": 1310720000000,
+              "numerator": 283425502667
+            },
+            "fitted_upper": {
+              "decimal": "0.239853201993561",
+              "denominator": 1310720000000,
+              "numerator": 314380388917
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.22804485",
+              "denominator": 20000000,
+              "numerator": 4560897
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22804485",
+              "denominator": 20000000,
+              "numerator": 4560897
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.007625",
+              "denominator": 8000,
+              "numerator": 61
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772301",
+                "denominator": 100000000,
+                "numerator": 22772301
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772301,
+              "tree_index": 0,
+              "used_leaves": 4,
+              "witness": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  10,
+                  0
+                ],
+                [
+                  11,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.207314658006439",
+              "denominator": 6553600000000,
+              "numerator": 1358657342711
+            },
+            "family_lower": {
+              "decimal": "0.209814658006439",
+              "denominator": 6553600000000,
+              "numerator": 1375041342711
+            },
+            "family_upper": {
+              "decimal": "0.245631361993561",
+              "denominator": 6553600000000,
+              "numerator": 1609769693961
+            },
+            "fitted_lower": {
+              "decimal": "0.209814658006439",
+              "denominator": 6553600000000,
+              "numerator": 1375041342711
+            },
+            "fitted_upper": {
+              "decimal": "0.245631361993561",
+              "denominator": 6553600000000,
+              "numerator": 1609769693961
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.22772301",
+              "denominator": 100000000,
+              "numerator": 22772301
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772301",
+              "denominator": 100000000,
+              "numerator": 22772301
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.013725",
+              "denominator": 40000,
+              "numerator": 549
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24991125",
+                "denominator": 800000,
+                "numerator": 199929
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19992900,
+              "tree_index": 1,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.238652898006439",
+              "denominator": 52428800000,
+              "numerator": 12512285059
+            },
+            "family_lower": {
+              "decimal": "0.241152898006439",
+              "denominator": 52428800000,
+              "numerator": 12643357059
+            },
+            "family_upper": {
+              "decimal": "0.258669601993561",
+              "denominator": 52428800000,
+              "numerator": 13561736829
+            },
+            "fitted_lower": {
+              "decimal": "0.241152898006439",
+              "denominator": 52428800000,
+              "numerator": 12643357059
+            },
+            "fitted_upper": {
+              "decimal": "0.258669601993561",
+              "denominator": 52428800000,
+              "numerator": 13561736829
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24991125",
+              "denominator": 800000,
+              "numerator": 199929
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24991125",
+              "denominator": 800000,
+              "numerator": 199929
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.004575",
+              "denominator": 40000,
+              "numerator": 183
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 51,
+              "codebook_ticks": [
+                4,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.241205",
+                "denominator": 200000,
+                "numerator": 48241
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 24120500,
+              "tree_index": 1,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.226896648006439",
+              "denominator": 52428800000,
+              "numerator": 11895918979
+            },
+            "family_lower": {
+              "decimal": "0.229396648006439",
+              "denominator": 52428800000,
+              "numerator": 12026990979
+            },
+            "family_upper": {
+              "decimal": "0.253013351993561",
+              "denominator": 52428800000,
+              "numerator": 13265186429
+            },
+            "fitted_lower": {
+              "decimal": "0.229396648006439",
+              "denominator": 52428800000,
+              "numerator": 12026990979
+            },
+            "fitted_upper": {
+              "decimal": "0.253013351993561",
+              "denominator": 52428800000,
+              "numerator": 13265186429
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.241205",
+              "denominator": 200000,
+              "numerator": 48241
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.241205",
+              "denominator": 200000,
+              "numerator": 48241
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.007625",
+              "denominator": 8000,
+              "numerator": 61
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.23235405",
+                "denominator": 20000000,
+                "numerator": 4647081
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 23235405,
+              "tree_index": 1,
+              "used_leaves": 4,
+              "witness": [
+                [
+                  8,
+                  0
+                ],
+                [
+                  9,
+                  0
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.211945698006439",
+              "denominator": 1310720000000,
+              "numerator": 277801465291
+            },
+            "family_lower": {
+              "decimal": "0.214445698006439",
+              "denominator": 1310720000000,
+              "numerator": 281078265291
+            },
+            "family_upper": {
+              "decimal": "0.250642651993561",
+              "denominator": 1310720000000,
+              "numerator": 328522336821
+            },
+            "fitted_lower": {
+              "decimal": "0.214825948006439",
+              "denominator": 1310720000000,
+              "numerator": 281576666571
+            },
+            "fitted_upper": {
+              "decimal": "0.250642651993561",
+              "denominator": 1310720000000,
+              "numerator": 328522336821
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.23235405",
+              "denominator": 20000000,
+              "numerator": 4647081
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.2327343",
+              "denominator": 10000000,
+              "numerator": 2327343
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.013725",
+              "denominator": 40000,
+              "numerator": 549
+            }
+          }
+        ],
+        "fitted_radius_proof": {
+          "failure_requested": {
+            "decimal": "0.00111111111111111",
+            "denominator": 900,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.000911723712314153",
+            "denominator": 855429189286871568568335849103607937994336247278753389858385143810951484106293712163715238799585427520926084574620042313981586243817609598947636360891860533159518661136216012571278435809012862022484109008896858510307976229858619730795380929143370925985982770171040438928027571250296849910763062111414243270635282136590773340153174631134594513547866137484761361456368570590523201190240128294622236549267560649010500535693100447164974735508004725080854155434783413232749785073715377196296353171874135267039360467203784020458850938611596618983596036046627409331095958952562783731605475431789861507712747538419145356806007569303749995461015955723444621268373997999992774712782974259731101951244502035573466466347020782539806709363391978780436424791299535021623271582062420282375277074461121163488017062160094489333048619916252339535629986848034025917317617399466673411078211058600572160791776995765982166113894701685711570520415250070374579606946039893078003172123283127992674383178159759082478287849388049443655336463091323115112771992449404466025299675817584949250464018073858843416095611933338714003778539002454441921527326320500452200889162321172585431520454637287169378293050365781650853873244049740991705299863756239094916838575678306079369615454454454762286530185182100190190219318587966137043587,
+            "numerator": 779915076078512500172276140659466996669701034996706352143745124269668650408116110314319814470707697969395144434294062711433259186833368632295999247398304691628488054571261745069740436105984654699478969210854284360453828208478753891293733988991305758072915682833352984509652817033211248873831204081781385863920398070972281275063380521917692078244685339403154902149888430408149095265428892309768915740937199752722310504126203592959118092560883675139807036961196875108407886823224915739007335973061862435545193856920056221554927975645910190770742999598613741136036694487504585655821100527696791371487092003536147492902647333802714836240863881094561340220787013104808623805408570487625857885889867601031730799973143782222258017425619157941740281592986613056454733443625480901762612108697926991790750408366256188387586220446864397091008273670249031728845545062878923370133344282930258085784064041152377106912672317037967488151872713593235562103389645425742005318788596747094405279377998758200361912849895098147119282572008603367533180590246442633003990460883911575378399688905615637730139916631758274072345544066352396607635617205141751480762276228593321740120088809841390340456295941153447705387992683531061501854159076993056402194284101064034940213252190697637307216353751434044260986170524368371712
+          },
+          "fractional_bits": 24,
+          "multiplicity": 1,
+          "n": 200000,
+          "positive_taylor_degree": 96,
+          "radius": {
+            "decimal": "0.00418335199356079",
+            "denominator": 16777216,
+            "numerator": 70185
+          }
+        },
+        "frozen_predictor_sampling_radius": {
+          "decimal": "0.00418335199356079",
+          "denominator": 16777216,
+          "numerator": 70185
+        },
+        "grid_correction": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "joint_failure_upper": {
+          "decimal": "0.025",
+          "denominator": 40,
+          "numerator": 1
+        },
+        "n": 200000,
+        "noise_allowances_by_leaf_cap": {
+          "1": {
+            "decimal": "0.004575",
+            "denominator": 40000,
+            "numerator": 183
+          },
+          "2": {
+            "decimal": "0.007625",
+            "denominator": 8000,
+            "numerator": 61
+          },
+          "4": {
+            "decimal": "0.013725",
+            "denominator": 40000,
+            "numerator": 549
+          }
+        },
+        "noise_bound": {
+          "beta": {
+            "decimal": "0.96969696969697",
+            "denominator": 33,
+            "numerator": 32
+          },
+          "coordinates": 60,
+          "failure_requested": {
+            "decimal": "0.005",
+            "denominator": 200,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.00495917681035311",
+            "denominator": 60753843810557019621034124078358528968970553222021797166972245777564733218672745542393807840276800732282133947758052622644389006346618681709139367170354335424000933892309728079685593333230751862863728556467970253972726400829434815640712300462080496339172801526693778897517612342009479504975124997036280238256514646256187473403590828958026756866545015045585154646885995673654747388400245205750597045666272014509460955759152727108119571889309637606034566763076098703,
+            "numerator": 301289053365129073572514575753539264114011655993211118919959379883157173948975400083635628013418256207931095785111000598482802122349369790621201623486346831431901667422703153096347759739710187459605692892173477507199668232238074888682673390262438495624726955167787584703684169410202178551474270495973233796296121138652698992881779001445344806260072448481362624214361535434580828897689382975609171897782563280874104737338246376565730415550154123357125595042414592
+          },
+          "max_abs_integer_noise": 305
+        },
+        "sampling_hypothesis": "fresh iid assessment independent of frozen training; supplied as a mathematical assumption, not verified from dataset provenance",
+        "scope": "iid_conditional"
+      },
+      "finite_benchmark": {
+        "assessment_arithmetic_counts": [
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          },
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          }
+        ],
+        "class_lower_sampling_radius": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "continuous_scope": "Every locally private channel after the declared tree prunings only where the full required grid/codebook bridge is validated; never another tree.",
+        "families": [
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24993",
+                "denominator": 100000,
+                "numerator": 24993
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19994400,
+              "tree_index": 0,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.242855",
+              "denominator": 200000,
+              "numerator": 48571
+            },
+            "family_lower": {
+              "decimal": "0.245355",
+              "denominator": 200000,
+              "numerator": 49071
+            },
+            "family_upper": {
+              "decimal": "0.254505",
+              "denominator": 200000,
+              "numerator": 50901
+            },
+            "fitted_lower": {
+              "decimal": "0.245355",
+              "denominator": 200000,
+              "numerator": 49071
+            },
+            "fitted_upper": {
+              "decimal": "0.254505",
+              "denominator": 200000,
+              "numerator": 50901
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24993",
+              "denominator": 100000,
+              "numerator": 24993
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24993",
+              "denominator": 100000,
+              "numerator": 24993
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.004575",
+              "denominator": 40000,
+              "numerator": 183
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22804485",
+                "denominator": 20000000,
+                "numerator": 4560897
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22804485,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.21791985",
+              "denominator": 20000000,
+              "numerator": 4358397
+            },
+            "family_lower": {
+              "decimal": "0.22041985",
+              "denominator": 20000000,
+              "numerator": 4408397
+            },
+            "family_upper": {
+              "decimal": "0.23566985",
+              "denominator": 20000000,
+              "numerator": 4713397
+            },
+            "fitted_lower": {
+              "decimal": "0.22041985",
+              "denominator": 20000000,
+              "numerator": 4408397
+            },
+            "fitted_upper": {
+              "decimal": "0.23566985",
+              "denominator": 20000000,
+              "numerator": 4713397
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.22804485",
+              "denominator": 20000000,
+              "numerator": 4560897
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22804485",
+              "denominator": 20000000,
+              "numerator": 4560897
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.007625",
+              "denominator": 8000,
+              "numerator": 61
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772301",
+                "denominator": 100000000,
+                "numerator": 22772301
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772301,
+              "tree_index": 0,
+              "used_leaves": 4,
+              "witness": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  10,
+                  0
+                ],
+                [
+                  11,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.21149801",
+              "denominator": 100000000,
+              "numerator": 21149801
+            },
+            "family_lower": {
+              "decimal": "0.21399801",
+              "denominator": 100000000,
+              "numerator": 21399801
+            },
+            "family_upper": {
+              "decimal": "0.24144801",
+              "denominator": 100000000,
+              "numerator": 24144801
+            },
+            "fitted_lower": {
+              "decimal": "0.21399801",
+              "denominator": 100000000,
+              "numerator": 21399801
+            },
+            "fitted_upper": {
+              "decimal": "0.24144801",
+              "denominator": 100000000,
+              "numerator": 24144801
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.22772301",
+              "denominator": 100000000,
+              "numerator": 22772301
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772301",
+              "denominator": 100000000,
+              "numerator": 22772301
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.013725",
+              "denominator": 40000,
+              "numerator": 549
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24991125",
+                "denominator": 800000,
+                "numerator": 199929
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19992900,
+              "tree_index": 1,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.24283625",
+              "denominator": 800000,
+              "numerator": 194269
+            },
+            "family_lower": {
+              "decimal": "0.24533625",
+              "denominator": 800000,
+              "numerator": 196269
+            },
+            "family_upper": {
+              "decimal": "0.25448625",
+              "denominator": 800000,
+              "numerator": 203589
+            },
+            "fitted_lower": {
+              "decimal": "0.24533625",
+              "denominator": 800000,
+              "numerator": 196269
+            },
+            "fitted_upper": {
+              "decimal": "0.25448625",
+              "denominator": 800000,
+              "numerator": 203589
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24991125",
+              "denominator": 800000,
+              "numerator": 199929
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24991125",
+              "denominator": 800000,
+              "numerator": 199929
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.004575",
+              "denominator": 40000,
+              "numerator": 183
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 51,
+              "codebook_ticks": [
+                4,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.241205",
+                "denominator": 200000,
+                "numerator": 48241
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 24120500,
+              "tree_index": 1,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.23108",
+              "denominator": 25000,
+              "numerator": 5777
+            },
+            "family_lower": {
+              "decimal": "0.23358",
+              "denominator": 50000,
+              "numerator": 11679
+            },
+            "family_upper": {
+              "decimal": "0.24883",
+              "denominator": 100000,
+              "numerator": 24883
+            },
+            "fitted_lower": {
+              "decimal": "0.23358",
+              "denominator": 50000,
+              "numerator": 11679
+            },
+            "fitted_upper": {
+              "decimal": "0.24883",
+              "denominator": 100000,
+              "numerator": 24883
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.241205",
+              "denominator": 200000,
+              "numerator": 48241
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.241205",
+              "denominator": 200000,
+              "numerator": 48241
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.007625",
+              "denominator": 8000,
+              "numerator": 61
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.23235405",
+                "denominator": 20000000,
+                "numerator": 4647081
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 23235405,
+              "tree_index": 1,
+              "used_leaves": 4,
+              "witness": [
+                [
+                  8,
+                  0
+                ],
+                [
+                  9,
+                  0
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.21612905",
+              "denominator": 20000000,
+              "numerator": 4322581
+            },
+            "family_lower": {
+              "decimal": "0.21862905",
+              "denominator": 20000000,
+              "numerator": 4372581
+            },
+            "family_upper": {
+              "decimal": "0.24607905",
+              "denominator": 20000000,
+              "numerator": 4921581
+            },
+            "fitted_lower": {
+              "decimal": "0.2190093",
+              "denominator": 10000000,
+              "numerator": 2190093
+            },
+            "fitted_upper": {
+              "decimal": "0.2464593",
+              "denominator": 10000000,
+              "numerator": 2464593
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.23235405",
+              "denominator": 20000000,
+              "numerator": 4647081
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.2327343",
+              "denominator": 10000000,
+              "numerator": 2327343
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.013725",
+              "denominator": 40000,
+              "numerator": 549
+            }
+          }
+        ],
+        "frozen_predictor_sampling_radius": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "grid_correction": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "joint_failure_upper": {
+          "decimal": "0.005",
+          "denominator": 200,
+          "numerator": 1
+        },
+        "n": 200000,
+        "noise_allowances_by_leaf_cap": {
+          "1": {
+            "decimal": "0.004575",
+            "denominator": 40000,
+            "numerator": 183
+          },
+          "2": {
+            "decimal": "0.007625",
+            "denominator": 8000,
+            "numerator": 61
+          },
+          "4": {
+            "decimal": "0.013725",
+            "denominator": 40000,
+            "numerator": 549
+          }
+        },
+        "noise_bound": {
+          "beta": {
+            "decimal": "0.96969696969697",
+            "denominator": 33,
+            "numerator": 32
+          },
+          "coordinates": 60,
+          "failure_requested": {
+            "decimal": "0.005",
+            "denominator": 200,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.00495917681035311",
+            "denominator": 60753843810557019621034124078358528968970553222021797166972245777564733218672745542393807840276800732282133947758052622644389006346618681709139367170354335424000933892309728079685593333230751862863728556467970253972726400829434815640712300462080496339172801526693778897517612342009479504975124997036280238256514646256187473403590828958026756866545015045585154646885995673654747388400245205750597045666272014509460955759152727108119571889309637606034566763076098703,
+            "numerator": 301289053365129073572514575753539264114011655993211118919959379883157173948975400083635628013418256207931095785111000598482802122349369790621201623486346831431901667422703153096347759739710187459605692892173477507199668232238074888682673390262438495624726955167787584703684169410202178551474270495973233796296121138652698992881779001445344806260072448481362624214361535434580828897689382975609171897782563280874104737338246376565730415550154123357125595042414592
+          },
+          "max_abs_integer_noise": 305
+        },
+        "sampling_hypothesis": "none; target is the finite assessment empirical law",
+        "scope": "finite_benchmark"
+      },
+      "finite_decisions": {
+        "absolute_risk": [
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.254505",
+              "denominator": 200000,
+              "numerator": 50901
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.25448625",
+              "denominator": 800000,
+              "numerator": 203589
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.23566985",
+              "denominator": 20000000,
+              "numerator": 4713397
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.24883",
+              "denominator": 100000,
+              "numerator": 24883
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.24144801",
+              "denominator": 100000000,
+              "numerator": 24144801
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.2464593",
+              "denominator": 10000000,
+              "numerator": 2464593
+            }
+          }
+        ],
+        "cap2_to_cap4": [
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.02417184",
+              "denominator": 3125000,
+              "numerator": 75537
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "score_or_matched_native_G",
+            "finite_class_gain_upper": {
+              "decimal": "0.02167184",
+              "denominator": 6250000,
+              "numerator": 135449
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          },
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.03270095",
+              "denominator": 20000000,
+              "numerator": 654019
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "ordinary_axis",
+            "finite_class_gain_upper": {
+              "decimal": "0.03020095",
+              "denominator": 20000000,
+              "numerator": 604019
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          }
+        ],
+        "same_budget": [
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.01166875",
+              "denominator": 160000,
+              "numerator": -1867
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.01163125",
+              "denominator": 160000,
+              "numerator": 1861
+            },
+            "decision": "exclude",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": true,
+            "feasible_gain_lower": {
+              "decimal": "-0.00916875",
+              "denominator": 160000,
+              "numerator": -1467
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.00913125",
+              "denominator": 160000,
+              "numerator": 1461
+            },
+            "leaf_cap": 1,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.00458985",
+              "denominator": 20000000,
+              "numerator": -91797
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.03091015",
+              "denominator": 20000000,
+              "numerator": 618203
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.00208985",
+              "denominator": 20000000,
+              "numerator": -41797
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.02841015",
+              "denominator": 20000000,
+              "numerator": 568203
+            },
+            "leaf_cap": 2,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.02531896",
+              "denominator": 12500000,
+              "numerator": -316487
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.03458104",
+              "denominator": 12500000,
+              "numerator": 432263
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.02281896",
+              "denominator": 12500000,
+              "numerator": -285237
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.03208104",
+              "denominator": 12500000,
+              "numerator": 401013
+            },
+            "leaf_cap": 4,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          }
+        ]
+      }
+    },
+    "finest": {
+      "assessment_postprocessing_seconds": 0.1590753569998924,
+      "conditional_decisions": {
+        "absolute_risk": [
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.257068351993561",
+              "denominator": 52428800000,
+              "numerator": 13477785213
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.257122101993561",
+              "denominator": 52428800000,
+              "numerator": 13480603261
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.248175951993561",
+              "denominator": 1310720000000,
+              "numerator": 325289183797
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.239613871993561",
+              "denominator": 6553600000000,
+              "numerator": 1570333471497
+            }
+          }
+        ],
+        "cap2_to_cap4": [
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.0167867039871216",
+              "denominator": 26214400000,
+              "numerator": 440053373
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "score_or_matched_native_G",
+            "finite_class_gain_upper": {
+              "decimal": "0.0142867039871216",
+              "denominator": 26214400000,
+              "numerator": 374517373
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          },
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.0253487839871216",
+              "denominator": 3276800000000,
+              "numerator": 83062895369
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "ordinary_axis",
+            "finite_class_gain_upper": {
+              "decimal": "0.0228487839871216",
+              "denominator": 3276800000000,
+              "numerator": 74870895369
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          }
+        ],
+        "same_budget": [
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.0167329539871216",
+              "denominator": 26214400000,
+              "numerator": -438644349
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0168404539871216",
+              "denominator": 26214400000,
+              "numerator": 441462397
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.0142329539871216",
+              "denominator": 26214400000,
+              "numerator": -373108349
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0143404539871216",
+              "denominator": 26214400000,
+              "numerator": 375926397
+            },
+            "leaf_cap": 1,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.00347588398712158",
+              "denominator": 3276800000000,
+              "numerator": -11389776649
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0300975239871216",
+              "denominator": 3276800000000,
+              "numerator": 98623566601
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.000975883987121582",
+              "denominator": 3276800000000,
+              "numerator": -3197776649
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0275975239871216",
+              "denominator": 3276800000000,
+              "numerator": 90431566601
+            },
+            "leaf_cap": 2,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.0120379639871216",
+              "denominator": 3276800000000,
+              "numerator": -39446000393
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.0215354439871216",
+              "denominator": 3276800000000,
+              "numerator": 70567342857
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.00953796398712158",
+              "denominator": 3276800000000,
+              "numerator": -31254000393
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.0190354439871216",
+              "denominator": 3276800000000,
+              "numerator": 62375342857
+            },
+            "leaf_cap": 4,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          }
+        ]
+      },
+      "conditional_iid": {
+        "assessment_arithmetic_counts": [
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          },
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          }
+        ],
+        "class_lower_sampling_radius": {
+          "decimal": "0.00418335199356079",
+          "denominator": 16777216,
+          "numerator": 70185
+        },
+        "class_radius_proof": {
+          "failure_requested": {
+            "decimal": "0.00111111111111111",
+            "denominator": 900,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.000911723712314153",
+            "denominator": 855429189286871568568335849103607937994336247278753389858385143810951484106293712163715238799585427520926084574620042313981586243817609598947636360891860533159518661136216012571278435809012862022484109008896858510307976229858619730795380929143370925985982770171040438928027571250296849910763062111414243270635282136590773340153174631134594513547866137484761361456368570590523201190240128294622236549267560649010500535693100447164974735508004725080854155434783413232749785073715377196296353171874135267039360467203784020458850938611596618983596036046627409331095958952562783731605475431789861507712747538419145356806007569303749995461015955723444621268373997999992774712782974259731101951244502035573466466347020782539806709363391978780436424791299535021623271582062420282375277074461121163488017062160094489333048619916252339535629986848034025917317617399466673411078211058600572160791776995765982166113894701685711570520415250070374579606946039893078003172123283127992674383178159759082478287849388049443655336463091323115112771992449404466025299675817584949250464018073858843416095611933338714003778539002454441921527326320500452200889162321172585431520454637287169378293050365781650853873244049740991705299863756239094916838575678306079369615454454454762286530185182100190190219318587966137043587,
+            "numerator": 779915076078512500172276140659466996669701034996706352143745124269668650408116110314319814470707697969395144434294062711433259186833368632295999247398304691628488054571261745069740436105984654699478969210854284360453828208478753891293733988991305758072915682833352984509652817033211248873831204081781385863920398070972281275063380521917692078244685339403154902149888430408149095265428892309768915740937199752722310504126203592959118092560883675139807036961196875108407886823224915739007335973061862435545193856920056221554927975645910190770742999598613741136036694487504585655821100527696791371487092003536147492902647333802714836240863881094561340220787013104808623805408570487625857885889867601031730799973143782222258017425619157941740281592986613056454733443625480901762612108697926991790750408366256188387586220446864397091008273670249031728845545062878923370133344282930258085784064041152377106912672317037967488151872713593235562103389645425742005318788596747094405279377998758200361912849895098147119282572008603367533180590246442633003990460883911575378399688905615637730139916631758274072345544066352396607635617205141751480762276228593321740120088809841390340456295941153447705387992683531061501854159076993056402194284101064034940213252190697637307216353751434044260986170524368371712
+          },
+          "fractional_bits": 24,
+          "multiplicity": 1,
+          "n": 200000,
+          "positive_taylor_degree": 96,
+          "radius": {
+            "decimal": "0.00418335199356079",
+            "denominator": 16777216,
+            "numerator": 70185
+          }
+        },
+        "continuous_scope": "Every locally private channel after the declared tree prunings only where the full required grid/codebook bridge is validated; never another tree.",
+        "families": [
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.249925",
+                "denominator": 40000,
+                "numerator": 9997
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19994000,
+              "tree_index": 0,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.240281648006439",
+              "denominator": 52428800000,
+              "numerator": 12597678467
+            },
+            "family_lower": {
+              "decimal": "0.242781648006439",
+              "denominator": 52428800000,
+              "numerator": 12728750467
+            },
+            "family_upper": {
+              "decimal": "0.257068351993561",
+              "denominator": 52428800000,
+              "numerator": 13477785213
+            },
+            "fitted_lower": {
+              "decimal": "0.242781648006439",
+              "denominator": 52428800000,
+              "numerator": 12728750467
+            },
+            "fitted_upper": {
+              "decimal": "0.257068351993561",
+              "denominator": 52428800000,
+              "numerator": 13477785213
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.249925",
+              "denominator": 40000,
+              "numerator": 9997
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.249925",
+              "denominator": 40000,
+              "numerator": 9997
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772178",
+                "denominator": 50000000,
+                "numerator": 11386089
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772178,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.218078428006439",
+              "denominator": 6553600000000,
+              "numerator": 1429198785783
+            },
+            "family_lower": {
+              "decimal": "0.220578428006439",
+              "denominator": 6553600000000,
+              "numerator": 1445582785783
+            },
+            "family_upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            },
+            "fitted_lower": {
+              "decimal": "0.220578428006439",
+              "denominator": 6553600000000,
+              "numerator": 1445582785783
+            },
+            "fitted_upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772178",
+                "denominator": 50000000,
+                "numerator": 11386089
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772178,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.218078428006439",
+              "denominator": 6553600000000,
+              "numerator": 1429198785783
+            },
+            "family_lower": {
+              "decimal": "0.220578428006439",
+              "denominator": 6553600000000,
+              "numerator": 1445582785783
+            },
+            "family_upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            },
+            "fitted_lower": {
+              "decimal": "0.220578428006439",
+              "denominator": 6553600000000,
+              "numerator": 1445582785783
+            },
+            "fitted_upper": {
+              "decimal": "0.234865131993561",
+              "denominator": 6553600000000,
+              "numerator": 1539212129033
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24997875",
+                "denominator": 800000,
+                "numerator": 199983
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19998300,
+              "tree_index": 1,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.240335398006439",
+              "denominator": 10485760000,
+              "numerator": 2520099303
+            },
+            "family_lower": {
+              "decimal": "0.242835398006439",
+              "denominator": 10485760000,
+              "numerator": 2546313703
+            },
+            "family_upper": {
+              "decimal": "0.257122101993561",
+              "denominator": 52428800000,
+              "numerator": 13480603261
+            },
+            "fitted_lower": {
+              "decimal": "0.242835398006439",
+              "denominator": 10485760000,
+              "numerator": 2546313703
+            },
+            "fitted_upper": {
+              "decimal": "0.257122101993561",
+              "denominator": 52428800000,
+              "numerator": 13480603261
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24997875",
+              "denominator": 800000,
+              "numerator": 199983
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24997875",
+              "denominator": 800000,
+              "numerator": 199983
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 51,
+              "codebook_ticks": [
+                4,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.2410326",
+                "denominator": 5000000,
+                "numerator": 1205163
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 24103260,
+              "tree_index": 1,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.231389248006439",
+              "denominator": 1310720000000,
+              "numerator": 303286515147
+            },
+            "family_lower": {
+              "decimal": "0.233889248006439",
+              "denominator": 1310720000000,
+              "numerator": 306563315147
+            },
+            "family_upper": {
+              "decimal": "0.248175951993561",
+              "denominator": 1310720000000,
+              "numerator": 325289183797
+            },
+            "fitted_lower": {
+              "decimal": "0.233889248006439",
+              "denominator": 1310720000000,
+              "numerator": 306563315147
+            },
+            "fitted_upper": {
+              "decimal": "0.248175951993561",
+              "denominator": 1310720000000,
+              "numerator": 325289183797
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.2410326",
+              "denominator": 5000000,
+              "numerator": 1205163
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.2410326",
+              "denominator": 5000000,
+              "numerator": 1205163
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.23247052",
+                "denominator": 25000000,
+                "numerator": 5811763
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 23247052,
+              "tree_index": 1,
+              "used_leaves": 3,
+              "witness": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.222827168006439",
+              "denominator": 6553600000000,
+              "numerator": 1460320128247
+            },
+            "family_lower": {
+              "decimal": "0.225327168006439",
+              "denominator": 6553600000000,
+              "numerator": 1476704128247
+            },
+            "family_upper": {
+              "decimal": "0.239613871993561",
+              "denominator": 6553600000000,
+              "numerator": 1570333471497
+            },
+            "fitted_lower": {
+              "decimal": "0.225327168006439",
+              "denominator": 6553600000000,
+              "numerator": 1476704128247
+            },
+            "fitted_upper": {
+              "decimal": "0.239613871993561",
+              "denominator": 6553600000000,
+              "numerator": 1570333471497
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.23247052",
+              "denominator": 25000000,
+              "numerator": 5811763
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.23247052",
+              "denominator": 25000000,
+              "numerator": 5811763
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          }
+        ],
+        "fitted_radius_proof": {
+          "failure_requested": {
+            "decimal": "0.00111111111111111",
+            "denominator": 900,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.000911723712314153",
+            "denominator": 855429189286871568568335849103607937994336247278753389858385143810951484106293712163715238799585427520926084574620042313981586243817609598947636360891860533159518661136216012571278435809012862022484109008896858510307976229858619730795380929143370925985982770171040438928027571250296849910763062111414243270635282136590773340153174631134594513547866137484761361456368570590523201190240128294622236549267560649010500535693100447164974735508004725080854155434783413232749785073715377196296353171874135267039360467203784020458850938611596618983596036046627409331095958952562783731605475431789861507712747538419145356806007569303749995461015955723444621268373997999992774712782974259731101951244502035573466466347020782539806709363391978780436424791299535021623271582062420282375277074461121163488017062160094489333048619916252339535629986848034025917317617399466673411078211058600572160791776995765982166113894701685711570520415250070374579606946039893078003172123283127992674383178159759082478287849388049443655336463091323115112771992449404466025299675817584949250464018073858843416095611933338714003778539002454441921527326320500452200889162321172585431520454637287169378293050365781650853873244049740991705299863756239094916838575678306079369615454454454762286530185182100190190219318587966137043587,
+            "numerator": 779915076078512500172276140659466996669701034996706352143745124269668650408116110314319814470707697969395144434294062711433259186833368632295999247398304691628488054571261745069740436105984654699478969210854284360453828208478753891293733988991305758072915682833352984509652817033211248873831204081781385863920398070972281275063380521917692078244685339403154902149888430408149095265428892309768915740937199752722310504126203592959118092560883675139807036961196875108407886823224915739007335973061862435545193856920056221554927975645910190770742999598613741136036694487504585655821100527696791371487092003536147492902647333802714836240863881094561340220787013104808623805408570487625857885889867601031730799973143782222258017425619157941740281592986613056454733443625480901762612108697926991790750408366256188387586220446864397091008273670249031728845545062878923370133344282930258085784064041152377106912672317037967488151872713593235562103389645425742005318788596747094405279377998758200361912849895098147119282572008603367533180590246442633003990460883911575378399688905615637730139916631758274072345544066352396607635617205141751480762276228593321740120088809841390340456295941153447705387992683531061501854159076993056402194284101064034940213252190697637307216353751434044260986170524368371712
+          },
+          "fractional_bits": 24,
+          "multiplicity": 1,
+          "n": 200000,
+          "positive_taylor_degree": 96,
+          "radius": {
+            "decimal": "0.00418335199356079",
+            "denominator": 16777216,
+            "numerator": 70185
+          }
+        },
+        "frozen_predictor_sampling_radius": {
+          "decimal": "0.00418335199356079",
+          "denominator": 16777216,
+          "numerator": 70185
+        },
+        "grid_correction": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "joint_failure_upper": {
+          "decimal": "0.025",
+          "denominator": 40,
+          "numerator": 1
+        },
+        "n": 200000,
+        "noise_allowances_by_leaf_cap": {
+          "1": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          },
+          "2": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          },
+          "4": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          }
+        },
+        "noise_bound": {
+          "beta": {
+            "decimal": "0.888888888888889",
+            "denominator": 9,
+            "numerator": 8
+          },
+          "coordinates": 32,
+          "failure_requested": {
+            "decimal": "0.005",
+            "denominator": 200,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.00493781004111502",
+            "denominator": 698867138399684282191101477964315883463338078513921172762014987792191137,
+            "numerator": 3450873173395281893717377931138512726225554486085193277581262111899648
+          },
+          "max_abs_integer_noise": 74
+        },
+        "sampling_hypothesis": "fresh iid assessment independent of frozen training; supplied as a mathematical assumption, not verified from dataset provenance",
+        "scope": "iid_conditional"
+      },
+      "finite_benchmark": {
+        "assessment_arithmetic_counts": [
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          },
+          {
+            "codebooks": 1364,
+            "diagnostic_book_rows_stored": 0,
+            "node_action_evaluations": 75075,
+            "peak_scalar_backpointer_states": 28,
+            "split_pair_evaluations": 24552
+          }
+        ],
+        "class_lower_sampling_radius": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "continuous_scope": "Every locally private channel after the declared tree prunings only where the full required grid/codebook bridge is validated; never another tree.",
+        "families": [
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.249925",
+                "denominator": 40000,
+                "numerator": 9997
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19994000,
+              "tree_index": 0,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.244465",
+              "denominator": 200000,
+              "numerator": 48893
+            },
+            "family_lower": {
+              "decimal": "0.246965",
+              "denominator": 200000,
+              "numerator": 49393
+            },
+            "family_upper": {
+              "decimal": "0.252885",
+              "denominator": 200000,
+              "numerator": 50577
+            },
+            "fitted_lower": {
+              "decimal": "0.246965",
+              "denominator": 200000,
+              "numerator": 49393
+            },
+            "fitted_upper": {
+              "decimal": "0.252885",
+              "denominator": 200000,
+              "numerator": 50577
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.249925",
+              "denominator": 40000,
+              "numerator": 9997
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.249925",
+              "denominator": 40000,
+              "numerator": 9997
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772178",
+                "denominator": 50000000,
+                "numerator": 11386089
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772178,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.22226178",
+              "denominator": 50000000,
+              "numerator": 11113089
+            },
+            "family_lower": {
+              "decimal": "0.22476178",
+              "denominator": 50000000,
+              "numerator": 11238089
+            },
+            "family_upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            },
+            "fitted_lower": {
+              "decimal": "0.22476178",
+              "denominator": 50000000,
+              "numerator": 11238089
+            },
+            "fitted_upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.22772178",
+                "denominator": 50000000,
+                "numerator": 11386089
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 22772178,
+              "tree_index": 0,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.22226178",
+              "denominator": 50000000,
+              "numerator": 11113089
+            },
+            "family_lower": {
+              "decimal": "0.22476178",
+              "denominator": 50000000,
+              "numerator": 11238089
+            },
+            "family_upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            },
+            "fitted_lower": {
+              "decimal": "0.22476178",
+              "denominator": 50000000,
+              "numerator": 11238089
+            },
+            "fitted_upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.22772178",
+              "denominator": 50000000,
+              "numerator": 11386089
+            },
+            "tree_index": 0,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 5,
+              "codebook_ticks": [
+                5
+              ],
+              "max_leaves": 1,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.24997875",
+                "denominator": 800000,
+                "numerator": 199983
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 400,
+              "score_numerator": 19998300,
+              "tree_index": 1,
+              "used_leaves": 1,
+              "witness": [
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.24451875",
+              "denominator": 160000,
+              "numerator": 39123
+            },
+            "family_lower": {
+              "decimal": "0.24701875",
+              "denominator": 160000,
+              "numerator": 39523
+            },
+            "family_upper": {
+              "decimal": "0.25293875",
+              "denominator": 800000,
+              "numerator": 202351
+            },
+            "fitted_lower": {
+              "decimal": "0.24701875",
+              "denominator": 160000,
+              "numerator": 39523
+            },
+            "fitted_upper": {
+              "decimal": "0.25293875",
+              "denominator": 800000,
+              "numerator": 202351
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 1,
+            "noisy_family_minimum": {
+              "decimal": "0.24997875",
+              "denominator": 800000,
+              "numerator": 199983
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.24997875",
+              "denominator": 800000,
+              "numerator": 199983
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 51,
+              "codebook_ticks": [
+                4,
+                6
+              ],
+              "max_leaves": 2,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.2410326",
+                "denominator": 5000000,
+                "numerator": 1205163
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 24103260,
+              "tree_index": 1,
+              "used_leaves": 2,
+              "witness": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.2355726",
+              "denominator": 5000000,
+              "numerator": 1177863
+            },
+            "family_lower": {
+              "decimal": "0.2380726",
+              "denominator": 5000000,
+              "numerator": 1190363
+            },
+            "family_upper": {
+              "decimal": "0.2439926",
+              "denominator": 5000000,
+              "numerator": 1219963
+            },
+            "fitted_lower": {
+              "decimal": "0.2380726",
+              "denominator": 5000000,
+              "numerator": 1190363
+            },
+            "fitted_upper": {
+              "decimal": "0.2439926",
+              "denominator": 5000000,
+              "numerator": 1219963
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 2,
+            "noisy_family_minimum": {
+              "decimal": "0.2410326",
+              "denominator": 5000000,
+              "numerator": 1205163
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.2410326",
+              "denominator": 5000000,
+              "numerator": 1205163
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          },
+          {
+            "assessment_optimal_model": {
+              "codebook_id": 44,
+              "codebook_ticks": [
+                3,
+                6
+              ],
+              "max_leaves": 4,
+              "max_outputs": 4,
+              "noisy_risk": {
+                "decimal": "0.23247052",
+                "denominator": 25000000,
+                "numerator": 5811763
+              },
+              "public_depth": 3,
+              "q": 10,
+              "r": 4,
+              "score_denominator": 500,
+              "score_numerator": 23247052,
+              "tree_index": 1,
+              "used_leaves": 3,
+              "witness": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "continuous_private_summary_lower_if_bridge_applies": {
+              "decimal": "0.22701052",
+              "denominator": 25000000,
+              "numerator": 5675263
+            },
+            "family_lower": {
+              "decimal": "0.22951052",
+              "denominator": 25000000,
+              "numerator": 5737763
+            },
+            "family_upper": {
+              "decimal": "0.23543052",
+              "denominator": 25000000,
+              "numerator": 5885763
+            },
+            "fitted_lower": {
+              "decimal": "0.22951052",
+              "denominator": 25000000,
+              "numerator": 5737763
+            },
+            "fitted_upper": {
+              "decimal": "0.23543052",
+              "denominator": 25000000,
+              "numerator": 5885763
+            },
+            "grid_bridge_validated": true,
+            "leaf_cap": 4,
+            "noisy_family_minimum": {
+              "decimal": "0.23247052",
+              "denominator": 25000000,
+              "numerator": 5811763
+            },
+            "noisy_fitted_risk": {
+              "decimal": "0.23247052",
+              "denominator": 25000000,
+              "numerator": 5811763
+            },
+            "tree_index": 1,
+            "uniform_noise_allowance": {
+              "decimal": "0.00296",
+              "denominator": 12500,
+              "numerator": 37
+            }
+          }
+        ],
+        "frozen_predictor_sampling_radius": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "grid_correction": {
+          "decimal": "0.0025",
+          "denominator": 400,
+          "numerator": 1
+        },
+        "joint_failure_upper": {
+          "decimal": "0.005",
+          "denominator": 200,
+          "numerator": 1
+        },
+        "n": 200000,
+        "noise_allowances_by_leaf_cap": {
+          "1": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          },
+          "2": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          },
+          "4": {
+            "decimal": "0.00296",
+            "denominator": 12500,
+            "numerator": 37
+          }
+        },
+        "noise_bound": {
+          "beta": {
+            "decimal": "0.888888888888889",
+            "denominator": 9,
+            "numerator": 8
+          },
+          "coordinates": 32,
+          "failure_requested": {
+            "decimal": "0.005",
+            "denominator": 200,
+            "numerator": 1
+          },
+          "failure_upper": {
+            "decimal": "0.00493781004111502",
+            "denominator": 698867138399684282191101477964315883463338078513921172762014987792191137,
+            "numerator": 3450873173395281893717377931138512726225554486085193277581262111899648
+          },
+          "max_abs_integer_noise": 74
+        },
+        "sampling_hypothesis": "none; target is the finite assessment empirical law",
+        "scope": "finite_benchmark"
+      },
+      "finite_decisions": {
+        "absolute_risk": [
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.252885",
+              "denominator": 200000,
+              "numerator": 50577
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 1,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.25293875",
+              "denominator": 800000,
+              "numerator": 202351
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 2,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.2439926",
+              "denominator": 5000000,
+              "numerator": 1219963
+            }
+          },
+          {
+            "accept": false,
+            "family": "score_or_matched_native_G",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.23068178",
+              "denominator": 50000000,
+              "numerator": 11534089
+            }
+          },
+          {
+            "accept": false,
+            "family": "ordinary_axis",
+            "leaf_cap": 4,
+            "target": {
+              "decimal": "0.23",
+              "denominator": 100,
+              "numerator": 23
+            },
+            "upper": {
+              "decimal": "0.23543052",
+              "denominator": 25000000,
+              "numerator": 5885763
+            }
+          }
+        ],
+        "cap2_to_cap4": [
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.00842",
+              "denominator": 50000,
+              "numerator": 421
+            },
+            "exclude_continuous_gain": true,
+            "exclude_finite_gain": true,
+            "family": "score_or_matched_native_G",
+            "finite_class_gain_upper": {
+              "decimal": "0.00592",
+              "denominator": 6250,
+              "numerator": 37
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          },
+          {
+            "continuous_class_gain_upper": {
+              "decimal": "0.01698208",
+              "denominator": 3125000,
+              "numerator": 53069
+            },
+            "exclude_continuous_gain": false,
+            "exclude_finite_gain": false,
+            "family": "ordinary_axis",
+            "finite_class_gain_upper": {
+              "decimal": "0.01448208",
+              "denominator": 6250000,
+              "numerator": 90513
+            },
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            },
+            "scope": "same public tree; expanding allowed pruning cap2 to4; not another tree or arbitrary summary"
+          }
+        ],
+        "same_budget": [
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.00836625",
+              "denominator": 800000,
+              "numerator": -6693
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.00847375",
+              "denominator": 800000,
+              "numerator": 6779
+            },
+            "decision": "exclude",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": true,
+            "exclude_finite_family_gain": true,
+            "feasible_gain_lower": {
+              "decimal": "-0.00586625",
+              "denominator": 800000,
+              "numerator": -4693
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.00597375",
+              "denominator": 800000,
+              "numerator": 4779
+            },
+            "leaf_cap": 1,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "0.00489082",
+              "denominator": 50000000,
+              "numerator": 244541
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.02173082",
+              "denominator": 50000000,
+              "numerator": 1086541
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "0.00739082",
+              "denominator": 50000000,
+              "numerator": 369541
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.01923082",
+              "denominator": 50000000,
+              "numerator": 961541
+            },
+            "leaf_cap": 2,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          },
+          {
+            "accept_continuous_baseline_feasible_gain": false,
+            "accept_feasible_gain": false,
+            "baseline": "ordinary_axis",
+            "continuous_baseline_feasible_gain_lower": {
+              "decimal": "-0.00367126",
+              "denominator": 50000000,
+              "numerator": -183563
+            },
+            "continuous_class_gain_upper": {
+              "decimal": "0.01316874",
+              "denominator": 50000000,
+              "numerator": 658437
+            },
+            "decision": "unresolved",
+            "enhancement": "score_or_matched_native_G",
+            "exclude_continuous_summary_gain": false,
+            "exclude_finite_family_gain": false,
+            "feasible_gain_lower": {
+              "decimal": "-0.00117126",
+              "denominator": 50000000,
+              "numerator": -58563
+            },
+            "finite_family_class_gain_upper": {
+              "decimal": "0.01066874",
+              "denominator": 50000000,
+              "numerator": 533437
+            },
+            "leaf_cap": 4,
+            "requested_gain": {
+              "decimal": "0.01",
+              "denominator": 100,
+              "numerator": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "confidence": {
+    "conditional_iid_joint_failure": {
+      "decimal": "0.05",
+      "denominator": 20,
+      "numerator": 1
+    },
+    "finite_benchmark_joint_failure": {
+      "decimal": "0.01",
+      "denominator": 100,
+      "numerator": 1
+    },
+    "finite_target": "uniform law of the200000fixed assessment records",
+    "population_sampling_established": false
+  },
+  "matched_control": {
+    "additional_private_release": false,
+    "basis": "proved global strict monotonicity and identical compiled integer predicates",
+    "exclusive_geometric_class_gain": {
+      "decimal": "0",
+      "denominator": 1,
+      "numerator": 0
+    },
+    "native_G_and_ordinary_score_family_identical": true
+  },
+  "privacy": {
+    "complete_offline_exact_alpha": "4log(9/8)+16log(33/32)<1",
+    "complete_offline_nominal_alpha": {
+      "decimal": "1",
+      "denominator": 1,
+      "numerator": 1
+    },
+    "each_mode_role_nominal_alpha": {
+      "decimal": "0.5",
+      "denominator": 2,
+      "numerator": 1
+    },
+    "protected_unit": "one complete feature/target row in a fixed role",
+    "public_development_rows_not_protected": 20000,
+    "query_epsilon": "log4",
+    "randomness_model": "ideal independent uniform integers implemented with secrets.randbelow",
+    "scope_excludes": "raw records, private routing/timing, seeds, sampler calls and hardware side channels"
+  },
+  "protected_contract_sha256": "48de7835aae697b9291f3f62a24bf1264ae0c7d37a3b4f1f60334bea9e87b112",
+  "protocol_sha256": "9b2464a085a1faa47386292d04dfd298cf84ad1e7b0ecab8b720251388b3e631",
+  "public_models_sha256": "b8c22c06141f9234a8ceec0d5f4621fc292fabb9cd1f887606f0f7bfe66754cc",
+  "sampling_or_releases_repeated_for_success": false,
+  "schema": "note24-application-result-v1"
+}

@@ -1,0 +1,139 @@
+{
+  "assessment_records_indexed": 100000,
+  "comparison": "Declared two-role pipeline that unconditionally reads its reserved training role, not a globally data-minimal protocol or an assessment-reuse optimizer.",
+  "decision": "stop",
+  "gate_decision_sha256": "21ddac36613c4dc07070468c94319bbd56de3fb23584c795fb74e9e6e76ccd97",
+  "old_study_training_records_retroactively_saved": 0,
+  "privacy_contract": "Conditional on each public index partition, complete-procedure alpha=4log(5/4)<1; local epsilon=log4 for every released query. Ideal independent uniform-integer primitive.",
+  "reserved_training_records_indexed": 0,
+  "reserved_training_records_not_indexed": 61012,
+  "schema": "prospective-gate-completion-v1",
+  "selected_predictor": {
+    "codebook_id": 44,
+    "codebook_ticks": [
+      3,
+      6
+    ],
+    "max_leaves": 4,
+    "max_outputs": 4,
+    "public_depth": 3,
+    "public_empirical_risk": {
+      "decimal": "0.2272105",
+      "denominator": 2000000,
+      "numerator": 454421
+    },
+    "q": 10,
+    "r": 4,
+    "score_denominator": 500,
+    "score_numerator": 2272105,
+    "tree_index": 0,
+    "used_leaves": 2,
+    "witness": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "selected_predictor_validation": {
+    "assessment_sample": {
+      "gain_over_public_fit": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "risk": {
+        "allowance": {
+          "decimal": "0.001584",
+          "denominator": 62500,
+          "numerator": 99
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.22561958",
+          "denominator": 50000000,
+          "numerator": 11280979
+        },
+        "upper": {
+          "decimal": "0.22878758",
+          "denominator": 50000000,
+          "numerator": 11439379
+        }
+      }
+    },
+    "full_finite_pool": {
+      "gain_over_public_fit": {
+        "allowance": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "center": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "lower": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "upper": {
+          "decimal": "0",
+          "denominator": 1,
+          "numerator": 0
+        }
+      },
+      "risk": {
+        "allowance": {
+          "decimal": "0.01804",
+          "denominator": 25000,
+          "numerator": 451
+        },
+        "center": {
+          "decimal": "0.22720358",
+          "denominator": 50000000,
+          "numerator": 11360179
+        },
+        "lower": {
+          "decimal": "0.20916358",
+          "denominator": 50000000,
+          "numerator": 10458179
+        },
+        "upper": {
+          "decimal": "0.24524358",
+          "denominator": 50000000,
+          "numerator": 12262179
+        }
+      }
+    }
+  },
+  "stage_order": "after the fixed gate branch",
+  "total_records_indexed": 100000,
+  "training_release_executed": false
+}

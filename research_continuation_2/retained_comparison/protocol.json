@@ -1,0 +1,55 @@
+{
+  "schema": "retained-assessment-selection-comparison-protocol-v1",
+  "date": "2026-12-13",
+  "status": "Retrospective reanalysis. The original prospective outcomes and released counts were known before this comparison was designed.",
+  "purpose": "Compare the frozen public predictor and exact selection from the same retained assessment release, then compare their residual-improvement certificates and the two-anchor minimum.",
+  "data_access": "Read only retained protected releases, public model artifacts and frozen arithmetic source code. No raw record, source cache, assessment index array or reserved index array is read.",
+  "new_raw_record_access": 0,
+  "new_private_release_calls": 0,
+  "additional_privacy_parameter": 0,
+  "additional_confidence_failure_allocation": 0,
+  "original_assessment_records": 100000,
+  "original_pool_records": 161012,
+  "reserved_training_records_not_processed": 61012,
+  "released_counts": "../../research_continuation/prospective_gate/results/assessment_release.json",
+  "public_models": "../../research_continuation/prospective_gate/inputs/public_only_models.json",
+  "families": {
+    "tree_indices": [0, 1],
+    "names": ["score", "ordinary_axis"],
+    "leaf_caps": [1, 2, 4],
+    "finest_cells": 8,
+    "codebooks": 1364,
+    "q": 10,
+    "maximum_codebook_length": 4,
+    "response_ratio": 4,
+    "query_epsilon": "log4",
+    "continuous_decoder_allowance": "1/400",
+    "family_scope": "All permitted prunings at the stated cap and every leaf assignment in the existing catalog; the continuous extension covers every log4-locally private predictor after those same permitted prunings. No new tree, encoder, family or privacy parameter."
+  },
+  "selection": {
+    "assessment_predictor": "Exact minimizer of integrated randomized squared loss evaluated at the retained signed noisy counts; this is not minimization of unprotected empirical loss.",
+    "optimizer": "Unchanged frozen private_tree_application.select_tree_budgets, with caps 1,2,4 in one pass per tree.",
+    "tie_rule": "Smaller noisy objective, fewer retained leaves, earlier catalog codebook; smaller split and action within a codebook.",
+    "scope": "Uniform count-box risk bounds remain valid for this assessment-selected model. No frozen-predictor pointwise population calibration is used."
+  },
+  "targets": [
+    {"name": "assessment_sample", "count_width": 36, "joint_failure": "1/100", "coverage": "At least 99% over the original private noise conditional on the selected sample and frozen public construction."},
+    {"name": "full_finite_pool", "count_width": 410, "joint_failure": "1/20", "coverage": "At least 95% over the original uniform without-replacement partition and private noise conditional on the fixed pool and public construction, not conditional on the realized partition."}
+  ],
+  "reported_comparisons": [
+    "Every finest-cell decoded output distribution, with repeated decoder values combined; exact equality over the declared input domain.",
+    "Both anchors' released-count risk estimates and uniform risk intervals.",
+    "Finite-class minimum-risk intervals from exact optimization at both shifted count corners.",
+    "Both anchors' paired residual-improvement lower and upper endpoints, with attaining candidates.",
+    "Both anchors' separate-interval residual-improvement upper bounds.",
+    "Both finite and continuous-family gate decisions at the original strict 0.01 threshold, labelled retrospective policy calculations.",
+    "The two-anchor minimum of the paired upper bound, choosing the public anchor on a tie; no claim of true-risk dominance.",
+    "Exact D_A=max_theta ||c_A-c_theta||_1 and the equivalent margin expression for the assessment-anchor bound.",
+    "Exact solver operation counts, separating assessment selection, class intervals, paired-bound evaluation, diagnostic diameter evaluation and independent verification."
+  ],
+  "reporting": "Report all six family/cap settings and both target scopes, including equality, negative or inconclusive results. Preserve the original prospective gate and frozen outputs unchanged. The new two-anchor policy is not prospectively validated by this retrospective comparison.",
+  "privacy": "All new outputs are deterministic postprocessing of the same retained release. The original central release has alpha=4log(5/4)<1; query outputs retain local epsilon=log4. The original ex ante complete pipeline budget is unchanged.",
+  "unevaluated_alternative": "The predictor that unconditional training on the 61012 reserved records would return is unknown and remains unevaluated. It will not be fitted in this comparison.",
+  "resource_interpretation": "New raw processing and new privacy expenditure are zero. An assessment-only deployment policy would use the existing 100000-record release and omit reserved training; selecting from that release incurs additional postprocessing computation. No claim of globally optimal data, runtime or privacy use.",
+  "lock_rule": "Freeze this protocol, producer source, arithmetic dependencies and retained inputs before computing new endpoints. Subsequent replay reads the retained release only and never calls a private producer or sampler."
+}

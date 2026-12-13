@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the exact commit and retained study used."
+type: software
+title: "Certified Private Task Adaptation"
+authors:
+  - family-names: Kumar
+    given-names: Mohit
+  - family-names: Kargaran
+    given-names: Somayeh
+repository-code: "https://github.com/MohitKumarRostock/certified-private-task-adaptation"
+url: "https://github.com/MohitKumarRostock/certified-private-task-adaptation/tree/reproducibility/reference-v0.6"
+license: MIT
+keywords:
+  - differential privacy
+  - private prediction
+  - risk assessment
+  - reproducibility
+  - tree optimization
+abstract: >-
+  Algorithms and retained-result checks for private summary learning, fitted and
+  class risk assessment, and decisions about reserved training. The implementation
+  uses fixed public encoders and partition trees, finite decoder catalogs,
+  protected sufficient statistics, exact optimization, and explicit confidence,
+  computation, and privacy contracts.
