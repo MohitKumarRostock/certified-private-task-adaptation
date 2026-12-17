@@ -1,5 +1,5 @@
 {
-  "file_count": 132,
+  "file_count": 133,
   "files": [
     {
       "bytes": 152,
@@ -42,9 +42,9 @@
       "sha256": "e8710f9759035a31bbdaaa4a8f706074473c86c729a7d95fd5f54bbd988b073c"
     },
     {
-      "bytes": 10028,
+      "bytes": 10598,
       "path": "README.md",
-      "sha256": "7429ff8bbb3ce62056efc8df61986b638522e61d9972044da482a7e5ef360793"
+      "sha256": "ac96082d163166ce205de4281295d48c0797b9376c9e39dc3d4d0f1fed460d11"
     },
     {
       "bytes": 25516,
@@ -227,14 +227,14 @@
       "sha256": "39eb40814fc2747dfcc6acd03870c8b431f86c3a3c294129e37d18628737395a"
     },
     {
-      "bytes": 26441,
+      "bytes": 27977,
       "path": "docs/data_dictionary.md",
-      "sha256": "8d0936880a42520b5e6310bef4a62255ee0621f2faa850e36d101db9767683af"
+      "sha256": "72453d5009bbb9afaeee34883a1812d0fa6b29702c33b4d2b41282e77730459e"
     },
     {
-      "bytes": 30154,
+      "bytes": 31084,
       "path": "docs/experiments.md",
-      "sha256": "2d8ac1a1d92b9eb61e9001318685c94157636ad7a20ff0bc8f50d95c1027100a"
+      "sha256": "5baae72945408369230427a741de22de8a762f291f54a62ad5264e57dd9c986c"
     },
     {
       "bytes": 18768,
@@ -242,14 +242,14 @@
       "sha256": "eef66fb27f1438e25a5718b1919b869e6d31c239f68218a5254e9b71c3af4bfe"
     },
     {
-      "bytes": 10506,
+      "bytes": 12557,
       "path": "docs/methods.md",
-      "sha256": "2e599109bfcf209a8a366b1026b94d31b9e6864ffa6ae8a7329a110c56a69c30"
+      "sha256": "a51709c1f709ff39706225f9bf31db4049cb4b70340879bc84b25987cf27cd7e"
     },
     {
-      "bytes": 10411,
+      "bytes": 11563,
       "path": "docs/reproducibility.md",
-      "sha256": "6f0f99fd91fe95fd7ae44b0d51909fe5bb8848e45e41f3bb75c8015a6cae9f31"
+      "sha256": "97e1af6031298756cc171c9c0ac0f6035db6daeceb0f917027f77e286ffcaeee"
     },
     {
       "bytes": 7022,
@@ -260,6 +260,11 @@
       "bytes": 7121,
       "path": "reproduction/export_adapters.py",
       "sha256": "9c1e7dd940e7ca06522439f2c80d27aa0732fabc1eb032a2d7592e8c9a1e089b"
+    },
+    {
+      "bytes": 6009,
+      "path": "reproduction/export_manuscript.py",
+      "sha256": "a7382827aa3180836f9098252ad953451cf56d3bdf87458cbe4d86673f498820"
     },
     {
       "bytes": 9323,

@@ -57,9 +57,22 @@ Raw data are unnecessary for retained-release replay. The optional public-contro
 
 ## Public models and fitted predictors
 
-[application/public/models.json](../application/public/models.json) contains the fixed encoder description, score coefficients, intercept, means and scales, plus `score_tree` and `ordinary_tree`. The score conversion is part of the model: fixed binary64 evaluation order, scale 4096, clipping, ties-to-even rounding and the nonfinite fallback. Tree predicates use integer thresholds with equality sent left. The stored matched kernel description compiles to the same score predicates.
+[application/public/models.json](../application/public/models.json) contains the encoder description, logistic regression coefficients, intercept, means and scales. The score uses a fixed binary64 evaluation order, scaling by 4096, clipping and ties-to-even rounding. Nonfinite scores map to zero. At an integer threshold, equality sends the input to the left child.
 
-Across application outputs, `tree_index=0` means the score tree and `tree_index=1` means the all-coordinate tree. The textual identifier `ordinary_axis` also means all-coordinate; it is not the matched score implementation. Codebook entries are stored in integer ticks.
+The [manuscript export](reproducibility.md#covertype-table-and-figure) names the two trees by the inputs on which they split. The table maps these names to the identifiers in the public model file, the [retained intervals](../application/presentation/application_intervals.csv) and the [original exporter](../application/checks/export_application.py).
+
+| Tree | `tree_index` | Model field | CSV `family` | Original figure heading |
+|---|---:|---|---|---|
+| Score tree | 0 | `score_tree` | `score_and_matched_native_G` | `Score tree (native G = ordinary)` |
+| All-coordinate tree | 1 | `ordinary_tree` | `ordinary_axis` | `All-coordinate ordinary tree` |
+
+The [original](../application/results/application_result.json) and [refined](../application/results/post_assessment_box_refinement.json) results use `score_or_matched_native_G` for the score tree. Later comparisons abbreviate this to `score`. The original table label `Ordinary` refers to the all-coordinate tree.
+
+The `native_G_control` field in the model file and `geometric_control` in the [protocol](../application/protocol.json) describe why the [score tree](experiments.md#covertype-source-fixed-construction-and-original-releases) can test the integer score directly. In the original results, `matched_control` records that the threshold transformation preserves the score-tree family and requires no additional private release. The value of `exclusive_geometric_class_gain` is therefore zero. The comparison with the all-coordinate tree appears separately under `same_budget`.
+
+In the [finite-law results](../results/tree_checks_result.json), `matched_ordinary_kernel_tree` records the check with references 0 and 7. The field `matrix_scalar_equalities` counts the 15 inputs at which the matrix and scalar formulas agree. The field `ordinary_vs_kernel_tree_decisions` counts the 56 threshold comparisons verified.
+
+Codebook entries are stored in integer ticks.
 
 | Predictor field | Meaning |
 |---|---|

@@ -39,7 +39,7 @@ python reproduce.py --stage assessment-reuse --stage public-simulation
 | `assessment-reuse` | Recompute the selected assessment fits and all numerical comparisons; independent enumeration | Six matched decoded laws agree; the primary paired and separate bounds remain 0.00603608 and 0.03858. |
 | `public-simulation` | Reconstruct losses, fitted choices, certificates, decisions, costs and summaries from every saved public draw | All 6,000 repetitions, 60,000 policy rows, paired contrasts and uncertainty summaries agree. |
 
-The finite-law producer can also be recomputed deterministically:
+To repeat the exhaustive finite-law calculation, including the [two-reference reconstruction check](experiments.md#exact-finite-law-fixtures), run the exact stage with `--recompute-law`.
 
 ```bash
 python reproduce.py --stage exact --recompute-law
@@ -56,6 +56,19 @@ The original and refined application auditors each refer to the same four histor
 The assessment-reuse adapter compares the recomputed result JSON, selected-model JSON and numerical CSV exactly. Its original command also generated prose and typesetting files, which are outside this distribution. Those presentation files are not compared. The independent numerical auditor runs unchanged and verifies the fitted choices, ties, decoded laws, endpoints and maximizing candidates.
 
 `PROVENANCE.json` records these boundaries. `REPLAY_INPUTS.json` binds all required scientific code and inputs, including the new adapters. `FILE_MANIFEST.json` inventories the complete distribution except itself and local generated directories. Frozen metadata can retain older source descriptions because its hashes are referenced by other retained artifacts; those strings do not create a dependency on an unavailable document.
+
+## Covertype table and figure
+
+To reproduce the manuscript's table and figure from the retained Covertype results, run the following commands from the repository root using the environment above.
+
+```bash
+python -m pip install -r requirements-public.txt
+python -m reproduction.export_manuscript
+```
+
+The [manuscript exporter](../reproduction/export_manuscript.py) writes `application_results_table.tex`, `application_risk_intervals.pdf`, `application_risk_intervals.png` and `application_intervals.csv` under `build/manuscript/`. The labels **Score tree** and **All-coordinate tree** identify the two public trees. The exporter checks the interval endpoints against the retained results and plots the released risk estimates. It reads no raw Covertype records and performs no new fitting or private release.
+
+The [data dictionary](data_dictionary.md#public-models-and-fitted-predictors) maps historical names to these labels. The original exporter and retained CSV remain unchanged so their recorded hashes can still be verified.
 
 ## Optional source reconstruction
 

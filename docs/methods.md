@@ -10,6 +10,27 @@ A public finite rooted full binary tree partitions $\mathcal H$. Every internal 
 
 The encoder, tree predicates, leaf budget, decoder catalog, privacy budgets, tie rules, evaluation law, and requested improvement are declared before the relevant protected record access. A public development set may determine the public construction and a reference predictor. Its acquisition and label use are separate parts of the data budget. Learning predicates from protected records would require an additional private construction procedure and a corresponding analysis.
 
+### KAHM reconstruction
+
+A public tree can split on features derived from the reconstruction errors of the Kernel Affine Hull Machine (KAHM). KAHM reconstruction admits an equivalent implementation through multi-output kernel ridge regression. For each public reference set, let $\mathbf X$ be the matrix whose rows are the reference vectors. A single regression uses the encoded reference vectors as inputs and the matrix $[\mathbf X,\mathbf 1]$ as responses. The last column consists of ones.
+
+The regression uses the same kernel and ridge parameter $\lambda>0$ as the reconstruction. Let $K$ be the Gram matrix of the encoded reference vectors, $k_h$ the vector of kernel evaluations between the encoding of $h$ and the encoded reference vectors, and $B=(K+\lambda I)^{-1}$. The regression outputs are
+
+$$
+[\widehat x(h)^\top,\widehat 1(h)] = k_h^\top B[\mathbf X,\mathbf 1].
+$$
+
+Since $B$ is symmetric, the fitted coordinate vector is the numerator of the KAHM reconstruction. The fitted value for the column of ones is the sum of the unnormalized weights. Whenever this sum is nonzero, dividing the fitted coordinate vector by the fitted value for the column of ones gives
+
+$$
+\mathcal A_{\mathbf X}(h)=\frac{\mathbf X^\top B k_h}{\mathbf 1^\top B k_h}
+=\frac{\widehat x(h)}{\widehat 1(h)}.
+$$
+
+In exact arithmetic, this identity preserves the reconstruction wherever it is defined. For splits based on the combined Euclidean and angular errors, set the reconstruction score to 1 wherever the reconstruction denominator or either norm in the angular term is zero. With this convention and the same threshold tie rule, the split decisions are unchanged for every input. The permitted summaries, predictor family and minimum attainable risk therefore remain unchanged.
+
+The [two-reference example](experiments.md#exact-finite-law-fixtures) illustrates a separate property. For the scalar kernel and reference values in that example, the reconstruction is strictly increasing. This allows each threshold test to be evaluated directly on the input.
+
 ## Randomized prediction and its risk
 
 Fix a local privacy parameter $\varepsilon\ge0$ and put $r=e^\varepsilon$. The finite public catalog $\mathcal G$ contains ordered codebooks $g=(g_1,\ldots,g_k)$ with values in $[0,1]$; repeated values are allowed. A model $\theta=(\pi,a,g)$ chooses a pruning, a codebook, and an index $a_v\in\{1,\ldots,k\}$ for each terminal node. When $h$ reaches $v$, its output index has distribution
